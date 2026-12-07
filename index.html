@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport-fit=cover : l'appli occupe tout l'écran, encoche comprise -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>μScu</title>
+
+  <!-- Appli installable : plein écran sur l'iPhone -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="μScu">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/icons/icon-192.png">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <!-- Couche contenu : chaque écran s'affiche ici -->
+  <main id="view" class="view"></main>
+
+  <!-- Couche commandes : la barre d'onglets flotte au-dessus du contenu -->
+  <nav id="tabbar" class="tabbar" aria-label="Navigation principale"></nav>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

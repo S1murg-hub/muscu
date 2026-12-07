@@ -1,0 +1,6 @@
+# Réglages personnels de Claude Code sur ce PC (ne pas publier)
+.claude/settings.local.json
+
+# Fichiers système
+Thumbs.db
+.DS_Store

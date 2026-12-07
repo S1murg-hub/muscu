@@ -1,0 +1,172 @@
+/* =========================================================
+   components.css : écran, en-tête, cartes, boutons, barre d'onglets
+   ========================================================= */
+
+/* ---------- Zone de contenu ---------- */
+
+.view {
+  min-height: 100dvh;
+  padding:
+    calc(var(--safe-top) + 0.75rem)
+    calc(var(--safe-right) + var(--gap))
+    /* place pour la barre d'onglets + la barre d'accueil */
+    calc(var(--tabbar-height) + var(--safe-bottom) + 1.5rem)
+    calc(var(--safe-left) + var(--gap));
+}
+
+.screen { display: flex; flex-direction: column; gap: 1.25rem; }
+
+/* En-tête : bouton à gauche (Retour), grand titre, bouton à droite */
+.screen-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+}
+.screen-header .large-title { flex: 1; overflow-wrap: anywhere; }
+
+.nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2.75rem;
+  margin-inline: -0.5rem;
+}
+
+/* ---------- Carte de contenu ---------- */
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  padding: 2.5rem 1.25rem;
+}
+.placeholder svg { width: 3rem; height: 3rem; color: var(--text-tertiary); margin-bottom: 0.5rem; }
+
+/* ---------- Boutons ---------- */
+
+.icon-button,
+.text-button {
+  /* Zone touchable d'au moins 44 × 44 px */
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.125rem;
+  padding: 0 0.5rem;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity 0.2s ease-out, transform 0.25s var(--ease-spring);
+}
+.icon-button svg { width: 1.5rem; height: 1.5rem; }
+.text-button svg { width: 1.25rem; height: 1.25rem; }
+
+/* Réaction au contact, pas au relâchement */
+.icon-button:active,
+.text-button:active { opacity: 0.5; transition-duration: 0s; }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 0.5rem; }
+
+/* ---------- Liste simple (réglages) ---------- */
+
+.list { background: var(--surface); border-radius: var(--radius); overflow: hidden; }
+.list-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: 2.75rem;
+  padding: 0.6rem 1rem;
+}
+.list-row + .list-row { box-shadow: inset 0 0.5px 0 var(--separator); }
+
+/* ---------- Barre d'onglets (couche commandes, effet verre) ---------- */
+
+.tabbar {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-around;
+  padding: 0.25rem calc(var(--safe-right) + 0.25rem) var(--safe-bottom) calc(var(--safe-left) + 0.25rem);
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  border-top: 0.5px solid var(--glass-border);
+}
+
+.tab {
+  flex: 1;
+  max-width: 6rem;
+  min-height: var(--tabbar-height);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.25s var(--ease-spring), opacity 0.2s ease-out;
+}
+.tab:active { transform: scale(0.94); opacity: 0.7; transition-duration: 0.08s; }
+
+.tab svg {
+  width: 1.65rem;
+  height: 1.65rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.tab-label { font-size: 0.588rem; line-height: 1.2; font-weight: 500; } /* 10 px, comme iOS */
+
+/* Onglet actif : couleur d'accent ET icône pleine (le sens ne passe pas que par la couleur) */
+.tab[aria-current="page"] { color: var(--accent); }
+.tab[aria-current="page"] .fill { fill: currentColor; }
+.tab[aria-current="page"] .detail { stroke: var(--bg); }
+.tab[aria-current="page"] .dot { fill: var(--bg); }
+.tab .dot { fill: currentColor; stroke: none; }
+
+/* Texte agrandi : les libellés ne doivent pas déborder */
+@media (max-width: 22rem) {
+  .tab-label { font-size: 0.55rem; }
+}
+
+/* ---------- Accessibilité ---------- */
+
+/* Transparence réduite ou contraste renforcé : barre opaque */
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .tabbar {
+    background: #161618;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    border-top-color: var(--separator);
+  }
+}
+
+/* Mouvement réduit : pas d'effet d'échelle */
+@media (prefers-reduced-motion: reduce) {
+  .tab:active { transform: none; }
+}
+
+/* Points des icônes en grand (écrans vides) */
+.placeholder .dot { fill: currentColor; stroke: none; }

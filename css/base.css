@@ -1,0 +1,93 @@
+/* =========================================================
+   base.css : couleurs, police, tailles de texte, zones sûres
+   ========================================================= */
+
+:root {
+  /* Fonds (du plus profond au plus en avant) */
+  --bg: #000000;
+  --surface: #1c1c1e;
+  --surface-2: #2c2c2e;
+
+  /* Texte */
+  --text: #ffffff;
+  --text-secondary: rgb(235 235 245 / 0.62);
+  --text-tertiary: rgb(235 235 245 / 0.38);
+  --separator: rgb(84 84 88 / 0.6);
+
+  /* Accent violet : réservé à ce qui se touche.
+     --accent pour le texte et les icônes sur fond sombre,
+     --accent-fill pour les boutons pleins avec texte blanc. */
+  --accent: #b197fc;
+  --accent-fill: #7c3aed;
+
+  /* Le rouge est réservé à la silhouette des muscles : aucune variable ici. */
+
+  /* Barre d'onglets en verre sombre */
+  --glass-bg: rgb(22 22 24 / 0.72);
+  --glass-border: rgb(255 255 255 / 0.08);
+  --tabbar-height: 3.25rem;
+
+  /* Zones sûres de l'iPhone (encoche, barre d'accueil) */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* Marges */
+  --gap: 1rem;
+  --radius: 0.875rem;
+
+  /* Animation : approximation d'un ressort sans rebond */
+  --ease-spring: cubic-bezier(0.25, 1, 0.5, 1);
+
+  color-scheme: dark;
+}
+
+/* Remise à zéro légère */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+h1, h2, h3, p { margin: 0; }
+
+html {
+  /* 1rem = 17 px : la taille du texte courant sur iOS (Body) */
+  font-size: 106.25%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background: var(--bg);
+}
+
+/* Sur iPhone : le texte suit la taille choisie dans Réglages > Luminosité et affichage > Taille du texte */
+@supports (font: -apple-system-body) {
+  html { font: -apple-system-body; }
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.294; /* 22/17 */
+  -webkit-font-smoothing: antialiased;
+  /* Pas de sélection de texte ni de menu « loupe » sur un appui long */
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  overscroll-behavior-y: none;
+}
+
+/* Tailles de texte iOS (taille / interligne en px, convertis en rem) */
+.large-title { font-size: 2rem;      line-height: 1.206; font-weight: 700; letter-spacing: 0.01em; } /* 34/41 */
+.title-2     { font-size: 1.294rem;  line-height: 1.273; font-weight: 700; } /* 22/28 */
+.headline    { font-size: 1rem;      line-height: 1.294; font-weight: 600; } /* 17/22 */
+.subhead     { font-size: 0.882rem;  line-height: 1.333; } /* 15/20 */
+.footnote    { font-size: 0.765rem;  line-height: 1.385; } /* 13/18 */
+.caption     { font-size: 0.647rem;  line-height: 1.182; } /* 11/13 */
+
+.secondary { color: var(--text-secondary); }
+
+/* Texte réservé aux lecteurs d'écran */
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
