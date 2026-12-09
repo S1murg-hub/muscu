@@ -554,6 +554,665 @@
         "Les coudes restent serrés et pointés vers le plafond.",
         "En cas de doute sur la charge, demande à quelqu'un de te surveiller."
       ]
+    },
+    {
+      "id": "bench-press",
+      "sourceId": "Barbell_Bench_Press_-_Medium_Grip",
+      "nameFr": "Développé couché barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 50 },
+        { "id": "triceps", "percent": 50 }
+      ],
+      "instructions": [
+        "Descends la barre lentement jusqu'au bas des pectoraux.",
+        "Pousse la barre vers le haut jusqu'à tendre les bras, sans les verrouiller brutalement."
+      ],
+      "setup": [
+        "Allongé sur le banc, yeux sous la barre, pieds à plat au sol.",
+        "Mains un peu plus écartées que les épaules, omoplates serrées et abaissées."
+      ],
+      "tips": [
+        "Garde les fesses sur le banc et les omoplates serrées pendant toute la série.",
+        "Coudes à environ 45° du buste, pas à 90°.",
+        "Utilise les sécurités du rack ou un partenaire dès que la charge devient lourde."
+      ]
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "sourceId": "Dumbbell_Bench_Press",
+      "nameFr": "Développé couché haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 50 },
+        { "id": "triceps", "percent": 40 }
+      ],
+      "instructions": [
+        "Pousse les haltères vers le haut jusqu'à tendre les bras, sans les cogner.",
+        "Redescends lentement jusqu'à sentir l'étirement des pectoraux."
+      ],
+      "setup": [
+        "Assieds-toi au bout d'un banc plat, haltères posés sur les cuisses.",
+        "Bascule en arrière en amenant les haltères à hauteur de poitrine, pieds à plat au sol."
+      ],
+      "tips": [
+        "Garde les omoplates serrées et les coudes à environ 45° du buste.",
+        "En fin de série, ramène les haltères sur les cuisses avant de te redresser."
+      ]
+    },
+    {
+      "id": "incline-bench-press",
+      "sourceId": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+      "nameFr": "Développé couché incliné barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 65 },
+        { "id": "triceps", "percent": 45 }
+      ],
+      "instructions": [
+        "Descends la barre lentement jusqu'au haut de la poitrine.",
+        "Pousse vers le haut jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Banc incliné à 30-45°, yeux sous la barre, pieds à plat au sol.",
+        "Mains un peu plus écartées que les épaules, omoplates serrées."
+      ],
+      "tips": [
+        "Ne fais pas rebondir la barre sur la poitrine.",
+        "Garde les fesses sur le banc : si elles décollent, la charge est trop lourde.",
+        "Utilise les sécurités du rack ou un partenaire pour les charges lourdes."
+      ]
+    },
+    {
+      "id": "decline-bench-press",
+      "sourceId": "Decline_Barbell_Bench_Press",
+      "nameFr": "Développé couché décliné barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "triceps", "percent": 50 },
+        { "id": "front-delts", "percent": 30 }
+      ],
+      "instructions": [
+        "Descends la barre lentement jusqu'au bas des pectoraux.",
+        "Pousse vers le haut jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Banc décliné, jambes bloquées sous les rouleaux, yeux sous la barre.",
+        "Mains un peu plus écartées que les épaules."
+      ],
+      "tips": [
+        "Demande de l'aide pour sortir et reposer la barre : la position tête en bas rend la manœuvre délicate.",
+        "Contrôle la descente, sans rebond sur la poitrine."
+      ]
+    },
+    {
+      "id": "dumbbell-fly",
+      "sourceId": "Dumbbell_Flyes",
+      "nameFr": "Écartés couché haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "front-delts": "deltoïdes antérieurs qui aident à ramener les bras devant la poitrine"
+      },
+      "instructions": [
+        "Ouvre les bras sur les côtés en arc de cercle, coudes légèrement fléchis, jusqu'à sentir l'étirement.",
+        "Referme en suivant le même arc jusqu'au-dessus de la poitrine."
+      ],
+      "setup": [
+        "Allongé sur un banc plat, pieds au sol.",
+        "Haltères tenus bras presque tendus au-dessus de la poitrine, paumes face à face."
+      ],
+      "tips": [
+        "Garde le même angle aux coudes du début à la fin.",
+        "Ne descends pas plus bas que le niveau du banc : les épaules souffrent vite.",
+        "Choisis une charge plus légère qu'au développé."
+      ]
+    },
+    {
+      "id": "incline-dumbbell-fly",
+      "sourceId": "Incline_Dumbbell_Flyes",
+      "nameFr": "Écartés incliné haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 45 }
+      ],
+      "instructions": [
+        "Ouvre les bras sur les côtés en arc de cercle, coudes légèrement fléchis.",
+        "Referme en suivant le même arc jusqu'au-dessus de la poitrine."
+      ],
+      "setup": [
+        "Banc incliné à 30-45°, pieds au sol.",
+        "Haltères tenus bras presque tendus au-dessus de la poitrine, paumes face à face."
+      ],
+      "tips": [
+        "Garde le même angle aux coudes du début à la fin.",
+        "Ne laisse pas les haltères descendre plus bas que les épaules."
+      ]
+    },
+    {
+      "id": "pec-deck",
+      "sourceId": "Butterfly",
+      "nameFr": "Pec deck (butterfly)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 25 }
+      ],
+      "muscleNotes": {
+        "front-delts": "deltoïdes antérieurs qui aident à ramener les bras devant la poitrine"
+      },
+      "instructions": [
+        "Ramène les poignées l'une vers l'autre devant la poitrine et serre une seconde.",
+        "Rouvre lentement jusqu'à sentir l'étirement des pectoraux."
+      ],
+      "setup": [
+        "Règle le siège pour que les poignées soient à hauteur de poitrine.",
+        "Dos plaqué contre le dossier, coudes légèrement fléchis."
+      ],
+      "tips": [
+        "Ne laisse pas les bras partir trop loin en arrière à l'ouverture.",
+        "Garde le dos contre le dossier : ce sont les bras qui bougent."
+      ]
+    },
+    {
+      "id": "chest-press-machine",
+      "sourceId": "Leverage_Chest_Press",
+      "nameFr": "Développé couché à la machine",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 45 },
+        { "id": "triceps", "percent": 45 }
+      ],
+      "instructions": [
+        "Pousse les poignées vers l'avant jusqu'à presque tendre les bras.",
+        "Reviens lentement jusqu'à sentir l'étirement des pectoraux."
+      ],
+      "setup": [
+        "Règle le siège pour que les poignées soient à hauteur du milieu de la poitrine.",
+        "Dos plaqué contre le dossier, pieds à plat au sol."
+      ],
+      "tips": [
+        "Ne décolle pas les épaules du dossier en poussant.",
+        "Ne laisse pas les poids se reposer entre deux répétitions."
+      ]
+    },
+    {
+      "id": "incline-chest-press-machine",
+      "sourceId": "Leverage_Incline_Chest_Press",
+      "nameFr": "Développé incliné à la machine",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 60 },
+        { "id": "triceps", "percent": 45 }
+      ],
+      "instructions": [
+        "Pousse les poignées vers le haut et l'avant jusqu'à presque tendre les bras.",
+        "Reviens lentement jusqu'à sentir l'étirement du haut des pectoraux."
+      ],
+      "setup": [
+        "Règle le siège pour que les poignées partent à hauteur du haut de la poitrine.",
+        "Dos plaqué contre le dossier, pieds à plat au sol."
+      ],
+      "tips": [
+        "Garde les omoplates serrées contre le dossier.",
+        "Contrôle le retour, sans laisser la charge tirer tes épaules vers l'arrière."
+      ]
+    },
+    {
+      "id": "smith-bench-press",
+      "sourceId": "Smith_Machine_Bench_Press",
+      "nameFr": "Développé couché à la Smith",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 50 },
+        { "id": "triceps", "percent": 50 }
+      ],
+      "instructions": [
+        "Descends la barre lentement jusqu'au bas des pectoraux.",
+        "Pousse vers le haut jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Place le banc pour que la barre descende sur le bas des pectoraux.",
+        "Mains un peu plus écartées que les épaules ; déverrouille la barre en la tournant."
+      ],
+      "tips": [
+        "Règle les butées de sécurité juste au-dessus de la poitrine.",
+        "Garde les omoplates serrées et les fesses sur le banc."
+      ]
+    },
+    {
+      "id": "low-cable-crossover",
+      "sourceId": "Low_Cable_Crossover",
+      "nameFr": "Écartés poulie basse",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 50 }
+      ],
+      "instructions": [
+        "Ramène les poignées vers le haut et l'une vers l'autre, devant le haut de la poitrine.",
+        "Redescends lentement en suivant le même arc."
+      ],
+      "setup": [
+        "Poulies réglées en position basse, une poignée dans chaque main.",
+        "Debout au milieu des deux poulies, un pied devant l'autre, bras légèrement fléchis."
+      ],
+      "tips": [
+        "Garde le même angle aux coudes du début à la fin.",
+        "Ne monte pas les mains plus haut que les épaules."
+      ]
+    },
+    {
+      "id": "chest-dip",
+      "sourceId": "Dips_-_Chest_Version",
+      "nameFr": "Dips (pectoraux)",
+      "equipment": "bodyweight",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "triceps", "percent": 60 },
+        { "id": "front-delts", "percent": 50 }
+      ],
+      "instructions": [
+        "Descends en pliant les coudes, buste penché vers l'avant, jusqu'à sentir l'étirement des pectoraux.",
+        "Pousse pour remonter jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Mains sur les barres parallèles, bras tendus, jambes fléchies derrière toi.",
+        "Penche le buste vers l'avant : c'est ce qui fait travailler les pectoraux."
+      ],
+      "tips": [
+        "Ne descends pas plus bas que l'horizontale des bras si tes épaules tirent.",
+        "Descends en contrôlant, sans rebond en bas.",
+        "Pour lester, ajoute une ceinture de lest ; pour alléger, utilise la machine assistée."
+      ]
+    },
+    {
+      "id": "dumbbell-pullover",
+      "sourceId": "Bent-Arm_Dumbbell_Pullover",
+      "nameFr": "Pull-over haltère",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "lats", "percent": 60 },
+        { "id": "triceps", "percent": 30 },
+        { "id": "front-delts", "percent": 25 }
+      ],
+      "instructions": [
+        "Descends l'haltère derrière la tête en arc de cercle, coudes fléchis, jusqu'à sentir l'étirement.",
+        "Ramène-le au-dessus de la poitrine en suivant le même arc."
+      ],
+      "setup": [
+        "Allongé sur un banc plat, pieds au sol.",
+        "Tiens un haltère à deux mains au-dessus de la poitrine, paumes contre le disque du haut."
+      ],
+      "tips": [
+        "Garde le même angle aux coudes pendant tout le mouvement.",
+        "Ne cambre pas le dos quand l'haltère passe derrière la tête.",
+        "Commence léger : l'étirement des épaules est important."
+      ]
+    },
+    {
+      "id": "overhead-press",
+      "sourceId": "Standing_Military_Press",
+      "nameFr": "Développé militaire barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "front-delts", "percent": 100 },
+        { "id": "triceps", "percent": 50 },
+        { "id": "side-delts", "percent": 45 },
+        { "id": "traps", "percent": 25 }
+      ],
+      "muscleNotes": {
+        "traps": "trapèzes supérieurs qui tournent l'omoplate quand les bras montent au-dessus de la tête"
+      },
+      "instructions": [
+        "Pousse la barre au-dessus de la tête jusqu'à tendre les bras, en passant la tête légèrement en avant.",
+        "Redescends lentement jusqu'au haut de la poitrine."
+      ],
+      "setup": [
+        "Barre posée dans le rack à hauteur de poitrine.",
+        "Debout, pieds à largeur de hanches, mains un peu plus larges que les épaules, barre sur le haut de la poitrine."
+      ],
+      "tips": [
+        "Serre les fessiers et le ventre pour ne pas cambrer le bas du dos.",
+        "Ne pousse pas avec les jambes : c'est un autre exercice."
+      ]
+    },
+    {
+      "id": "machine-shoulder-press",
+      "sourceId": "Machine_Shoulder_Military_Press",
+      "nameFr": "Développé épaules à la machine",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "front-delts", "percent": 100 },
+        { "id": "triceps", "percent": 50 },
+        { "id": "side-delts", "percent": 45 }
+      ],
+      "instructions": [
+        "Pousse les poignées au-dessus de la tête jusqu'à presque tendre les bras.",
+        "Redescends lentement jusqu'à hauteur des oreilles."
+      ],
+      "setup": [
+        "Règle le siège pour que les poignées partent à hauteur d'épaules.",
+        "Dos plaqué contre le dossier, pieds à plat au sol."
+      ],
+      "tips": [
+        "Ne cambre pas le bas du dos pour pousser.",
+        "Ne laisse pas les poids se reposer entre deux répétitions."
+      ]
+    },
+    {
+      "id": "smith-shoulder-press",
+      "sourceId": "Smith_Machine_Overhead_Shoulder_Press",
+      "nameFr": "Développé épaules à la Smith",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "front-delts", "percent": 100 },
+        { "id": "triceps", "percent": 50 },
+        { "id": "side-delts", "percent": 45 }
+      ],
+      "instructions": [
+        "Pousse la barre au-dessus de la tête jusqu'à presque tendre les bras.",
+        "Redescends lentement jusqu'au niveau du menton."
+      ],
+      "setup": [
+        "Banc à dossier vertical placé sous la barre, la barre passant juste devant le visage.",
+        "Mains un peu plus larges que les épaules ; déverrouille la barre en la tournant."
+      ],
+      "tips": [
+        "Règle les butées de sécurité au niveau du menton.",
+        "Garde le dos contre le dossier, sans cambrer."
+      ]
+    },
+    {
+      "id": "arnold-press",
+      "sourceId": "Arnold_Dumbbell_Press",
+      "nameFr": "Développé Arnold",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "front-delts", "percent": 100 },
+        { "id": "side-delts", "percent": 60 },
+        { "id": "triceps", "percent": 40 }
+      ],
+      "instructions": [
+        "Pousse les haltères vers le haut en tournant les poignets pour finir paumes vers l'avant.",
+        "Redescends en faisant la rotation inverse, paumes vers toi en bas."
+      ],
+      "setup": [
+        "Assis sur un banc à dossier vertical.",
+        "Haltères devant les épaules, paumes tournées vers toi, coudes devant."
+      ],
+      "tips": [
+        "Fais la rotation pendant la montée, pas d'un coup en haut.",
+        "Choisis une charge plus légère qu'au développé classique."
+      ]
+    },
+    {
+      "id": "front-raise",
+      "sourceId": "Front_Dumbbell_Raise",
+      "nameFr": "Élévation frontale haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "front-delts", "percent": 100 },
+        { "id": "side-delts", "percent": 25 }
+      ],
+      "instructions": [
+        "Monte un bras devant toi jusqu'à hauteur d'épaules, coude légèrement fléchi.",
+        "Redescends lentement, puis fais de même avec l'autre bras."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Un haltère dans chaque main devant les cuisses, paumes vers toi."
+      ],
+      "tips": [
+        "Ne te balance pas pour monter la charge.",
+        "Ne monte pas plus haut que les épaules."
+      ]
+    },
+    {
+      "id": "front-plate-raise",
+      "sourceId": "Front_Plate_Raise",
+      "nameFr": "Élévation frontale avec disque",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "front-delts", "percent": 100 },
+        { "id": "side-delts", "percent": 25 }
+      ],
+      "instructions": [
+        "Monte le disque devant toi jusqu'à hauteur des yeux, bras presque tendus.",
+        "Redescends lentement jusqu'aux cuisses."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Tiens un disque à deux mains, sur les côtés, devant les cuisses."
+      ],
+      "tips": [
+        "Garde le dos droit, sans te pencher en arrière.",
+        "Pas d'élan : monte et descends en contrôlant."
+      ]
+    },
+    {
+      "id": "cable-lateral-raise",
+      "sourceId": "Cable_Seated_Lateral_Raise",
+      "nameFr": "Élévation latérale à la poulie",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "side-delts", "percent": 100 },
+        { "id": "traps", "percent": 30 },
+        { "id": "front-delts", "percent": 20 },
+        { "id": "rhomboids", "percent": 15 }
+      ],
+      "instructions": [
+        "Monte les bras sur les côtés jusqu'à hauteur d'épaules.",
+        "Redescends lentement en gardant la tension du câble."
+      ],
+      "setup": [
+        "Poulies basses, câbles croisés devant toi : la poignée de gauche dans la main droite et inversement.",
+        "Assis ou debout au milieu des poulies, coudes très légèrement fléchis."
+      ],
+      "tips": [
+        "Ne hausse pas les épaules pendant la montée.",
+        "Choisis une charge légère et garde un mouvement lent."
+      ]
+    },
+    {
+      "id": "one-arm-lateral-raise",
+      "sourceId": "One-Arm_Side_Laterals",
+      "nameFr": "Élévation latérale un bras",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "side-delts", "percent": 100 },
+        { "id": "traps", "percent": 25 },
+        { "id": "front-delts", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "traps": "trapèzes supérieurs qui stabilisent et tournent l'omoplate quand le bras monte"
+      },
+      "instructions": [
+        "Monte le bras sur le côté jusqu'à hauteur d'épaule.",
+        "Redescends lentement, puis change de côté après la série."
+      ],
+      "setup": [
+        "Debout de profil à côté d'un support, tiens-le avec la main libre.",
+        "Haltère le long du corps, coude très légèrement fléchi."
+      ],
+      "tips": [
+        "Ne penche pas le buste pour aider le bras à monter.",
+        "Ne hausse pas l'épaule pendant le mouvement."
+      ]
+    },
+    {
+      "id": "upright-row",
+      "sourceId": "Upright_Barbell_Row",
+      "nameFr": "Tirage menton barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "side-delts", "percent": 100 },
+        { "id": "traps", "percent": 70 },
+        { "id": "front-delts", "percent": 40 },
+        { "id": "biceps", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "biceps": "biceps qui plient les coudes pendant le tirage"
+      },
+      "instructions": [
+        "Tire la barre le long du corps jusqu'au bas de la poitrine, coudes vers le haut et l'extérieur.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Barre devant les cuisses, mains à largeur d'épaules ou un peu plus, paumes vers toi."
+      ],
+      "tips": [
+        "Ne monte pas plus haut que le bas de la poitrine : au-delà, l'épaule se coince.",
+        "Évite la prise très serrée, plus dure pour les poignets et les épaules."
+      ]
+    },
+    {
+      "id": "rear-delt-fly",
+      "sourceId": "Reverse_Flyes",
+      "nameFr": "Oiseau haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rear-delts", "percent": 100 },
+        { "id": "rhomboids", "percent": 40 },
+        { "id": "traps", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "rhomboids": "rhomboïdes qui rapprochent les omoplates en fin de mouvement",
+        "traps": "trapèzes moyens qui aident à serrer les omoplates"
+      },
+      "instructions": [
+        "Ouvre les bras sur les côtés jusqu'à l'horizontale, coudes légèrement fléchis.",
+        "Redescends lentement."
+      ],
+      "setup": [
+        "Penché en avant, dos droit presque parallèle au sol, genoux un peu fléchis.",
+        "Haltères sous la poitrine, paumes face à face."
+      ],
+      "tips": [
+        "Garde le dos droit et immobile pendant toute la série.",
+        "Choisis une charge légère : l'élan ne fait pas travailler les épaules."
+      ]
+    },
+    {
+      "id": "reverse-pec-deck",
+      "sourceId": "Reverse_Machine_Flyes",
+      "nameFr": "Oiseau à la machine (pec deck inversé)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rear-delts", "percent": 100 },
+        { "id": "rhomboids", "percent": 40 },
+        { "id": "traps", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "rhomboids": "rhomboïdes qui rapprochent les omoplates en fin de mouvement",
+        "traps": "trapèzes moyens qui aident à serrer les omoplates"
+      },
+      "instructions": [
+        "Ouvre les bras vers l'arrière jusqu'à les aligner avec le corps.",
+        "Reviens lentement vers l'avant."
+      ],
+      "setup": [
+        "Assis face au dossier, poitrine contre le coussin.",
+        "Règle les poignées en position arrière et le siège pour que les bras soient à hauteur d'épaules."
+      ],
+      "tips": [
+        "Ne hausse pas les épaules pendant le mouvement.",
+        "Ne pousse pas les bras plus loin que l'alignement avec le corps."
+      ]
+    },
+    {
+      "id": "face-pull",
+      "sourceId": "Face_Pull",
+      "nameFr": "Face pull (poulie)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rear-delts", "percent": 100 },
+        { "id": "rhomboids", "percent": 50 },
+        { "id": "traps", "percent": 40 },
+        { "id": "side-delts", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "traps": "trapèzes moyens et inférieurs qui serrent et abaissent les omoplates"
+      },
+      "instructions": [
+        "Tire la corde vers le visage en écartant les mains, coudes hauts.",
+        "Reviens lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Accroche la corde à la poulie réglée à hauteur du visage.",
+        "Prise par-dessus, recule d'un pas pour tendre le câble, pieds à largeur de hanches."
+      ],
+      "tips": [
+        "Garde les coudes au moins à hauteur des épaules.",
+        "Ne recule pas le buste pour tirer : seuls les bras bougent."
+      ]
+    },
+    {
+      "id": "cable-rear-delt-fly",
+      "sourceId": "Cable_Rear_Delt_Fly",
+      "nameFr": "Oiseau à la poulie",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rear-delts", "percent": 100 },
+        { "id": "rhomboids", "percent": 35 },
+        { "id": "traps", "percent": 25 }
+      ],
+      "muscleNotes": {
+        "rhomboids": "rhomboïdes qui rapprochent les omoplates en fin de mouvement",
+        "traps": "trapèzes moyens qui aident à serrer les omoplates"
+      },
+      "instructions": [
+        "Ouvre les bras sur les côtés et vers l'arrière, coudes légèrement fléchis.",
+        "Reviens lentement en croisant légèrement les câbles devant toi."
+      ],
+      "setup": [
+        "Poulies réglées à hauteur d'épaules, sans poignée ou avec poignées simples.",
+        "Câbles croisés : la poulie de gauche dans la main droite et inversement."
+      ],
+      "tips": [
+        "Ne hausse pas les épaules pendant le mouvement.",
+        "Choisis une charge légère et garde un mouvement lent."
+      ]
     }
   ]
 }
