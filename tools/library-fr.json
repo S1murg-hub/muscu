@@ -1213,6 +1213,805 @@
         "Ne hausse pas les épaules pendant le mouvement.",
         "Choisis une charge légère et garde un mouvement lent."
       ]
+    },
+    {
+      "id": "pull-up",
+      "sourceId": "Pullups",
+      "nameFr": "Traction pronation",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lats", "percent": 100 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "rhomboids", "percent": 50 },
+        { "id": "rear-delts", "percent": 25 },
+        { "id": "traps", "percent": 25 },
+        { "id": "forearms", "percent": 25 }
+      ],
+      "muscleNotes": {
+        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière pendant la traction",
+        "traps": "trapèzes inférieurs qui abaissent les omoplates",
+        "forearms": "fléchisseurs des doigts sollicités par la prise sur la barre"
+      },
+      "instructions": [
+        "Tire-toi vers le haut jusqu'à passer le menton au-dessus de la barre.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Mains sur la barre un peu plus écartées que les épaules, paumes vers l'avant.",
+        "Pars suspendu bras tendus, épaules abaissées, jambes croisées ou tendues."
+      ],
+      "tips": [
+        "Ne te balance pas pour monter : le corps reste gainé.",
+        "Si tu n'arrives pas encore à en faire, commence par la traction assistée.",
+        "Pour lester, ajoute une ceinture de lest."
+      ]
+    },
+    {
+      "id": "chin-up",
+      "sourceId": "Chin-Up",
+      "nameFr": "Traction supination",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lats", "percent": 100 },
+        { "id": "biceps", "percent": 70 },
+        { "id": "rhomboids", "percent": 45 },
+        { "id": "forearms", "percent": 30 },
+        { "id": "traps", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "traps": "trapèzes inférieurs qui abaissent les omoplates"
+      },
+      "instructions": [
+        "Tire-toi vers le haut jusqu'à passer le menton au-dessus de la barre.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Mains sur la barre à largeur d'épaules, paumes tournées vers toi.",
+        "Pars suspendu bras tendus, épaules abaissées."
+      ],
+      "tips": [
+        "Ne te balance pas pour monter : le corps reste gainé.",
+        "Descends jusqu'en bas à chaque répétition, sans te laisser tomber."
+      ]
+    },
+    {
+      "id": "barbell-row",
+      "sourceId": "Bent_Over_Barbell_Row",
+      "nameFr": "Rowing barre buste penché",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rhomboids", "percent": 100 },
+        { "id": "lats", "percent": 80 },
+        { "id": "rear-delts", "percent": 50 },
+        { "id": "biceps", "percent": 40 },
+        { "id": "traps", "percent": 40 },
+        { "id": "lower-back", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "traps": "trapèzes moyens qui rapprochent les omoplates en fin de tirage",
+        "lower-back": "lombaires en gainage pour tenir le buste penché"
+      },
+      "instructions": [
+        "Tire la barre vers le bas du ventre en serrant les omoplates, coudes près du corps.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches, barre en main, prise un peu plus large que les épaules.",
+        "Penche le buste vers l'avant à environ 45°, dos droit, genoux légèrement fléchis."
+      ],
+      "tips": [
+        "Garde le dos droit du début à la fin : s'il s'arrondit, allège.",
+        "Ne redresse pas le buste pour tirer la charge."
+      ]
+    },
+    {
+      "id": "one-arm-dumbbell-row",
+      "sourceId": "One-Arm_Dumbbell_Row",
+      "nameFr": "Rowing haltère un bras",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rhomboids", "percent": 100 },
+        { "id": "lats", "percent": 85 },
+        { "id": "rear-delts", "percent": 40 },
+        { "id": "biceps", "percent": 40 }
+      ],
+      "instructions": [
+        "Tire l'haltère vers la hanche, coude le long du corps.",
+        "Redescends lentement jusqu'à tendre le bras, puis change de côté après la série."
+      ],
+      "setup": [
+        "Un genou et une main posés sur un banc plat, dos droit et parallèle au sol.",
+        "L'haltère dans l'autre main, bras tendu sous l'épaule."
+      ],
+      "tips": [
+        "Ne tourne pas le buste pour monter l'haltère.",
+        "Garde la nuque dans l'alignement du dos."
+      ]
+    },
+    {
+      "id": "t-bar-row",
+      "sourceId": "T-Bar_Row_with_Handle",
+      "nameFr": "Rowing T-bar",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rhomboids", "percent": 100 },
+        { "id": "lats", "percent": 75 },
+        { "id": "biceps", "percent": 40 },
+        { "id": "traps", "percent": 40 },
+        { "id": "rear-delts", "percent": 35 },
+        { "id": "lower-back", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "traps": "trapèzes moyens qui rapprochent les omoplates en fin de tirage",
+        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière",
+        "lower-back": "lombaires en gainage pour tenir le buste penché"
+      },
+      "instructions": [
+        "Tire la poignée vers la poitrine en serrant les omoplates.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Barre coincée dans un coin ou un support, disques à l'autre bout, poignée en V sous la barre.",
+        "Debout à cheval sur la barre, buste penché à environ 45°, dos droit, genoux fléchis."
+      ],
+      "tips": [
+        "Garde le dos droit pendant toute la série.",
+        "Ne te redresse pas pour tirer la charge : le buste reste fixe."
+      ]
+    },
+    {
+      "id": "chest-supported-t-bar-row",
+      "sourceId": "Lying_T-Bar_Row",
+      "nameFr": "Rowing T-bar poitrine appuyée (machine)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rhomboids", "percent": 100 },
+        { "id": "lats", "percent": 70 },
+        { "id": "biceps", "percent": 40 },
+        { "id": "rear-delts", "percent": 35 },
+        { "id": "traps", "percent": 35 }
+      ],
+      "muscleNotes": {
+        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière",
+        "traps": "trapèzes moyens qui rapprochent les omoplates en fin de tirage"
+      },
+      "instructions": [
+        "Tire les poignées vers la poitrine en serrant les omoplates.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Poitrine contre le coussin, pieds bien calés sur les repose-pieds.",
+        "Prends les poignées bras tendus."
+      ],
+      "tips": [
+        "Garde la poitrine collée au coussin du début à la fin.",
+        "Ne hausse pas les épaules vers les oreilles en tirant."
+      ]
+    },
+    {
+      "id": "close-grip-lat-pulldown",
+      "sourceId": "Close-Grip_Front_Lat_Pulldown",
+      "nameFr": "Tirage poitrine prise serrée",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lats", "percent": 100 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "rhomboids", "percent": 45 },
+        { "id": "rear-delts", "percent": 25 }
+      ],
+      "instructions": [
+        "Tire la barre jusqu'au haut de la poitrine en sortant légèrement le torse.",
+        "Remonte lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Règle les boudins pour qu'ils bloquent le haut des cuisses.",
+        "Mains sur la barre à largeur d'épaules ou un peu moins, paumes vers l'avant."
+      ],
+      "tips": [
+        "Ne te balance pas en arrière pour bouger la charge.",
+        "Garde les épaules basses au moment de tirer."
+      ]
+    },
+    {
+      "id": "underhand-lat-pulldown",
+      "sourceId": "Underhand_Cable_Pulldowns",
+      "nameFr": "Tirage poitrine prise inversée",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lats", "percent": 100 },
+        { "id": "biceps", "percent": 60 },
+        { "id": "rhomboids", "percent": 40 },
+        { "id": "rear-delts", "percent": 20 }
+      ],
+      "instructions": [
+        "Tire la barre jusqu'au haut de la poitrine, coudes vers le bas et le long du corps.",
+        "Remonte lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Règle les boudins pour qu'ils bloquent le haut des cuisses.",
+        "Mains sur la barre à largeur d'épaules, paumes tournées vers toi."
+      ],
+      "tips": [
+        "Ne te balance pas en arrière pour bouger la charge.",
+        "Contrôle la remontée, sans laisser la barre tirer tes bras d'un coup."
+      ]
+    },
+    {
+      "id": "straight-arm-pulldown",
+      "sourceId": "Straight-Arm_Pulldown",
+      "nameFr": "Pull-over à la poulie bras tendus",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lats", "percent": 100 },
+        { "id": "triceps", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "triceps": "la longue portion du triceps aide à ramener le bras vers le bas"
+      },
+      "instructions": [
+        "Bras presque tendus, descends la barre en arc de cercle jusqu'aux cuisses.",
+        "Remonte lentement jusqu'à hauteur des yeux."
+      ],
+      "setup": [
+        "Accroche une barre droite ou une corde à la poulie haute.",
+        "Debout face à la poulie, un pas en arrière, buste légèrement penché, mains à largeur d'épaules."
+      ],
+      "tips": [
+        "Les coudes restent légèrement fléchis et ne bougent pas.",
+        "Ne plie pas les hanches pour aider : le buste reste fixe."
+      ]
+    },
+    {
+      "id": "high-row-machine",
+      "sourceId": "Leverage_High_Row",
+      "nameFr": "Tirage haut à la machine",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rhomboids", "percent": 100 },
+        { "id": "lats", "percent": 80 },
+        { "id": "biceps", "percent": 35 },
+        { "id": "rear-delts", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "biceps": "biceps qui plient les coudes pendant le tirage",
+        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière"
+      },
+      "instructions": [
+        "Tire les poignées vers le bas et l'arrière en serrant les omoplates.",
+        "Reviens lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Règle le siège et le boudin pour bloquer les cuisses.",
+        "Prends les poignées en haut, bras tendus, poitrine sortie."
+      ],
+      "tips": [
+        "Ne te penche pas en arrière pour tirer.",
+        "Garde les épaules basses pendant tout le mouvement."
+      ]
+    },
+    {
+      "id": "iso-row-machine",
+      "sourceId": "Leverage_Iso_Row",
+      "nameFr": "Rowing à la machine",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lats", "percent": 100 },
+        { "id": "rhomboids", "percent": 70 },
+        { "id": "biceps", "percent": 40 },
+        { "id": "rear-delts", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière"
+      },
+      "instructions": [
+        "Tire les poignées vers toi en serrant les omoplates, coudes près du corps.",
+        "Reviens lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Règle le siège pour que les poignées soient à hauteur du bas de la poitrine.",
+        "Poitrine contre le coussin, pieds à plat au sol."
+      ],
+      "tips": [
+        "Garde la poitrine collée au coussin.",
+        "Ne laisse pas les poids se reposer entre deux répétitions."
+      ]
+    },
+    {
+      "id": "one-arm-cable-row",
+      "sourceId": "Seated_One-arm_Cable_Pulley_Rows",
+      "nameFr": "Rowing poulie assis un bras",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rhomboids", "percent": 100 },
+        { "id": "lats", "percent": 80 },
+        { "id": "traps", "percent": 40 },
+        { "id": "biceps", "percent": 40 }
+      ],
+      "instructions": [
+        "Tire la poignée vers la hanche, coude le long du corps.",
+        "Reviens lentement bras tendu, puis change de côté après la série."
+      ],
+      "setup": [
+        "Accroche une poignée simple à la poulie basse.",
+        "Assis, pieds sur les cales, genoux légèrement fléchis, buste droit."
+      ],
+      "tips": [
+        "Ne tourne pas le buste pour tirer.",
+        "Garde le dos droit pendant toute la série."
+      ]
+    },
+    {
+      "id": "deadlift",
+      "sourceId": "Barbell_Deadlift",
+      "nameFr": "Soulevé de terre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lower-back", "percent": 100 },
+        { "id": "glutes", "percent": 80 },
+        { "id": "hamstrings", "percent": 70 },
+        { "id": "quads", "percent": 60 },
+        { "id": "traps", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "lats", "percent": 30 },
+        { "id": "rhomboids", "percent": 30 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "instructions": [
+        "Pousse dans le sol avec les jambes et redresse-toi en gardant la barre collée aux jambes.",
+        "Redescends en reculant d'abord les hanches, puis en pliant les genoux, dos droit."
+      ],
+      "setup": [
+        "Barre au-dessus du milieu des pieds, pieds à largeur de hanches.",
+        "Fléchis les jambes, mains juste à l'extérieur des genoux, dos droit, épaules au-dessus de la barre."
+      ],
+      "tips": [
+        "Le dos ne doit jamais s'arrondir : si c'est le cas, allège.",
+        "Ne cambre pas en haut : arrête-toi debout, droit.",
+        "Apprends le mouvement avec une charge légère avant de monter."
+      ]
+    },
+    {
+      "id": "rack-pull",
+      "sourceId": "Rack_Pulls",
+      "nameFr": "Soulevé partiel (rack pull)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lower-back", "percent": 100 },
+        { "id": "traps", "percent": 60 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 40 },
+        { "id": "forearms", "percent": 40 }
+      ],
+      "instructions": [
+        "Redresse-toi en poussant les hanches vers l'avant, barre collée aux cuisses.",
+        "Redescends la barre en contrôlant jusqu'aux supports."
+      ],
+      "setup": [
+        "Barre posée sur les supports du rack, juste sous les genoux ou à leur hauteur.",
+        "Pieds à largeur de hanches, mains juste à l'extérieur des jambes, dos droit."
+      ],
+      "tips": [
+        "Garde le dos droit : la charge peut vite devenir lourde.",
+        "Ne cambre pas en haut du mouvement."
+      ]
+    },
+    {
+      "id": "barbell-shrug",
+      "sourceId": "Barbell_Shrug",
+      "nameFr": "Shrug barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "traps", "percent": 100 },
+        { "id": "forearms", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "forearms": "fléchisseurs des doigts qui tiennent une charge lourde"
+      },
+      "instructions": [
+        "Monte les épaules vers les oreilles le plus haut possible et marque une pause.",
+        "Redescends lentement."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Barre devant les cuisses, mains à largeur d'épaules, bras tendus."
+      ],
+      "tips": [
+        "Ne fais pas rouler les épaules : le mouvement est vertical.",
+        "Les bras restent tendus, sans plier les coudes."
+      ]
+    },
+    {
+      "id": "dumbbell-shrug",
+      "sourceId": "Dumbbell_Shrug",
+      "nameFr": "Shrug haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "traps", "percent": 100 },
+        { "id": "forearms", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "forearms": "fléchisseurs des doigts qui tiennent une charge lourde"
+      },
+      "instructions": [
+        "Monte les épaules vers les oreilles le plus haut possible et marque une pause.",
+        "Redescends lentement."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Un haltère dans chaque main le long du corps, paumes vers toi."
+      ],
+      "tips": [
+        "Ne fais pas rouler les épaules : le mouvement est vertical.",
+        "Garde la tête droite, sans l'avancer."
+      ]
+    },
+    {
+      "id": "barbell-curl",
+      "sourceId": "Barbell_Curl",
+      "nameFr": "Curl barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 30 }
+      ],
+      "instructions": [
+        "Plie les coudes pour monter la barre vers les épaules.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Barre tenue bras tendus, mains à largeur d'épaules, paumes vers l'avant, coudes collés au buste."
+      ],
+      "tips": [
+        "Les coudes ne bougent pas : seuls les avant-bras montent.",
+        "Ne te penche pas en arrière pour monter la charge."
+      ]
+    },
+    {
+      "id": "dumbbell-curl",
+      "sourceId": "Dumbbell_Bicep_Curl",
+      "nameFr": "Curl haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 30 }
+      ],
+      "instructions": [
+        "Plie les coudes pour monter les haltères en tournant les paumes vers le haut.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Debout, un haltère dans chaque main le long du corps.",
+        "Coudes collés au buste."
+      ],
+      "tips": [
+        "Les coudes ne bougent pas : seuls les avant-bras montent.",
+        "Ne te balance pas pour monter la charge."
+      ]
+    },
+    {
+      "id": "ez-bar-curl",
+      "sourceId": "EZ-Bar_Curl",
+      "nameFr": "Curl barre EZ",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 25 }
+      ],
+      "muscleNotes": {
+        "forearms": "brachio-radial et fléchisseurs du poignet qui aident à plier le coude"
+      },
+      "instructions": [
+        "Plie les coudes pour monter la barre vers les épaules.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Barre EZ tenue sur les parties inclinées, paumes vers l'avant, coudes collés au buste."
+      ],
+      "tips": [
+        "Les coudes ne bougent pas : seuls les avant-bras montent.",
+        "Ne te penche pas en arrière pour monter la charge."
+      ]
+    },
+    {
+      "id": "preacher-curl",
+      "sourceId": "Preacher_Curl",
+      "nameFr": "Curl au pupitre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "forearms": "brachio-radial et fléchisseurs du poignet qui aident à plier le coude"
+      },
+      "instructions": [
+        "Plie les coudes pour monter la barre vers les épaules.",
+        "Redescends lentement jusqu'à presque tendre les bras."
+      ],
+      "setup": [
+        "Règle le siège pour que le haut des bras repose à plat sur le pupitre, aisselles contre le bord.",
+        "Barre droite ou EZ, paumes vers le haut."
+      ],
+      "tips": [
+        "Ne verrouille pas les coudes en bas : c'est là que le tendon est le plus exposé.",
+        "Les bras restent collés au pupitre pendant toute la série."
+      ]
+    },
+    {
+      "id": "machine-preacher-curl",
+      "sourceId": "Machine_Preacher_Curls",
+      "nameFr": "Curl biceps à la machine",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 }
+      ],
+      "instructions": [
+        "Plie les coudes pour monter les poignées vers les épaules.",
+        "Redescends lentement jusqu'à presque tendre les bras."
+      ],
+      "setup": [
+        "Règle le siège pour que les coudes soient alignés avec l'axe de la machine.",
+        "Haut des bras à plat sur le coussin, paumes vers le haut."
+      ],
+      "tips": [
+        "Ne décolle pas les bras du coussin.",
+        "Ne laisse pas la charge retomber en bas."
+      ]
+    },
+    {
+      "id": "concentration-curl",
+      "sourceId": "Concentration_Curls",
+      "nameFr": "Curl concentré",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 20 }
+      ],
+      "instructions": [
+        "Plie le coude pour monter l'haltère vers l'épaule et serre le biceps.",
+        "Redescends lentement, puis change de bras après la série."
+      ],
+      "setup": [
+        "Assis au bout d'un banc, jambes écartées.",
+        "Le coude appuyé contre l'intérieur de la cuisse, bras tendu vers le sol."
+      ],
+      "tips": [
+        "Le coude reste calé contre la cuisse.",
+        "Ne bouge pas le buste pour aider."
+      ]
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "sourceId": "Incline_Dumbbell_Curl",
+      "nameFr": "Curl incliné haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 }
+      ],
+      "instructions": [
+        "Plie les coudes pour monter les haltères, paumes vers le haut.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Banc incliné à environ 45°, dos et tête contre le dossier.",
+        "Bras tendus vers le sol, un haltère dans chaque main."
+      ],
+      "tips": [
+        "Les coudes restent sous les épaules, sans avancer.",
+        "Choisis une charge plus légère qu'au curl debout : l'étirement est plus fort."
+      ]
+    },
+    {
+      "id": "rope-hammer-curl",
+      "sourceId": "Cable_Hammer_Curls_-_Rope_Attachment",
+      "nameFr": "Curl marteau à la corde (poulie)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 70 }
+      ],
+      "muscleNotes": {
+        "forearms": "brachio-radial très sollicité en prise neutre"
+      },
+      "instructions": [
+        "Plie les coudes pour monter la corde vers les épaules.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Accroche la corde à la poulie basse.",
+        "Debout face à la poulie, paumes face à face, coudes collés au corps."
+      ],
+      "tips": [
+        "Les coudes ne bougent pas : seuls les avant-bras montent.",
+        "Ne te penche pas en arrière pour monter la charge."
+      ]
+    },
+    {
+      "id": "reverse-curl",
+      "sourceId": "Reverse_Barbell_Curl",
+      "nameFr": "Curl inversé barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 80 }
+      ],
+      "instructions": [
+        "Plie les coudes pour monter la barre vers les épaules, paumes vers le bas.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Barre tenue bras tendus, mains à largeur d'épaules, paumes vers le sol."
+      ],
+      "tips": [
+        "Choisis une charge plus légère qu'au curl classique.",
+        "Garde les poignets droits, dans l'alignement des avant-bras."
+      ]
+    },
+    {
+      "id": "wrist-curl",
+      "sourceId": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+      "nameFr": "Curl poignets barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "forearms", "percent": 100 }
+      ],
+      "instructions": [
+        "Monte la barre en pliant seulement les poignets.",
+        "Redescends lentement, en laissant la barre rouler un peu vers les doigts."
+      ],
+      "setup": [
+        "À genoux derrière un banc plat, avant-bras posés dessus.",
+        "Mains dans le vide au-delà du banc, paumes vers le haut, barre en main."
+      ],
+      "tips": [
+        "Seuls les poignets bougent : les avant-bras restent sur le banc.",
+        "Commence léger, les tendons du poignet sont fragiles."
+      ]
+    },
+    {
+      "id": "rope-pushdown",
+      "sourceId": "Triceps_Pushdown_-_Rope_Attachment",
+      "nameFr": "Extension triceps à la corde (poulie haute)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "triceps", "percent": 100 }
+      ],
+      "instructions": [
+        "Pousse la corde vers le bas en écartant les mains en fin de mouvement.",
+        "Remonte lentement jusqu'à ce que les avant-bras soient à l'horizontale."
+      ],
+      "setup": [
+        "Accroche la corde à la poulie haute.",
+        "Debout face à la poulie, pieds à largeur de hanches, coudes collés au corps."
+      ],
+      "tips": [
+        "Les coudes restent fixes contre le corps.",
+        "Ne te penche pas sur la corde pour pousser avec ton poids."
+      ]
+    },
+    {
+      "id": "close-grip-bench-press",
+      "sourceId": "Close-Grip_Barbell_Bench_Press",
+      "nameFr": "Développé couché prise serrée",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "triceps", "percent": 100 },
+        { "id": "chest", "percent": 60 },
+        { "id": "front-delts", "percent": 40 }
+      ],
+      "instructions": [
+        "Descends la barre lentement vers le bas des pectoraux, coudes près du corps.",
+        "Pousse vers le haut jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Allongé sur le banc, yeux sous la barre, pieds à plat au sol.",
+        "Mains à largeur d'épaules, pas plus serrées."
+      ],
+      "tips": [
+        "Une prise trop serrée fait mal aux poignets : la largeur d'épaules suffit.",
+        "Garde les coudes le long du corps pendant la descente.",
+        "Utilise les sécurités du rack ou un partenaire pour les charges lourdes."
+      ]
+    },
+    {
+      "id": "triceps-dip",
+      "sourceId": "Dips_-_Triceps_Version",
+      "nameFr": "Dips (triceps)",
+      "equipment": "bodyweight",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "triceps", "percent": 100 },
+        { "id": "chest", "percent": 40 },
+        { "id": "front-delts", "percent": 40 }
+      ],
+      "instructions": [
+        "Descends en pliant les coudes, buste droit, jusqu'à ce que les bras soient à l'horizontale.",
+        "Pousse pour remonter jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Mains sur les barres parallèles, bras tendus.",
+        "Buste bien droit et coudes près du corps : c'est ce qui fait travailler les triceps."
+      ],
+      "tips": [
+        "Ne descends pas plus bas si tes épaules tirent.",
+        "Pour alléger, utilise la machine assistée ; pour lester, une ceinture de lest."
+      ]
+    },
+    {
+      "id": "dumbbell-kickback",
+      "sourceId": "Tricep_Dumbbell_Kickback",
+      "nameFr": "Kickback triceps haltère",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "triceps", "percent": 100 }
+      ],
+      "instructions": [
+        "Tends le bras vers l'arrière jusqu'à l'aligner avec le buste.",
+        "Reviens lentement jusqu'à ce que l'avant-bras soit vertical."
+      ],
+      "setup": [
+        "Un genou et une main sur un banc plat, dos droit.",
+        "Haut du bras collé au buste, parallèle au sol, coude plié à 90°."
+      ],
+      "tips": [
+        "Seul l'avant-bras bouge : le haut du bras reste fixe.",
+        "Choisis une charge légère et marque une pause bras tendu."
+      ]
+    },
+    {
+      "id": "dumbbell-overhead-triceps-extension",
+      "sourceId": "Standing_Dumbbell_Triceps_Extension",
+      "nameFr": "Extension triceps haltère au-dessus de la tête",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "triceps", "percent": 100 }
+      ],
+      "instructions": [
+        "Descends l'haltère derrière la tête en pliant les coudes.",
+        "Tends les bras pour remonter l'haltère au-dessus de la tête."
+      ],
+      "setup": [
+        "Debout ou assis, dos droit.",
+        "Tiens un haltère à deux mains au-dessus de la tête, paumes contre le disque du haut."
+      ],
+      "tips": [
+        "Les coudes restent pointés vers le haut et près de la tête.",
+        "Serre le ventre pour ne pas cambrer le dos."
+      ]
     }
   ]
 }
