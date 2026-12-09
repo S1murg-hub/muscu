@@ -5,7 +5,7 @@ Une nouvelle session reprend à la première case vide.
 
 ## Avancement
 - [x] 1. Plan, muscles, script et 10 exercices pilotes
-- [ ] 2. Les 150 exercices (les 12 autres de la liste perso en premier)
+- [x] 2. Les 150 exercices (les 11 autres de la liste perso en premier)
 - [ ] 3. Liste affichée dans l'onglet Exercices
 - [ ] 4. Recherche
 - [ ] 5. Filtres muscle et matériel
@@ -14,7 +14,9 @@ Une nouvelle session reprend à la première case vide.
 
 Étape 1 relue et corrigée le 9 décembre 2026 (MET, règle des muscles assouplie avec `muscleNotes`, champs `setup` et `tips`).
 
-**Notes pour l'étape 2** : skullcrusher = `EZ-Bar_Skullcrusher` (barre EZ) ; développé épaules haltères = `Seated_Dumbbell_Press` (assis).
+Étape 2 faite le 9 décembre 2026, en 6 lots commités (150 exercices, 4,8 Mo d'images), en attente de relecture.
+- Burpees et jumping jacks n'ont pas d'image dans Free Exercise DB : images empruntées à `Pushups` et `Star_Jump`.
+- Trois étirements prévus demandaient un partenaire ou une sangle (`Overhead_Lat`, `Lying_Glute`, `Quad_Stretch`) : remplacés par `One_Arm_Against_Wall`, `Ankle_On_The_Knee`, `On_Your_Side_Quad_Stretch`.
 
 ## Contexte
 La bibliothèque de départ est un fichier fixe de l'appli (`data/exercises.json`), pas une donnée personnelle : rien n'est stocké dans IndexedDB dans cette phase. Créer ou modifier un exercice avec une photo viendra dans une phase suivante, après la mise en place du format versionné des données personnelles.
@@ -91,7 +93,8 @@ Le script vérifie :
 Toujours présentées comme des estimations. kcal = MET × poids (kg) × durée (h).
 - **Musculation** : MET 3,5 (Compendium 2024, code 02054, « resistance training, multiple exercises, 8-15 reps ») appliqué à la **durée totale de la séance, repos compris**, moins la durée des exercices cardio.
 - **Exercices cardio** (`measure: cardio`) : leur propre MET (escaliers : 9,3) appliqué à leur propre durée saisie.
-- Le champ `met` des exercices de musculation vaut donc 3,5 pour tous ; il reste par exercice pour pouvoir affiner plus tard.
+- Le champ `met` des exercices de musculation vaut donc 3,5 pour tous, poids du corps classique compris (pompes, tractions, gainage) ; il reste par exercice pour pouvoir affiner plus tard.
+- Les autres exercices gardent leur vrai MET (Compendium 2024, décidé le 9 décembre 2026) : course sur tapis 8,0 (12150), vélo d'appartement 6,8 (01200), elliptique 5,0 (02048, effort modéré), rameur 5,0 (02071, effort modéré), étirements 2,3 (02101), burpees, jumping jacks et mountain climbers 7,5 (02020, gymnastique intense), corde à sauter 11,8 (15551). La façon d'utiliser le MET des exercices `duration` et des burpees dans le calcul des kcal sera tranchée en phase Séance.
 
 ### Types de mesure (`measure`)
 | Valeur | Cases de la séance |
