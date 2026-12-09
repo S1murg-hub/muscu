@@ -1,5 +1,5 @@
 {
-  "comment": "Liste des exercices de la bibliothèque, écrite à la main. Le script tools/build-library.ps1 la complète avec Free Exercise DB et produit data/exercises.json. Muscles : reprendre tous les muscles principaux et secondaires de Free Exercise DB (le muscle à 100 est un principal), puis attribuer les pourcentages ; un muscle secondaire couramment reconnu peut être ajouté avec une justification courte dans muscleNotes. Champs facultatifs, utilisés quand sourceId vaut null ou pour corriger la source : nameEn, equipment, category, level, imageFrom (exercice dont on emprunte l'image), musclesFrom (exercice dont on suit la convention de muscles).",
+  "comment": "Liste des exercices de la bibliothèque, écrite à la main. Ordre : 21 exercices de la liste perso, puis pectoraux, épaules, dos, bras, jambes, abdos, cardio, étirements, poids du corps. Le script tools/build-library.ps1 la complète avec Free Exercise DB et produit data/exercises.json. Muscles : reprendre tous les muscles principaux et secondaires de Free Exercise DB (le muscle à 100 est un principal), puis attribuer les pourcentages ; un muscle secondaire couramment reconnu peut être ajouté avec une justification courte dans muscleNotes. Champs facultatifs, utilisés quand sourceId vaut null ou pour corriger la source : nameEn, equipment, category, level, imageFrom (exercice dont on emprunte l'image), musclesFrom (exercice dont on suit la convention de muscles).",
   "exercises": [
     {
       "id": "incline-dumbbell-press",
@@ -3319,6 +3319,530 @@
       "tips": [
         "Le talon arrière reste collé au sol.",
         "Plie un peu le genou arrière pour étirer le bas du mollet."
+      ]
+    },
+    {
+      "id": "push-up",
+      "sourceId": "Pushups",
+      "nameFr": "Pompes",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "triceps", "percent": 50 },
+        { "id": "front-delts", "percent": 45 },
+        { "id": "abs", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "abs": "abdominaux en gainage pour garder le corps aligné"
+      },
+      "instructions": [
+        "Descends la poitrine vers le sol en pliant les coudes.",
+        "Pousse pour remonter jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Mains au sol un peu plus écartées que les épaules.",
+        "Corps aligné de la tête aux talons, sur la pointe des pieds."
+      ],
+      "tips": [
+        "Ne laisse pas les hanches tomber ni monter.",
+        "Coudes à environ 45° du buste, pas à 90°.",
+        "Trop dur ? Fais-les genoux au sol ou mains sur un banc."
+      ]
+    },
+    {
+      "id": "incline-push-up",
+      "sourceId": "Incline_Push-Up",
+      "nameFr": "Pompes mains surélevées",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "triceps", "percent": 45 },
+        { "id": "front-delts", "percent": 40 }
+      ],
+      "instructions": [
+        "Descends la poitrine vers le support en pliant les coudes.",
+        "Pousse pour remonter jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Mains sur un banc, une table ou un mur, un peu plus écartées que les épaules.",
+        "Corps aligné de la tête aux talons."
+      ],
+      "tips": [
+        "Plus le support est haut, plus c'est facile : idéal pour débuter.",
+        "Vérifie que le support ne glisse pas."
+      ]
+    },
+    {
+      "id": "decline-push-up",
+      "sourceId": "Decline_Push-Up",
+      "nameFr": "Pompes pieds surélevés",
+      "equipment": "bodyweight",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 60 },
+        { "id": "triceps", "percent": 50 }
+      ],
+      "instructions": [
+        "Descends la poitrine vers le sol en pliant les coudes.",
+        "Pousse pour remonter jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Pieds posés sur un banc, une chaise ou un lit.",
+        "Mains au sol un peu plus écartées que les épaules, corps aligné."
+      ],
+      "tips": [
+        "Ne laisse pas le bas du dos se creuser.",
+        "Plus les pieds sont hauts, plus les épaules travaillent."
+      ]
+    },
+    {
+      "id": "close-grip-push-up",
+      "sourceId": "Push-Ups_-_Close_Triceps_Position",
+      "nameFr": "Pompes serrées (triceps)",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "triceps", "percent": 100 },
+        { "id": "chest", "percent": 60 },
+        { "id": "front-delts", "percent": 40 }
+      ],
+      "instructions": [
+        "Descends en gardant les coudes collés au corps.",
+        "Pousse pour remonter jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Mains au sol sous les épaules, un peu plus serrées que pour des pompes classiques.",
+        "Corps aligné de la tête aux talons."
+      ],
+      "tips": [
+        "Les coudes partent vers l'arrière, pas sur les côtés.",
+        "Trop dur ? Fais-les genoux au sol."
+      ]
+    },
+    {
+      "id": "handstand-push-up",
+      "sourceId": "Handstand_Push-Ups",
+      "nameFr": "Pompes en équilibre contre un mur",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "front-delts", "percent": 100 },
+        { "id": "triceps", "percent": 60 },
+        { "id": "side-delts", "percent": 40 },
+        { "id": "traps", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "traps": "trapèzes supérieurs qui tournent l'omoplate quand les bras poussent au-dessus de la tête"
+      },
+      "instructions": [
+        "Descends lentement la tête vers le sol en pliant les coudes.",
+        "Pousse pour remonter jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Dos au mur, mains au sol à largeur d'épaules, à une main du mur.",
+        "Monte les jambes contre le mur pour te mettre en équilibre sur les mains."
+      ],
+      "tips": [
+        "Exercice avancé : commence par des pompes piquées (fesses en l'air, pieds au sol).",
+        "Pose un coussin sous la tête et descends toujours en contrôlant."
+      ]
+    },
+    {
+      "id": "bench-dip",
+      "sourceId": "Bench_Dips",
+      "nameFr": "Dips entre deux bancs (ou sur une chaise)",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "triceps", "percent": 100 },
+        { "id": "front-delts", "percent": 40 },
+        { "id": "chest", "percent": 30 }
+      ],
+      "instructions": [
+        "Descends les fesses vers le sol en pliant les coudes jusqu'à environ 90°.",
+        "Pousse pour remonter jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Dos au banc ou à une chaise stable, mains sur le bord à largeur de hanches.",
+        "Jambes tendues devant toi, ou pliées pour faciliter."
+      ],
+      "tips": [
+        "Garde le dos près du banc.",
+        "Ne descends pas plus bas que 90° aux coudes : les épaules souffrent vite."
+      ]
+    },
+    {
+      "id": "inverted-row",
+      "sourceId": "Inverted_Row",
+      "nameFr": "Rowing inversé",
+      "equipment": "bodyweight",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "rhomboids", "percent": 100 },
+        { "id": "lats", "percent": 70 },
+        { "id": "biceps", "percent": 40 },
+        { "id": "rear-delts", "percent": 35 }
+      ],
+      "muscleNotes": {
+        "biceps": "biceps qui plient les coudes pendant le tirage",
+        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière"
+      },
+      "instructions": [
+        "Tire la poitrine vers la barre en serrant les omoplates, corps gainé.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Allongé sous une barre basse (Smith, rack ou table solide), mains un peu plus larges que les épaules.",
+        "Corps aligné de la tête aux talons, talons au sol."
+      ],
+      "tips": [
+        "Ne laisse pas les hanches tomber.",
+        "Plie les genoux pour faciliter, surélève les pieds pour durcir."
+      ]
+    },
+    {
+      "id": "bodyweight-squat",
+      "sourceId": "Bodyweight_Squat",
+      "nameFr": "Squat au poids du corps",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 20 }
+      ],
+      "instructions": [
+        "Descends en reculant les hanches et en pliant les genoux, bras tendus devant toi.",
+        "Remonte en poussant avec tout le pied."
+      ],
+      "setup": [
+        "Debout, pieds un peu plus larges que les hanches.",
+        "Pointes de pieds légèrement vers l'extérieur."
+      ],
+      "tips": [
+        "Les genoux suivent la direction des pointes de pieds.",
+        "Les talons restent au sol."
+      ]
+    },
+    {
+      "id": "jump-squat",
+      "sourceId": "Freehand_Jump_Squat",
+      "nameFr": "Squat sauté",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 30 }
+      ],
+      "instructions": [
+        "Descends en squat, puis saute le plus haut possible en tendant les jambes.",
+        "Réceptionne-toi en souplesse, genoux fléchis, et enchaîne."
+      ],
+      "setup": [
+        "Debout, pieds à largeur d'épaules.",
+        "Choisis un sol stable et non glissant."
+      ],
+      "tips": [
+        "Atterris sur l'avant du pied puis le talon, sans bruit.",
+        "Les genoux ne rentrent pas vers l'intérieur à la réception."
+      ]
+    },
+    {
+      "id": "bodyweight-walking-lunge",
+      "sourceId": "Bodyweight_Walking_Lunge",
+      "nameFr": "Fentes marchées au poids du corps",
+      "equipment": "bodyweight",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "hamstrings", "percent": 25 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "instructions": [
+        "Avance d'un grand pas et descends jusqu'à ce que le genou arrière frôle le sol.",
+        "Pousse sur la jambe avant et enchaîne avec l'autre jambe en avançant."
+      ],
+      "setup": [
+        "Debout, mains sur les hanches.",
+        "Prévois un espace dégagé devant toi."
+      ],
+      "tips": [
+        "Le genou avant reste au-dessus du pied.",
+        "Garde le buste droit."
+      ]
+    },
+    {
+      "id": "step-up-knee-raise",
+      "sourceId": "Step-up_with_Knee_Raise",
+      "nameFr": "Montée sur marche avec genou levé",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "glutes", "percent": 100 },
+        { "id": "quads", "percent": 80 },
+        { "id": "hamstrings", "percent": 30 }
+      ],
+      "instructions": [
+        "Monte sur la marche en poussant sur la jambe posée dessus, et lève l'autre genou devant toi.",
+        "Redescends en contrôlant, puis alterne."
+      ],
+      "setup": [
+        "Face à une marche, un banc ou une chaise stable, à hauteur de genou environ.",
+        "Un pied posé à plat dessus."
+      ],
+      "tips": [
+        "Pousse avec la jambe du haut, sans t'élancer avec celle du bas.",
+        "Vérifie que le support ne bouge pas."
+      ]
+    },
+    {
+      "id": "glute-bridge",
+      "sourceId": "Butt_Lift_Bridge",
+      "nameFr": "Pont fessier au sol",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "glutes", "percent": 100 },
+        { "id": "hamstrings", "percent": 40 }
+      ],
+      "instructions": [
+        "Monte les hanches jusqu'à aligner genoux, hanches et épaules, et serre les fessiers.",
+        "Redescends lentement."
+      ],
+      "setup": [
+        "Allongé sur le dos, genoux pliés, pieds à plat à largeur de hanches.",
+        "Bras le long du corps."
+      ],
+      "tips": [
+        "Pousse avec les talons.",
+        "Ne cambre pas le bas du dos en haut."
+      ]
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "sourceId": "Single_Leg_Glute_Bridge",
+      "nameFr": "Pont fessier une jambe",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "glutes", "percent": 100 },
+        { "id": "hamstrings", "percent": 45 }
+      ],
+      "instructions": [
+        "Monte les hanches en poussant sur le pied au sol, l'autre jambe tendue en l'air.",
+        "Redescends lentement, puis change de jambe après la série."
+      ],
+      "setup": [
+        "Allongé sur le dos, un genou plié pied au sol, l'autre jambe tendue.",
+        "Bras le long du corps."
+      ],
+      "tips": [
+        "Les hanches restent à la même hauteur, sans pencher d'un côté.",
+        "Pousse avec le talon."
+      ]
+    },
+    {
+      "id": "donkey-kick",
+      "sourceId": "Glute_Kickback",
+      "nameFr": "Kickback fessier à quatre pattes",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "glutes", "percent": 100 },
+        { "id": "hamstrings", "percent": 35 }
+      ],
+      "instructions": [
+        "Pousse un pied vers le plafond, genou plié, en serrant le fessier.",
+        "Redescends lentement, puis change de jambe après la série."
+      ],
+      "setup": [
+        "À quatre pattes sur un tapis, mains sous les épaules, genoux sous les hanches.",
+        "Dos plat."
+      ],
+      "tips": [
+        "Ne cambre pas le bas du dos pour monter la jambe plus haut.",
+        "Garde le ventre serré."
+      ]
+    },
+    {
+      "id": "superman",
+      "sourceId": "Superman",
+      "nameFr": "Superman",
+      "category": "strength",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lower-back", "percent": 100 },
+        { "id": "glutes", "percent": 50 },
+        { "id": "hamstrings", "percent": 30 }
+      ],
+      "instructions": [
+        "Décolle en même temps les bras, la poitrine et les jambes du sol, et tiens 2 secondes.",
+        "Redescends lentement."
+      ],
+      "setup": [
+        "Allongé sur le ventre sur un tapis.",
+        "Bras tendus devant toi, jambes tendues."
+      ],
+      "tips": [
+        "Monte peu haut : le but n'est pas de cambrer au maximum.",
+        "Regarde le sol pour garder la nuque alignée."
+      ]
+    },
+    {
+      "id": "dead-bug",
+      "sourceId": "Dead_Bug",
+      "nameFr": "Dead bug",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 30 }
+      ],
+      "instructions": [
+        "Tends un bras derrière la tête et la jambe opposée vers le sol, sans les poser.",
+        "Reviens au centre et alterne."
+      ],
+      "setup": [
+        "Allongé sur le dos, bras tendus vers le plafond.",
+        "Genoux pliés à 90° au-dessus des hanches."
+      ],
+      "tips": [
+        "Le bas du dos reste collé au sol pendant toute la série.",
+        "Va lentement et souffle en tendant."
+      ]
+    },
+    {
+      "id": "mountain-climber",
+      "sourceId": "Mountain_Climbers",
+      "nameFr": "Mountain climbers",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 7.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "abs", "percent": 60 },
+        { "id": "front-delts", "percent": 40 },
+        { "id": "chest", "percent": 25 },
+        { "id": "hamstrings", "percent": 25 }
+      ],
+      "muscleNotes": {
+        "abs": "abdominaux en gainage et pour ramener les genoux vers la poitrine"
+      },
+      "instructions": [
+        "Ramène un genou vers la poitrine, puis change de jambe rapidement, comme si tu courais.",
+        "Garde un rythme régulier pendant toute la durée."
+      ],
+      "setup": [
+        "En position de pompe, mains sous les épaules.",
+        "Corps aligné de la tête aux talons."
+      ],
+      "tips": [
+        "Les hanches restent basses, sans monter vers le plafond.",
+        "Les épaules restent au-dessus des mains."
+      ]
+    },
+    {
+      "id": "burpee",
+      "sourceId": "Burpees",
+      "nameFr": "Burpees",
+      "imageFrom": "Pushups",
+      "measure": "added_weight_reps",
+      "met": 7.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "chest", "percent": 50 },
+        { "id": "front-delts", "percent": 40 },
+        { "id": "abs", "percent": 40 },
+        { "id": "hamstrings", "percent": 30 },
+        { "id": "calves", "percent": 30 },
+        { "id": "triceps", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "glutes": "fessiers qui redressent les hanches pour se relever et sauter",
+        "triceps": "triceps qui tendent les bras pendant la pompe"
+      },
+      "instructions": [
+        "Accroupis-toi, pose les mains, saute les pieds en arrière et fais une pompe.",
+        "Ramène les pieds vers les mains et saute bras en l'air."
+      ],
+      "setup": [
+        "Debout, pieds à largeur d'épaules.",
+        "Un sol stable et un peu d'espace autour de toi."
+      ],
+      "tips": [
+        "Garde le corps gainé quand les pieds partent en arrière.",
+        "Trop dur ? Supprime la pompe ou le saut."
+      ]
+    },
+    {
+      "id": "jumping-jack",
+      "sourceId": "Jumping_Jacks",
+      "nameFr": "Jumping jacks",
+      "category": "cardio",
+      "imageFrom": "Star_Jump",
+      "measure": "duration",
+      "met": 7.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "calves", "percent": 70 },
+        { "id": "side-delts", "percent": 40 },
+        { "id": "abductors", "percent": 40 },
+        { "id": "adductors", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "abductors": "abducteurs qui écartent les jambes à chaque saut",
+        "adductors": "adducteurs qui ramènent les jambes l'une contre l'autre"
+      },
+      "instructions": [
+        "Saute en écartant les jambes et en montant les bras au-dessus de la tête.",
+        "Saute à nouveau pour revenir jambes serrées, bras le long du corps."
+      ],
+      "setup": [
+        "Debout, pieds joints, bras le long du corps.",
+        "Un sol stable et non glissant."
+      ],
+      "tips": [
+        "Atterris en souplesse sur l'avant du pied.",
+        "Garde un rythme régulier plutôt que rapide."
+      ]
+    },
+    {
+      "id": "jump-rope",
+      "sourceId": "Rope_Jumping",
+      "nameFr": "Corde à sauter",
+      "measure": "duration",
+      "met": 11.8,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "calves", "percent": 90 },
+        { "id": "hamstrings", "percent": 30 },
+        { "id": "forearms", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "forearms": "avant-bras qui font tourner la corde avec les poignets"
+      },
+      "instructions": [
+        "Saute juste assez pour laisser passer la corde, sur l'avant des pieds.",
+        "Fais tourner la corde avec les poignets, coudes près du corps."
+      ],
+      "setup": [
+        "Règle la longueur : un pied sur le milieu de la corde, les poignées arrivent aux aisselles.",
+        "Un sol plat et assez de hauteur au-dessus de toi."
+      ],
+      "tips": [
+        "Les talons ne touchent pas le sol.",
+        "Commence par de courtes séries, les mollets fatiguent vite."
       ]
     }
   ]
