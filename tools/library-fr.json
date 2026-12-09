@@ -2012,6 +2012,603 @@
         "Les coudes restent pointés vers le haut et près de la tête.",
         "Serre le ventre pour ne pas cambrer le dos."
       ]
+    },
+    {
+      "id": "back-squat",
+      "sourceId": "Barbell_Squat",
+      "nameFr": "Squat barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "adductors", "percent": 35 },
+        { "id": "hamstrings", "percent": 25 },
+        { "id": "lower-back", "percent": 25 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "muscleNotes": {
+        "adductors": "grand adducteur qui aide à l'extension de la hanche en bas du squat"
+      },
+      "instructions": [
+        "Descends en reculant les hanches et en pliant les genoux, jusqu'à ce que les cuisses soient au moins parallèles au sol.",
+        "Remonte en poussant avec tout le pied, buste droit."
+      ],
+      "setup": [
+        "Barre dans le rack à hauteur d'épaules ; place-la sur le haut du dos, pas sur la nuque.",
+        "Recule de deux pas, pieds un peu plus larges que les hanches, pointes légèrement vers l'extérieur."
+      ],
+      "tips": [
+        "Les genoux suivent la direction des pointes de pieds.",
+        "Garde le dos droit et les talons au sol.",
+        "Règle les barres de sécurité du rack juste sous la position basse."
+      ]
+    },
+    {
+      "id": "front-squat",
+      "sourceId": "Front_Barbell_Squat",
+      "nameFr": "Squat avant barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 50 },
+        { "id": "abs", "percent": 25 },
+        { "id": "hamstrings", "percent": 20 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "muscleNotes": {
+        "abs": "abdominaux en gainage pour garder le buste droit sous la barre"
+      },
+      "instructions": [
+        "Descends en pliant les genoux, buste bien droit, jusqu'à ce que les cuisses soient parallèles au sol.",
+        "Remonte en poussant avec tout le pied, coudes hauts."
+      ],
+      "setup": [
+        "Barre dans le rack à hauteur d'épaules, posée sur l'avant des épaules contre le cou.",
+        "Coudes hauts devant toi, doigts sous la barre, pieds à largeur d'épaules."
+      ],
+      "tips": [
+        "Si les coudes tombent, la barre glisse : garde-les hauts.",
+        "Règle les barres de sécurité du rack juste sous la position basse."
+      ]
+    },
+    {
+      "id": "smith-squat",
+      "sourceId": "Smith_Machine_Squat",
+      "nameFr": "Squat à la Smith",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 25 },
+        { "id": "lower-back", "percent": 15 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "instructions": [
+        "Descends en pliant les genoux jusqu'à ce que les cuisses soient parallèles au sol.",
+        "Remonte en poussant avec tout le pied."
+      ],
+      "setup": [
+        "Barre sur le haut du dos, pieds un peu en avant de la barre, à largeur d'épaules.",
+        "Déverrouille la barre en la tournant ; règle les butées juste sous la position basse."
+      ],
+      "tips": [
+        "Les genoux suivent la direction des pointes de pieds.",
+        "Garde le dos droit et les talons au sol."
+      ]
+    },
+    {
+      "id": "goblet-squat",
+      "sourceId": "Goblet_Squat",
+      "nameFr": "Goblet squat",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 20 },
+        { "id": "front-delts", "percent": 15 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "instructions": [
+        "Descends entre tes jambes, buste droit, jusqu'à ce que les coudes frôlent les genoux.",
+        "Remonte en poussant avec tout le pied."
+      ],
+      "setup": [
+        "Tiens un kettlebell ou un haltère contre la poitrine, à deux mains.",
+        "Pieds un peu plus larges que les hanches, pointes légèrement vers l'extérieur."
+      ],
+      "tips": [
+        "Garde la charge collée à la poitrine et le dos droit.",
+        "Les talons restent au sol pendant toute la série."
+      ]
+    },
+    {
+      "id": "romanian-deadlift",
+      "sourceId": "Romanian_Deadlift",
+      "nameFr": "Soulevé de terre roumain",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "lower-back", "percent": 40 },
+        { "id": "forearms", "percent": 25 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "muscleNotes": {
+        "forearms": "fléchisseurs des doigts qui tiennent la barre"
+      },
+      "instructions": [
+        "Recule les hanches et descends la barre le long des cuisses, dos droit, genoux à peine fléchis.",
+        "Remonte en poussant les hanches vers l'avant dès que tu sens l'étirement derrière les cuisses."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches, barre tenue devant les cuisses.",
+        "Mains à largeur d'épaules, genoux légèrement fléchis."
+      ],
+      "tips": [
+        "La barre reste collée aux jambes du début à la fin.",
+        "Arrête la descente dès que le dos commence à s'arrondir."
+      ]
+    },
+    {
+      "id": "dumbbell-stiff-leg-deadlift",
+      "sourceId": "Stiff-Legged_Dumbbell_Deadlift",
+      "nameFr": "Soulevé de terre jambes tendues haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 },
+        { "id": "glutes", "percent": 65 },
+        { "id": "lower-back", "percent": 40 }
+      ],
+      "instructions": [
+        "Recule les hanches et descends les haltères le long des jambes, dos droit.",
+        "Remonte en poussant les hanches vers l'avant."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Un haltère dans chaque main devant les cuisses, genoux très légèrement fléchis."
+      ],
+      "tips": [
+        "Arrête la descente dès que le dos commence à s'arrondir.",
+        "Garde les haltères près des jambes."
+      ]
+    },
+    {
+      "id": "sumo-deadlift",
+      "sourceId": "Sumo_Deadlift",
+      "nameFr": "Soulevé de terre sumo",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 },
+        { "id": "glutes", "percent": 90 },
+        { "id": "quads", "percent": 70 },
+        { "id": "adductors", "percent": 70 },
+        { "id": "lower-back", "percent": 60 },
+        { "id": "traps", "percent": 40 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "rhomboids", "percent": 25 }
+      ],
+      "instructions": [
+        "Pousse dans le sol avec les jambes en écartant les genoux, et redresse-toi barre collée aux jambes.",
+        "Redescends en contrôlant, dos droit."
+      ],
+      "setup": [
+        "Pieds très écartés, pointes vers l'extérieur, barre au-dessus du milieu des pieds.",
+        "Mains à l'intérieur des jambes, à largeur d'épaules, dos droit, poitrine sortie."
+      ],
+      "tips": [
+        "Les genoux suivent la direction des pointes de pieds.",
+        "Le dos ne doit jamais s'arrondir : si c'est le cas, allège.",
+        "Ne cambre pas en haut : arrête-toi debout, droit."
+      ]
+    },
+    {
+      "id": "good-morning",
+      "sourceId": "Good_Morning",
+      "nameFr": "Good morning",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 },
+        { "id": "lower-back", "percent": 60 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "abs", "percent": 15 }
+      ],
+      "instructions": [
+        "Penche le buste vers l'avant en reculant les hanches, dos droit, jusqu'à presque l'horizontale.",
+        "Redresse-toi en poussant les hanches vers l'avant."
+      ],
+      "setup": [
+        "Barre sur le haut du dos, comme pour un squat.",
+        "Pieds à largeur de hanches, genoux légèrement fléchis."
+      ],
+      "tips": [
+        "Commence très léger : c'est un exercice exigeant pour le bas du dos.",
+        "Arrête la descente dès que le dos commence à s'arrondir."
+      ]
+    },
+    {
+      "id": "hip-thrust",
+      "sourceId": "Barbell_Hip_Thrust",
+      "nameFr": "Hip thrust barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "glutes", "percent": 100 },
+        { "id": "hamstrings", "percent": 35 },
+        { "id": "quads", "percent": 30 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "muscleNotes": {
+        "quads": "quadriceps qui maintiennent l'angle des genoux pendant la poussée"
+      },
+      "instructions": [
+        "Pousse les hanches vers le haut jusqu'à aligner genoux, hanches et épaules, et serre les fessiers.",
+        "Redescends lentement sans poser les fesses au sol."
+      ],
+      "setup": [
+        "Haut du dos appuyé contre un banc, barre sur le pli des hanches avec une mousse de protection.",
+        "Pieds à plat à largeur de hanches, genoux pliés à environ 90° en position haute."
+      ],
+      "tips": [
+        "Ne cambre pas en haut : le menton reste rentré, regard vers l'avant.",
+        "Pousse avec les talons."
+      ]
+    },
+    {
+      "id": "barbell-glute-bridge",
+      "sourceId": "Barbell_Glute_Bridge",
+      "nameFr": "Pont fessier barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "glutes", "percent": 100 },
+        { "id": "hamstrings", "percent": 35 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "instructions": [
+        "Pousse les hanches vers le haut et serre les fessiers en haut.",
+        "Redescends lentement jusqu'à frôler le sol."
+      ],
+      "setup": [
+        "Allongé sur le dos au sol, barre sur le pli des hanches avec une mousse de protection.",
+        "Genoux pliés, pieds à plat à largeur de hanches."
+      ],
+      "tips": [
+        "Ne cambre pas le bas du dos en haut du mouvement.",
+        "Pousse avec les talons."
+      ]
+    },
+    {
+      "id": "dumbbell-lunge",
+      "sourceId": "Dumbbell_Lunges",
+      "nameFr": "Fentes avant haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "hamstrings", "percent": 25 },
+        { "id": "adductors", "percent": 20 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "muscleNotes": {
+        "adductors": "adducteurs qui stabilisent la hanche sur une jambe"
+      },
+      "instructions": [
+        "Fais un grand pas en avant et descends jusqu'à ce que le genou arrière frôle le sol.",
+        "Pousse sur la jambe avant pour revenir, puis alterne."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Un haltère dans chaque main le long du corps."
+      ],
+      "tips": [
+        "Le genou avant reste au-dessus du pied, sans rentrer vers l'intérieur.",
+        "Garde le buste droit."
+      ]
+    },
+    {
+      "id": "barbell-walking-lunge",
+      "sourceId": "Barbell_Walking_Lunge",
+      "nameFr": "Fentes marchées barre",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "hamstrings", "percent": 25 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "instructions": [
+        "Avance d'un grand pas et descends jusqu'à ce que le genou arrière frôle le sol.",
+        "Pousse sur la jambe avant et enchaîne avec l'autre jambe en avançant."
+      ],
+      "setup": [
+        "Barre sur le haut du dos, comme pour un squat.",
+        "Prévois un espace dégagé devant toi."
+      ],
+      "tips": [
+        "Le genou avant reste au-dessus du pied.",
+        "Garde le buste droit et avance à un rythme régulier.",
+        "Commence léger : l'équilibre est plus difficile qu'il n'y paraît."
+      ]
+    },
+    {
+      "id": "dumbbell-reverse-lunge",
+      "sourceId": "Dumbbell_Rear_Lunge",
+      "nameFr": "Fentes arrière haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 75 },
+        { "id": "hamstrings", "percent": 30 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "instructions": [
+        "Fais un grand pas en arrière et descends jusqu'à ce que le genou arrière frôle le sol.",
+        "Pousse sur la jambe avant pour revenir, puis alterne."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches.",
+        "Un haltère dans chaque main le long du corps."
+      ],
+      "tips": [
+        "Le poids reste sur la jambe avant.",
+        "Garde le buste droit pendant la descente."
+      ]
+    },
+    {
+      "id": "dumbbell-split-squat",
+      "sourceId": "Split_Squat_with_Dumbbells",
+      "nameFr": "Fente statique haltères (split squat)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "hamstrings", "percent": 25 }
+      ],
+      "instructions": [
+        "Descends à la verticale jusqu'à ce que le genou arrière frôle le sol.",
+        "Remonte en poussant sur la jambe avant, puis change de jambe après la série."
+      ],
+      "setup": [
+        "Un pied devant, un pied derrière, écartés d'un grand pas.",
+        "Un haltère dans chaque main le long du corps. Variante bulgare : pied arrière posé sur un banc."
+      ],
+      "tips": [
+        "Les pieds ne bougent pas pendant la série.",
+        "Le genou avant reste au-dessus du pied, buste droit."
+      ]
+    },
+    {
+      "id": "dumbbell-step-up",
+      "sourceId": "Dumbbell_Step_Ups",
+      "nameFr": "Montées sur banc haltères",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "hamstrings", "percent": 25 },
+        { "id": "calves", "percent": 15 }
+      ],
+      "instructions": [
+        "Monte sur le banc en poussant sur la jambe posée dessus, jusqu'à te tenir debout.",
+        "Redescends lentement avec l'autre jambe, puis alterne."
+      ],
+      "setup": [
+        "Banc ou box stable à hauteur de genou environ.",
+        "Un haltère dans chaque main le long du corps."
+      ],
+      "tips": [
+        "Pousse avec la jambe du haut, sans t'élancer avec celle du bas.",
+        "Vérifie que le banc ne bouge pas avant de commencer."
+      ]
+    },
+    {
+      "id": "seated-leg-curl",
+      "sourceId": "Seated_Leg_Curl",
+      "nameFr": "Leg curl assis (machine)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 },
+        { "id": "calves", "percent": 15 }
+      ],
+      "muscleNotes": {
+        "calves": "le gastrocnémien (mollet) aide à plier le genou"
+      },
+      "instructions": [
+        "Plie les genoux pour ramener le boudin sous le siège.",
+        "Reviens lentement jusqu'à presque tendre les jambes."
+      ],
+      "setup": [
+        "Règle le dossier pour que les genoux soient alignés avec l'axe de la machine.",
+        "Boudin du bas sur le bas des mollets, boudin du haut bloquant les cuisses."
+      ],
+      "tips": [
+        "Ne laisse pas la charge remonter d'un coup.",
+        "Garde le dos contre le dossier et tiens les poignées."
+      ]
+    },
+    {
+      "id": "standing-leg-curl",
+      "sourceId": "Standing_Leg_Curl",
+      "nameFr": "Leg curl debout (machine)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 },
+        { "id": "calves", "percent": 15 }
+      ],
+      "muscleNotes": {
+        "calves": "le gastrocnémien (mollet) aide à plier le genou"
+      },
+      "instructions": [
+        "Plie le genou pour ramener le talon vers les fesses.",
+        "Redescends lentement, puis change de jambe après la série."
+      ],
+      "setup": [
+        "Debout face à la machine, cuisse contre le coussin, mains sur les poignées.",
+        "Boudin au-dessus du talon, genou aligné avec l'axe de la machine."
+      ],
+      "tips": [
+        "Le bassin reste immobile : ne cambre pas pour monter.",
+        "Contrôle la descente."
+      ]
+    },
+    {
+      "id": "cable-glute-kickback",
+      "sourceId": "One-Legged_Cable_Kickback",
+      "nameFr": "Kickback fessier à la poulie",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "glutes", "percent": 100 },
+        { "id": "hamstrings", "percent": 40 }
+      ],
+      "instructions": [
+        "Pousse la jambe vers l'arrière et un peu vers le haut en serrant le fessier.",
+        "Reviens lentement, puis change de jambe après la série."
+      ],
+      "setup": [
+        "Attache une sangle de cheville à la poulie basse.",
+        "Debout face à la poulie, mains sur le support, buste légèrement penché."
+      ],
+      "tips": [
+        "Ne cambre pas le bas du dos pour monter la jambe plus haut.",
+        "Garde la jambe d'appui légèrement fléchie."
+      ]
+    },
+    {
+      "id": "standing-calf-raise",
+      "sourceId": "Standing_Calf_Raises",
+      "nameFr": "Extension mollets debout (machine)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "calves", "percent": 100 }
+      ],
+      "instructions": [
+        "Monte sur la pointe des pieds le plus haut possible et marque une pause.",
+        "Redescends lentement, talons sous le niveau de la cale."
+      ],
+      "setup": [
+        "Épaules sous les coussins, avant des pieds sur la cale, talons dans le vide.",
+        "Jambes presque tendues."
+      ],
+      "tips": [
+        "Pas de rebond en bas : la descente lente fait le travail.",
+        "Les genoux restent fixes."
+      ]
+    },
+    {
+      "id": "seated-calf-raise",
+      "sourceId": "Seated_Calf_Raise",
+      "nameFr": "Extension mollets assis (machine)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "calves", "percent": 100 }
+      ],
+      "instructions": [
+        "Monte sur la pointe des pieds le plus haut possible et marque une pause.",
+        "Redescends lentement pour étirer les mollets."
+      ],
+      "setup": [
+        "Assis, avant des pieds sur la cale, coussin posé sur le bas des cuisses.",
+        "Déverrouille la sécurité en montant légèrement les talons."
+      ],
+      "tips": [
+        "Pas de rebond en bas.",
+        "Remets la sécurité avant de sortir de la machine."
+      ]
+    },
+    {
+      "id": "leg-press-calf-raise",
+      "sourceId": "Calf_Press_On_The_Leg_Press_Machine",
+      "nameFr": "Mollets à la presse",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "calves", "percent": 100 }
+      ],
+      "instructions": [
+        "Pousse la plateforme avec la pointe des pieds le plus loin possible.",
+        "Reviens lentement en laissant les talons descendre."
+      ],
+      "setup": [
+        "Installé à la presse, seul l'avant des pieds sur le bas de la plateforme.",
+        "Jambes presque tendues ; garde les sécurités en place si la machine le permet."
+      ],
+      "tips": [
+        "Ne plie pas les genoux : seules les chevilles bougent.",
+        "Pieds bien posés : un pied qui glisse fait retomber la charge."
+      ]
+    },
+    {
+      "id": "kettlebell-swing",
+      "sourceId": "One-Arm_Kettlebell_Swings",
+      "nameFr": "Swing kettlebell un bras",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 },
+        { "id": "glutes", "percent": 90 },
+        { "id": "lower-back", "percent": 40 },
+        { "id": "forearms", "percent": 25 },
+        { "id": "front-delts", "percent": 20 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "muscleNotes": {
+        "forearms": "fléchisseurs des doigts qui tiennent le kettlebell"
+      },
+      "instructions": [
+        "Laisse le kettlebell passer entre les jambes en reculant les hanches.",
+        "Pousse les hanches vers l'avant d'un coup sec pour le faire monter à hauteur de poitrine."
+      ],
+      "setup": [
+        "Pieds un peu plus larges que les hanches, kettlebell au sol devant toi.",
+        "Dos droit, genoux légèrement fléchis, kettlebell tenu d'une main."
+      ],
+      "tips": [
+        "Ce sont les hanches qui lancent le kettlebell, pas le bras.",
+        "Garde le dos droit en bas du mouvement.",
+        "Vérifie que personne n'est devant ou derrière toi."
+      ]
+    },
+    {
+      "id": "single-leg-kettlebell-deadlift",
+      "sourceId": "Kettlebell_One-Legged_Deadlift",
+      "nameFr": "Soulevé de terre une jambe kettlebell",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 },
+        { "id": "glutes", "percent": 80 },
+        { "id": "lower-back", "percent": 30 }
+      ],
+      "instructions": [
+        "Penche le buste vers l'avant en levant la jambe libre derrière toi, dos droit.",
+        "Redresse-toi en serrant le fessier de la jambe d'appui, puis change de côté après la série."
+      ],
+      "setup": [
+        "Debout sur une jambe, genou légèrement fléchi.",
+        "Kettlebell dans la main opposée à la jambe d'appui."
+      ],
+      "tips": [
+        "Les hanches restent face au sol, sans s'ouvrir sur le côté.",
+        "Commence léger : l'équilibre compte autant que la force."
+      ]
     }
   ]
 }
