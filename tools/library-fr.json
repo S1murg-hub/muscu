@@ -281,6 +281,279 @@
         "Ne t'appuie pas sur les poignées : elles servent seulement à l'équilibre.",
         "Pour descendre, arrête complètement la machine."
       ]
+    },
+    {
+      "id": "lying-leg-curl",
+      "sourceId": "Lying_Leg_Curls",
+      "nameFr": "Leg curl allongé (machine)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 },
+        { "id": "calves", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "calves": "le gastrocnémien (mollet) aide à plier le genou"
+      },
+      "instructions": [
+        "Plie les genoux pour ramener le boudin vers les fesses.",
+        "Redescends lentement jusqu'à presque tendre les jambes."
+      ],
+      "setup": [
+        "Allongé sur le ventre, genoux juste au bord du banc, alignés avec l'axe de la machine.",
+        "Le boudin repose sur le bas des mollets, au-dessus des chevilles ; tiens les poignées."
+      ],
+      "tips": [
+        "Garde le bassin plaqué contre le banc : s'il se soulève, la charge est trop lourde.",
+        "Ne laisse pas la charge retomber en bas du mouvement."
+      ]
+    },
+    {
+      "id": "hack-squat",
+      "sourceId": "Hack_Squat",
+      "nameFr": "Hack squat (machine)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 55 },
+        { "id": "adductors", "percent": 25 },
+        { "id": "hamstrings", "percent": 20 },
+        { "id": "calves", "percent": 10 }
+      ],
+      "muscleNotes": {
+        "adductors": "grand adducteur qui aide à l'extension de la hanche en bas du mouvement"
+      },
+      "instructions": [
+        "Descends en pliant les genoux jusqu'à ce que les cuisses soient au moins parallèles à la plateforme.",
+        "Remonte en poussant avec tout le pied, sans verrouiller les genoux."
+      ],
+      "setup": [
+        "Dos et épaules plaqués contre les coussins.",
+        "Pieds à largeur d'épaules au milieu de la plateforme, puis déverrouille les sécurités."
+      ],
+      "tips": [
+        "Les genoux suivent la direction des pointes de pieds, sans rentrer vers l'intérieur.",
+        "Les talons restent collés à la plateforme pendant toute la série.",
+        "Remets les sécurités avant de sortir de la machine."
+      ]
+    },
+    {
+      "id": "hip-adduction-machine",
+      "sourceId": "Thigh_Adductor",
+      "nameFr": "Adduction hanche (machine)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "adductors", "percent": 100 },
+        { "id": "glutes", "percent": 20 },
+        { "id": "hamstrings", "percent": 15 }
+      ],
+      "instructions": [
+        "Serre les jambes l'une contre l'autre en contrôlant le mouvement.",
+        "Rouvre lentement jusqu'à sentir l'étirement à l'intérieur des cuisses."
+      ],
+      "setup": [
+        "Assis, dos contre le dossier, les coussins contre l'intérieur des genoux.",
+        "Règle l'ouverture de départ pour sentir un léger étirement, pas plus."
+      ],
+      "tips": [
+        "Ne referme pas d'un coup sec et ne laisse pas la charge écarter tes jambes brutalement.",
+        "Reste assis droit, sans te pencher en avant pour forcer."
+      ]
+    },
+    {
+      "id": "hip-abduction-machine",
+      "sourceId": "Thigh_Abductor",
+      "nameFr": "Abduction hanche (machine)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abductors", "percent": 100 },
+        { "id": "glutes", "percent": 70 }
+      ],
+      "instructions": [
+        "Écarte les jambes vers l'extérieur aussi loin que possible en contrôlant.",
+        "Reviens lentement, sans laisser les poids se toucher."
+      ],
+      "setup": [
+        "Assis, dos contre le dossier, les coussins contre l'extérieur des genoux.",
+        "Jambes serrées au départ, mains sur les poignées."
+      ],
+      "tips": [
+        "Ne donne pas d'élan avec le buste : seules les jambes bougent.",
+        "Marque une courte pause en position écartée pour mieux sentir les fessiers."
+      ]
+    },
+    {
+      "id": "smith-calf-raise",
+      "sourceId": "Smith_Machine_Calf_Raise",
+      "nameFr": "Extension mollets debout (Smith)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "calves", "percent": 100 }
+      ],
+      "instructions": [
+        "Monte sur la pointe des pieds le plus haut possible et marque une pause.",
+        "Redescends lentement, talons sous le niveau de la cale, pour étirer les mollets."
+      ],
+      "setup": [
+        "Place une cale ou un step sous la barre de la Smith.",
+        "Barre sur le haut du dos, avant des pieds sur la cale, talons dans le vide."
+      ],
+      "tips": [
+        "Garde les genoux presque tendus et fixes pendant toute la série.",
+        "Pas de rebond en bas : la descente lente fait le travail."
+      ]
+    },
+    {
+      "id": "back-extension",
+      "sourceId": "Hyperextensions_Back_Extensions",
+      "nameFr": "Extension dos (banc à lombaires)",
+      "equipment": "other",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "lower-back", "percent": 100 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 50 }
+      ],
+      "instructions": [
+        "Descends le buste vers le sol en pliant les hanches, dos droit.",
+        "Remonte jusqu'à aligner le buste avec les jambes, pas plus haut."
+      ],
+      "setup": [
+        "Règle le coussin pour qu'il arrive juste sous les hanches, pieds bloqués sous les rouleaux.",
+        "Pour lester, tiens un disque contre la poitrine, bras croisés."
+      ],
+      "tips": [
+        "Ne cambre pas en haut du mouvement : arrête-toi quand le corps est droit.",
+        "Monte et descends lentement, sans élan."
+      ]
+    },
+    {
+      "id": "cable-curl",
+      "sourceId": "Standing_Biceps_Cable_Curl",
+      "nameFr": "Curl biceps à la poulie",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 25 }
+      ],
+      "muscleNotes": {
+        "forearms": "brachio-radial et fléchisseurs du poignet qui aident à plier le coude"
+      },
+      "instructions": [
+        "Plie les coudes pour monter la barre vers les épaules.",
+        "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Accroche une barre droite ou EZ à la poulie basse.",
+        "Debout face à la poulie, prise en supination (paumes vers le haut), coudes collés au corps."
+      ],
+      "tips": [
+        "Les coudes ne bougent pas : seuls les avant-bras montent.",
+        "Ne te penche pas en arrière pour monter la charge."
+      ]
+    },
+    {
+      "id": "seated-dumbbell-press",
+      "sourceId": "Seated_Dumbbell_Press",
+      "nameFr": "Développé épaules haltères assis",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "front-delts", "percent": 100 },
+        { "id": "side-delts", "percent": 50 },
+        { "id": "triceps", "percent": 50 },
+        { "id": "traps", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "traps": "trapèzes supérieurs qui tournent l'omoplate quand les bras montent au-dessus de la tête"
+      },
+      "instructions": [
+        "Pousse les haltères au-dessus de la tête jusqu'à presque tendre les bras.",
+        "Redescends lentement jusqu'à hauteur des oreilles."
+      ],
+      "setup": [
+        "Dossier presque vertical, dos bien calé contre lui.",
+        "Haltères posés sur les cuisses, puis amène-les à hauteur d'épaules, paumes vers l'avant."
+      ],
+      "tips": [
+        "Ne cambre pas le bas du dos pour pousser : garde-le contre le dossier.",
+        "Ne cogne pas les haltères en haut, et contrôle la descente."
+      ]
+    },
+    {
+      "id": "cable-crossover",
+      "sourceId": "Cable_Crossover",
+      "nameFr": "Écartés à la poulie",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 40 }
+      ],
+      "instructions": [
+        "Ramène les poignées l'une vers l'autre devant toi, en arc de cercle, bras légèrement fléchis.",
+        "Rouvre lentement jusqu'à sentir l'étirement des pectoraux."
+      ],
+      "setup": [
+        "Poulies réglées en position haute, une poignée dans chaque main.",
+        "Un pied devant l'autre au milieu des deux poulies, buste un peu penché vers l'avant."
+      ],
+      "tips": [
+        "Garde le même angle aux coudes du début à la fin : ce n'est pas un développé.",
+        "Ne laisse pas les bras partir trop loin en arrière à l'ouverture."
+      ]
+    },
+    {
+      "id": "overhead-cable-triceps-extension",
+      "sourceId": "Cable_Rope_Overhead_Triceps_Extension",
+      "nameFr": "Extension triceps au-dessus de la tête (poulie)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "triceps", "percent": 100 }
+      ],
+      "instructions": [
+        "Tends les bras vers l'avant et le haut jusqu'à l'extension complète.",
+        "Reviens lentement derrière la tête jusqu'à sentir l'étirement des triceps."
+      ],
+      "setup": [
+        "Accroche la corde à la poulie basse ou à mi-hauteur.",
+        "Dos à la poulie, un pied devant l'autre, corde derrière la tête, coudes vers l'avant."
+      ],
+      "tips": [
+        "Les coudes restent pointés vers l'avant et près de la tête.",
+        "Garde le ventre serré pour ne pas cambrer le dos."
+      ]
+    },
+    {
+      "id": "ez-bar-skullcrusher",
+      "sourceId": "EZ-Bar_Skullcrusher",
+      "nameFr": "Skullcrusher (barre EZ)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "triceps", "percent": 100 },
+        { "id": "forearms", "percent": 15 }
+      ],
+      "instructions": [
+        "Plie les coudes pour descendre la barre vers le front.",
+        "Tends les bras pour remonter, sans bouger les coudes."
+      ],
+      "setup": [
+        "Allongé sur un banc plat, pieds au sol.",
+        "Barre EZ tenue bras tendus au-dessus de la poitrine, prise serrée sur les parties inclinées."
+      ],
+      "tips": [
+        "Descends lentement : la barre passe près de la tête.",
+        "Les coudes restent serrés et pointés vers le plafond.",
+        "En cas de doute sur la charge, demande à quelqu'un de te surveiller."
+      ]
     }
   ]
 }
