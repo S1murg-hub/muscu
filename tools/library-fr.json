@@ -1,21 +1,29 @@
 {
-  "comment": "Liste des exercices de la bibliothèque, écrite à la main. Le script tools/build-library.ps1 la complète avec Free Exercise DB et produit data/exercises.json. Champs facultatifs, utilisés quand sourceId vaut null ou pour corriger la source : nameEn, equipment, category, level, imageFrom (exercice source dont on emprunte l'image).",
+  "comment": "Liste des exercices de la bibliothèque, écrite à la main. Le script tools/build-library.ps1 la complète avec Free Exercise DB et produit data/exercises.json. Muscles : partir des muscles principaux et secondaires de Free Exercise DB, puis attribuer les pourcentages ; customMuscles (raison) autorise un écart à cette règle. Champs facultatifs, utilisés quand sourceId vaut null ou pour corriger la source : nameEn, equipment, category, level, imageFrom (exercice dont on emprunte l'image), musclesFrom (exercice dont on suit la convention de muscles).",
   "exercises": [
     {
       "id": "incline-dumbbell-press",
       "sourceId": "Incline_Dumbbell_Press",
       "nameFr": "Développé couché incliné haltères",
       "measure": "weight_reps",
-      "met": 6.0,
+      "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
         { "id": "front-delts", "percent": 60 },
         { "id": "triceps", "percent": 40 }
       ],
       "instructions": [
-        "Assieds-toi sur un banc incliné à 30-45°, un haltère dans chaque main à hauteur de poitrine.",
-        "Pousse les haltères vers le haut jusqu'à tendre les bras, sans cogner les haltères.",
+        "Pousse les haltères vers le haut jusqu'à tendre les bras, sans les cogner.",
         "Redescends lentement jusqu'à sentir l'étirement des pectoraux, coudes à environ 45° du buste."
+      ],
+      "setup": [
+        "Dossier incliné à 30-45°, pas plus : au-delà, les épaules prennent le relais.",
+        "Assieds-toi, haltères posés sur les cuisses, puis bascule en arrière en les amenant à hauteur de poitrine."
+      ],
+      "tips": [
+        "Garde les omoplates serrées et les pieds au sol pendant toute la série.",
+        "N'écarte pas les coudes à 90° : c'est la position qui fatigue le plus les épaules.",
+        "En fin de série, ramène les haltères sur les cuisses avant de te redresser."
       ]
     },
     {
@@ -23,27 +31,33 @@
       "sourceId": "Wide-Grip_Lat_Pulldown",
       "nameFr": "Tirage poitrine poulie haute",
       "measure": "weight_reps",
-      "met": 6.0,
+      "met": 3.5,
       "muscles": [
         { "id": "lats", "percent": 100 },
         { "id": "rhomboids", "percent": 50 },
         { "id": "biceps", "percent": 45 },
-        { "id": "rear-delts", "percent": 30 },
-        { "id": "traps", "percent": 25 },
-        { "id": "forearms", "percent": 20 }
+        { "id": "rear-delts", "percent": 30 }
       ],
       "instructions": [
-        "Assieds-toi, cuisses calées sous les boudins, et attrape la barre en prise large, paumes vers l'avant.",
         "Tire la barre jusqu'au haut de la poitrine en sortant légèrement le torse et en serrant les omoplates.",
         "Remonte la barre lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Règle les boudins pour qu'ils bloquent le haut des cuisses, pieds à plat.",
+        "Prends la barre debout, en prise large, paumes vers l'avant, puis assieds-toi."
+      ],
+      "tips": [
+        "Ne tire jamais la barre derrière la nuque.",
+        "Ne te balance pas en arrière pour bouger la charge : buste fixe, légèrement incliné."
       ]
     },
     {
       "id": "seated-cable-row",
       "sourceId": "Seated_Cable_Rows",
       "nameFr": "Rowing poulie assis prise en V",
+      "customMuscles": "répartition validée à la relecture des pilotes (9 décembre 2026)",
       "measure": "weight_reps",
-      "met": 6.0,
+      "met": 3.5,
       "muscles": [
         { "id": "rhomboids", "percent": 100 },
         { "id": "lats", "percent": 80 },
@@ -54,9 +68,16 @@
         { "id": "lower-back", "percent": 15 }
       ],
       "instructions": [
-        "Assis face à la poulie basse, pieds sur les cales, genoux légèrement fléchis, attrape la poignée en V.",
         "Dos droit, tire la poignée vers le bas du ventre en serrant les omoplates, coudes près du corps.",
         "Reviens lentement bras tendus, sans arrondir le dos."
+      ],
+      "setup": [
+        "Accroche la poignée en V à la poulie basse.",
+        "Assis, pieds sur les cales, genoux légèrement fléchis, buste droit face à la poulie."
+      ],
+      "tips": [
+        "Ne bascule pas le buste d'avant en arrière pour tirer : seuls les bras et les omoplates bougent.",
+        "Garde le dos droit, surtout quand la charge revient vers l'avant."
       ]
     },
     {
@@ -68,20 +89,26 @@
       "category": "strength",
       "level": "beginner",
       "imageFrom": "Band_Assisted_Pull-Up",
+      "musclesFrom": "Pullups",
       "measure": "assisted_reps",
-      "met": 3.8,
+      "met": 3.5,
       "muscles": [
         { "id": "lats", "percent": 100 },
         { "id": "biceps", "percent": 50 },
-        { "id": "rhomboids", "percent": 50 },
-        { "id": "rear-delts", "percent": 25 },
-        { "id": "traps", "percent": 25 },
-        { "id": "forearms", "percent": 25 }
+        { "id": "rhomboids", "percent": 50 }
       ],
       "instructions": [
-        "Règle le contrepoids : plus il est lourd, plus la machine t'aide.",
-        "Genoux sur la plateforme, mains sur les poignées, tire-toi vers le haut jusqu'à passer le menton au-dessus des mains.",
+        "Tire-toi vers le haut jusqu'à passer le menton au-dessus des mains.",
         "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Règle le contrepoids : plus il est lourd, plus la machine t'aide.",
+        "Genoux sur la plateforme, mains sur les poignées du haut."
+      ],
+      "tips": [
+        "Pour progresser, baisse l'assistance petit à petit.",
+        "Ne te laisse pas retomber en bas : descends en contrôlant.",
+        "Monte et descends de la plateforme en tenant les poignées."
       ]
     },
     {
@@ -89,18 +116,25 @@
       "sourceId": "Leg_Press",
       "nameFr": "Presse à cuisses",
       "measure": "weight_reps",
-      "met": 6.0,
+      "met": 3.5,
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 60 },
-        { "id": "adductors", "percent": 30 },
         { "id": "hamstrings", "percent": 25 },
         { "id": "calves", "percent": 10 }
       ],
       "instructions": [
-        "Dos et bassin bien plaqués contre le dossier, pieds à largeur d'épaules sur la plateforme.",
-        "Déverrouille la sécurité et descends la charge en pliant les genoux vers la poitrine, sans décoller le bas du dos.",
+        "Descends la charge en pliant les genoux vers la poitrine.",
         "Pousse avec les talons jusqu'à tendre les jambes, sans verrouiller les genoux."
+      ],
+      "setup": [
+        "Dos et bassin bien plaqués contre le dossier.",
+        "Pieds à largeur d'épaules au milieu de la plateforme, puis déverrouille les sécurités."
+      ],
+      "tips": [
+        "Arrête la descente avant que le bas du dos ne décolle du dossier.",
+        "Ne verrouille jamais les genoux en haut du mouvement.",
+        "Remets les sécurités avant de sortir de la machine."
       ]
     },
     {
@@ -113,9 +147,16 @@
         { "id": "quads", "percent": 100 }
       ],
       "instructions": [
-        "Assis, dos contre le dossier, chevilles calées derrière le boudin, genoux alignés avec l'axe de la machine.",
         "Tends les jambes jusqu'à l'horizontale et marque une courte pause.",
         "Redescends lentement sans laisser la charge retomber."
+      ],
+      "setup": [
+        "Règle le dossier pour que tes genoux soient alignés avec l'axe de rotation de la machine.",
+        "Le boudin repose sur le bas des tibias, juste au-dessus des chevilles."
+      ],
+      "tips": [
+        "Ne lance pas la charge : monte et descends en contrôlant.",
+        "Garde le dos contre le dossier et tiens les poignées."
       ]
     },
     {
@@ -126,13 +167,19 @@
       "met": 3.5,
       "muscles": [
         { "id": "side-delts", "percent": 100 },
-        { "id": "traps", "percent": 30 },
         { "id": "front-delts", "percent": 25 }
       ],
       "instructions": [
-        "Debout, un haltère dans chaque main le long du corps, coudes très légèrement fléchis.",
-        "Monte les bras sur les côtés jusqu'à hauteur d'épaules, sans hausser les épaules.",
+        "Monte les bras sur les côtés jusqu'à hauteur d'épaules.",
         "Redescends lentement."
+      ],
+      "setup": [
+        "Debout, pieds à largeur de hanches, un haltère dans chaque main le long du corps.",
+        "Coudes très légèrement fléchis, buste un peu penché vers l'avant."
+      ],
+      "tips": [
+        "Ne hausse pas les épaules : ce sont les trapèzes qui prennent alors le travail.",
+        "Ne monte pas plus haut que les épaules, et choisis une charge légère : l'élan ne sert à rien ici."
       ]
     },
     {
@@ -142,13 +189,19 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "biceps", "percent": 100 },
-        { "id": "forearms", "percent": 70 }
+        { "id": "biceps", "percent": 100 }
       ],
       "instructions": [
-        "Debout, un haltère dans chaque main, paumes tournées vers le corps.",
-        "Plie les coudes pour monter les haltères vers les épaules, coudes fixes contre le buste.",
+        "Plie les coudes pour monter les haltères vers les épaules.",
         "Redescends lentement jusqu'à tendre les bras."
+      ],
+      "setup": [
+        "Debout, un haltère dans chaque main, paumes tournées vers le corps.",
+        "Coudes collés au buste."
+      ],
+      "tips": [
+        "Les coudes ne bougent pas : seuls les avant-bras montent.",
+        "Ne te penche pas en arrière pour monter la charge."
       ]
     },
     {
@@ -158,13 +211,19 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "triceps", "percent": 100 },
-        { "id": "forearms", "percent": 15 }
+        { "id": "triceps", "percent": 100 }
       ],
       "instructions": [
-        "Face à la poulie haute, attrape la barre, coudes collés au corps.",
-        "Pousse la barre vers le bas jusqu'à tendre complètement les bras, sans bouger les coudes.",
+        "Pousse la barre vers le bas jusqu'à tendre complètement les bras.",
         "Remonte lentement jusqu'à ce que les avant-bras soient à l'horizontale."
+      ],
+      "setup": [
+        "Accroche une barre courte à la poulie haute.",
+        "Debout face à la poulie, pieds à largeur de hanches, coudes collés au corps."
+      ],
+      "tips": [
+        "Les coudes restent fixes contre le corps pendant toute la série.",
+        "Ne te penche pas sur la barre pour pousser avec ton poids."
       ]
     },
     {
@@ -173,7 +232,7 @@
       "nameFr": "Escaliers",
       "measure": "cardio",
       "cardioUnit": "steps",
-      "met": 9.0,
+      "met": 9.3,
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 80 },
@@ -181,9 +240,16 @@
         { "id": "hamstrings", "percent": 40 }
       ],
       "instructions": [
-        "Monte sur la machine et choisis la vitesse ou un programme.",
         "Monte les marches à un rythme régulier, buste droit, en posant tout le pied.",
-        "Tiens les poignées seulement pour l'équilibre, sans t'appuyer dessus."
+        "Garde un rythme où tu peux encore parler par phrases courtes."
+      ],
+      "setup": [
+        "Monte sur la machine à l'arrêt, mains sur les poignées.",
+        "Choisis une vitesse basse pour démarrer, puis augmente."
+      ],
+      "tips": [
+        "Ne t'appuie pas sur les poignées : elles servent seulement à l'équilibre.",
+        "Pour descendre, arrête complètement la machine."
       ]
     }
   ]

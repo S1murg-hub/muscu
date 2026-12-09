@@ -38,7 +38,7 @@ Je débute en code. Explique ce que tu fais en phrases simples, en français, et
 4. Minuteur de repos : réglé au lancement de la séance, modifiable à tout moment pendant la séance. Son et signal visuel bien visible à la fin (Safari sur iPhone ne permet pas la vibration depuis une appli web). Écran maintenu allumé pendant la séance.
 5. Historique de toutes les séances.
 6. Profil : poids, taille, âge, sexe, niveau d'activité.
-   - kcal par exercice = MET × poids (kg) × durée (h)
+   - kcal = MET × poids (kg) × durée (h). Musculation : MET 3,5 (Compendium 02054) sur la durée totale de la séance, repos compris. Exercices cardio : leur propre MET sur leur propre durée (règle détaillée dans `docs/plan-phase-3.md`)
    - dépense journalière = métabolisme de base (Mifflin-St Jeor) × facteur d'activité
    - toujours préciser que ce sont des estimations
 7. Réglages : export et import JSON.
@@ -47,6 +47,26 @@ Je débute en code. Explique ce que tu fais en phrases simples, en français, et
    - sur la fiche d'un exercice : la couleur suit le pourcentage de sollicitation de chaque muscle
    - sur le bilan d'un programme ou d'une séance : la couleur suit le cumul séries × pourcentage, ramené au muscle le plus sollicité (qui prend le rouge le plus foncé)
    - la silhouette provient d'un dessin sous licence libre ; sa licence est notée dans `CREDITS.md`
+
+## Précisions pour les phases à venir
+Ne pas coder avant la phase concernée, mais en tenir compte dès maintenant (format des données, écrans).
+
+### Phase 5 : séance
+- Chaque exercice d'un programme a une fourchette de répétitions cible : 7-12 par défaut, réglable par exercice dans le programme.
+- Conseil de charge : après la saisie d'une série normale, un conseil discret et non bloquant s'affiche. En dessous du minimum de la fourchette : alléger. Au-dessus du maximum : augmenter.
+- Le conseil de charge se désactive dans les Réglages (activé par défaut).
+- Chaque série a un type : normale, échauffement ou test de max. Seules les séries normales déclenchent le conseil de charge.
+- Records personnels détectés automatiquement après chaque séance, par exercice : meilleure charge, meilleure 1RM estimée, meilleur volume. Affichés avec un badge discret.
+- 1RM estimée avec la formule d'Epley (charge × (1 + répétitions / 30)), seulement pour les séries de 1 à 10 répétitions.
+- Bouton ⓘ pour expliquer PR (record personnel) et 1RM.
+
+### Phase 9 : silhouette
+- En plus des muscles, la silhouette contient des zones d'articulations : cou, épaules, coudes, poignets, bas du dos, hanches, genoux, chevilles. Elles servent au journal des douleurs.
+
+### Phase 10, après la V1 : journal des douleurs
+- Pendant ou après une séance, noter une douleur : zone du corps, intensité de 1 à 10, exercice concerné, note libre.
+- Historique des douleurs, silhouette en dégradé des zones douloureuses (couleur à choisir : le rouge est réservé à la silhouette des muscles), liste des exercices qui font mal et à quel endroit.
+- Pistes de causes et astuces générales, affichées seulement si on le demande, toujours avec le conseil de consulter un professionnel si la douleur est vive ou persiste.
 
 ## Plus tard
 Ne pas coder avant que je le demande, mais ne rien faire qui les empêche :

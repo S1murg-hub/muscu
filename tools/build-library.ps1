@@ -34,6 +34,14 @@ $equipmentMap = @{
   'e-z curl bar' = 'ez-bar'; 'exercise ball' = 'swiss-ball'; 'medicine ball' = 'medicine-ball'
   'foam roll' = 'other'; 'other' = 'other'
 }
+# Muscles de Free Exercise DB -> muscles de l'appli (certains sont découpés plus finement)
+$muscleMap = @{
+  'abdominals' = @('abs', 'obliques'); 'abductors' = @('abductors'); 'adductors' = @('adductors')
+  'biceps' = @('biceps'); 'calves' = @('calves'); 'chest' = @('chest'); 'forearms' = @('forearms')
+  'glutes' = @('glutes'); 'hamstrings' = @('hamstrings'); 'lats' = @('lats'); 'lower back' = @('lower-back')
+  'middle back' = @('rhomboids'); 'neck' = @('neck'); 'quadriceps' = @('quads')
+  'shoulders' = @('front-delts', 'side-delts', 'rear-delts'); 'traps' = @('traps'); 'triceps' = @('triceps')
+}
 $validEquipment = @('barbell', 'dumbbell', 'cable', 'machine', 'bodyweight', 'kettlebell', 'band', 'ez-bar', 'swiss-ball', 'medicine-ball', 'other')
 $validMeasures = @('weight_reps', 'added_weight_reps', 'assisted_reps', 'cardio', 'duration')
 $validCardioUnits = @('km', 'steps')
@@ -101,7 +109,31 @@ foreach ($item in $library.exercises) {
   }
   if ($muscles.Count -gt 0 -and ($muscles | Where-Object { $_.percent -eq 100 }).Count -eq 0) { Add-Error 'le muscle principal doit être à 100' }
 
+  # Règle des muscles : suivre la convention de Free Exercise DB (principaux et secondaires),
+  # sauf si customMuscles donne la raison d'un écart
+  $conventionId = if ($item.musclesFrom) { $item.musclesFrom } else { $item.sourceId }
+  if (-not $item.customMuscles) {
+    $conv = if ($conventionId) { $source[$conventionId] } else { $null }
+    if (-not $conv) { Add-Error 'convention de muscles introuvable : sourceId, musclesFrom ou customMuscles obligatoire' }
+    else {
+      $allowed = @(@($conv.primaryMuscles) + @($conv.secondaryMuscles) | Where-Object { $_ } | ForEach-Object { $muscleMap[$_] })
+      $primary = @(@($conv.primaryMuscles) | Where-Object { $_ } | ForEach-Object { $muscleMap[$_] })
+      foreach ($m in $muscles) {
+        if ($allowed -notcontains $m.id) { Add-Error "muscle '$($m.id)' absent de la convention de $conventionId" }
+        if ($m.percent -eq 100 -and $primary -notcontains $m.id) { Add-Error "'$($m.id)' est à 100 mais n'est pas un muscle principal de $conventionId" }
+      }
+      foreach ($srcMuscle in @(@($conv.primaryMuscles) + @($conv.secondaryMuscles) | Where-Object { $_ })) {
+        $covered = @($muscleMap[$srcMuscle] | Where-Object { $seenMuscles.ContainsKey($_) }).Count -gt 0
+        if (-not $covered) { Add-Error "muscle '$srcMuscle' de $conventionId non repris" }
+      }
+    }
+  }
+
   if (@($item.instructions).Count -eq 0) { Add-Error 'consignes manquantes' }
+  foreach ($field in 'setup', 'tips') {
+    $count = @($item.$field | Where-Object { $_ }).Count
+    if ($count -lt 2 -or $count -gt 3) { Add-Error "$field : 2 ou 3 phrases attendues ($count trouvée(s))" }
+  }
 
   # Image à télécharger : celle de la source, ou celle empruntée (imageFrom)
   $imageSourceId = if ($item.imageFrom) { $item.imageFrom } else { $item.sourceId }
@@ -122,6 +154,8 @@ foreach ($item in $library.exercises) {
   if ($item.cardioUnit) { $exercise.cardioUnit = $item.cardioUnit }
   $exercise.met = [double]$item.met
   $exercise.instructions = @($item.instructions)
+  $exercise.setup = @($item.setup)
+  $exercise.tips = @($item.tips)
   $output.Add([pscustomobject]@{ data = $exercise; imageSourceId = $imageSourceId })
 }
 

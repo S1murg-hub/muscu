@@ -10,17 +10,14 @@
 Les noms français, les muscles avec leurs pourcentages et les consignes sont écrits pour μScu (`tools/library-fr.json`). Les pourcentages sont des estimations.
 
 ## Valeurs MET
-- **Source** : Compendium of Physical Activities (Ainsworth et al.), pacompendium.com
-- Valeurs utilisées (activités du chapitre « Conditioning exercise ») :
+- **Source** : 2024 Adult Compendium of Physical Activities, chapitre « Conditioning Exercise » : pacompendium.com/conditioning-exercise (vérifié le 9 décembre 2026)
 
-| MET | Activité du Compendium | Utilisé pour |
-|---|---|---|
-| 3.5 | Musculation, effort léger ou modéré | exercices d'isolation (extension jambes, élévation latérale, curls, triceps) |
-| 3.8 | Gymnastique au poids du corps (tractions, pompes…), effort modéré | traction assistée |
-| 6.0 | Musculation, effort intense | exercices polyarticulaires (développés, tirages, rowings, presse) |
-| 9.0 | Simulateur d'escaliers (stair-treadmill), général | escaliers |
+| Code | MET | Activité du Compendium | Utilisé pour |
+|---|---|---|---|
+| 02054 | 3.5 | Resistance (weight) training, multiple exercises, 8-15 reps at varied resistance | tous les exercices de musculation, calculés sur la durée totale de la séance, repos compris |
+| 02065 | 9.3 | Stair treadmill ergometer, general | escaliers |
 
-Les codes exacts de chaque activité restent à vérifier sur pacompendium.com avant d'être notés ici.
+Lignes repérées pour les exercices à venir (poids du corps, cardio) : 02022 gymnastique au poids du corps, effort modéré (3.8) ; 02020 même chose, effort intense (7.5) ; 02024 gainage et crunchs, effort léger (2.8).
 
 ## Silhouette des muscles
 À venir (point 8 de la V1).
