@@ -1,5 +1,5 @@
 {
-  "comment": "Liste des exercices de la bibliothèque, écrite à la main. Le script tools/build-library.ps1 la complète avec Free Exercise DB et produit data/exercises.json. Muscles : partir des muscles principaux et secondaires de Free Exercise DB, puis attribuer les pourcentages ; customMuscles (raison) autorise un écart à cette règle. Champs facultatifs, utilisés quand sourceId vaut null ou pour corriger la source : nameEn, equipment, category, level, imageFrom (exercice dont on emprunte l'image), musclesFrom (exercice dont on suit la convention de muscles).",
+  "comment": "Liste des exercices de la bibliothèque, écrite à la main. Le script tools/build-library.ps1 la complète avec Free Exercise DB et produit data/exercises.json. Muscles : reprendre tous les muscles principaux et secondaires de Free Exercise DB (le muscle à 100 est un principal), puis attribuer les pourcentages ; un muscle secondaire couramment reconnu peut être ajouté avec une justification courte dans muscleNotes. Champs facultatifs, utilisés quand sourceId vaut null ou pour corriger la source : nameEn, equipment, category, level, imageFrom (exercice dont on emprunte l'image), musclesFrom (exercice dont on suit la convention de muscles).",
   "exercises": [
     {
       "id": "incline-dumbbell-press",
@@ -36,8 +36,14 @@
         { "id": "lats", "percent": 100 },
         { "id": "rhomboids", "percent": 50 },
         { "id": "biceps", "percent": 45 },
-        { "id": "rear-delts", "percent": 30 }
+        { "id": "rear-delts", "percent": 30 },
+        { "id": "traps", "percent": 25 },
+        { "id": "forearms", "percent": 20 }
       ],
+      "muscleNotes": {
+        "traps": "trapèzes moyens et inférieurs qui abaissent et serrent les omoplates en fin de tirage",
+        "forearms": "fléchisseurs des doigts sollicités par la prise sur la barre"
+      },
       "instructions": [
         "Tire la barre jusqu'au haut de la poitrine en sortant légèrement le torse et en serrant les omoplates.",
         "Remonte la barre lentement jusqu'à tendre les bras."
@@ -55,7 +61,6 @@
       "id": "seated-cable-row",
       "sourceId": "Seated_Cable_Rows",
       "nameFr": "Rowing poulie assis prise en V",
-      "customMuscles": "répartition validée à la relecture des pilotes (9 décembre 2026)",
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
@@ -67,6 +72,11 @@
         { "id": "forearms", "percent": 20 },
         { "id": "lower-back", "percent": 15 }
       ],
+      "muscleNotes": {
+        "traps": "trapèzes moyens qui rapprochent les omoplates en fin de tirage",
+        "forearms": "fléchisseurs des doigts sollicités par la prise sur la poignée",
+        "lower-back": "lombaires en gainage pour garder le dos droit"
+      },
       "instructions": [
         "Dos droit, tire la poignée vers le bas du ventre en serrant les omoplates, coudes près du corps.",
         "Reviens lentement bras tendus, sans arrondir le dos."
@@ -95,8 +105,16 @@
       "muscles": [
         { "id": "lats", "percent": 100 },
         { "id": "biceps", "percent": 50 },
-        { "id": "rhomboids", "percent": 50 }
+        { "id": "rhomboids", "percent": 50 },
+        { "id": "rear-delts", "percent": 25 },
+        { "id": "traps", "percent": 25 },
+        { "id": "forearms", "percent": 25 }
       ],
+      "muscleNotes": {
+        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière pendant la traction",
+        "traps": "trapèzes inférieurs qui abaissent les omoplates",
+        "forearms": "fléchisseurs des doigts sollicités par la prise sur les poignées"
+      },
       "instructions": [
         "Tire-toi vers le haut jusqu'à passer le menton au-dessus des mains.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -120,9 +138,13 @@
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 60 },
+        { "id": "adductors", "percent": 30 },
         { "id": "hamstrings", "percent": 25 },
         { "id": "calves", "percent": 10 }
       ],
+      "muscleNotes": {
+        "adductors": "grand adducteur qui aide à l'extension de la hanche en bas du mouvement"
+      },
       "instructions": [
         "Descends la charge en pliant les genoux vers la poitrine.",
         "Pousse avec les talons jusqu'à tendre les jambes, sans verrouiller les genoux."
@@ -167,8 +189,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "side-delts", "percent": 100 },
+        { "id": "traps", "percent": 30 },
         { "id": "front-delts", "percent": 25 }
       ],
+      "muscleNotes": {
+        "traps": "trapèzes supérieurs qui stabilisent et tournent l'omoplate quand le bras monte"
+      },
       "instructions": [
         "Monte les bras sur les côtés jusqu'à hauteur d'épaules.",
         "Redescends lentement."
@@ -189,8 +215,12 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "biceps", "percent": 100 }
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 70 }
       ],
+      "muscleNotes": {
+        "forearms": "brachio-radial très sollicité en prise neutre (la variante Alternate_Hammer_Curl de la base le compte)"
+      },
       "instructions": [
         "Plie les coudes pour monter les haltères vers les épaules.",
         "Redescends lentement jusqu'à tendre les bras."

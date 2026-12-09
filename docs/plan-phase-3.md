@@ -12,7 +12,7 @@ Une nouvelle session reprend à la première case vide.
 - [ ] 6. Fiche d'un exercice, paramètre dans le routeur, bouton ⓘ
 - [ ] 7. Images disponibles hors ligne
 
-Étape 1 relue et corrigée le 9 décembre 2026 (MET, règle des muscles, champs `setup` et `tips`).
+Étape 1 relue et corrigée le 9 décembre 2026 (MET, règle des muscles assouplie avec `muscleNotes`, champs `setup` et `tips`).
 
 **Notes pour l'étape 2** : skullcrusher = `EZ-Bar_Skullcrusher` (barre EZ) ; développé épaules haltères = `Seated_Dumbbell_Press` (assis).
 
@@ -76,10 +76,16 @@ Identifiants vérifiés sur le fichier source complet (880 exercices).
 Sur la fiche (étape 6), `setup` et `tips` forment une section « Conseils », discrète mais visible.
 
 ### Règle des muscles
-Pour chaque exercice, on part des muscles principaux et secondaires de Free Exercise DB (la convention), puis on attribue les pourcentages. Le script le vérifie : pas de muscle hors convention, aucun muscle de la convention oublié, et le muscle à 100 est un muscle principal.
+Pour chaque exercice, on part des muscles principaux et secondaires de Free Exercise DB (la convention), puis on attribue les pourcentages. Free Exercise DB oublie parfois des muscles secondaires couramment reconnus : on peut alors les ajouter, avec une justification courte.
+Le script vérifie :
+- tous les muscles de la base sont repris ;
+- le muscle à 100 est un muscle principal de la base ;
+- chaque muscle ajouté (absent de la base) a sa justification dans `muscleNotes` (ex. `"forearms": "brachio-radial très sollicité en prise neutre"`) ; sans justification, il refuse ;
+- une justification ne porte que sur un muscle réellement ajouté.
+
+`muscleNotes` reste dans `tools/library-fr.json` : il n'est pas recopié dans `data/exercises.json`.
 - Correspondance : `abdominals` → abdominaux et/ou obliques ; `shoulders` → un ou plusieurs deltoïdes (antérieurs, latéraux, postérieurs) ; `middle back` → milieu du dos ; `lower back` → lombaires ; `quadriceps` → quadriceps ; les autres gardent leur nom.
 - Exercice absent de la base : `musclesFrom` indique l'exercice dont on suit la convention (traction assistée → `Pullups`).
-- Écart voulu : `customMuscles` en donne la raison (seul cas aujourd'hui : le rowing assis, validé tel quel).
 
 ### Règle des kcal (pour les phases Séance et Profil)
 Toujours présentées comme des estimations. kcal = MET × poids (kg) × durée (h).

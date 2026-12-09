@@ -109,23 +109,33 @@ foreach ($item in $library.exercises) {
   }
   if ($muscles.Count -gt 0 -and ($muscles | Where-Object { $_.percent -eq 100 }).Count -eq 0) { Add-Error 'le muscle principal doit être à 100' }
 
-  # Règle des muscles : suivre la convention de Free Exercise DB (principaux et secondaires),
-  # sauf si customMuscles donne la raison d'un écart
+  # Règle des muscles :
+  #   - tous les muscles de Free Exercise DB (principaux et secondaires) sont repris ;
+  #   - le muscle à 100 est un muscle principal de la base ;
+  #   - un muscle ajouté (absent de la base) a une justification dans muscleNotes.
+  $notes = @{}
+  if ($item.muscleNotes) {
+    foreach ($p in $item.muscleNotes.PSObject.Properties) { $notes[$p.Name] = [string]$p.Value }
+  }
   $conventionId = if ($item.musclesFrom) { $item.musclesFrom } else { $item.sourceId }
-  if (-not $item.customMuscles) {
-    $conv = if ($conventionId) { $source[$conventionId] } else { $null }
-    if (-not $conv) { Add-Error 'convention de muscles introuvable : sourceId, musclesFrom ou customMuscles obligatoire' }
-    else {
-      $allowed = @(@($conv.primaryMuscles) + @($conv.secondaryMuscles) | Where-Object { $_ } | ForEach-Object { $muscleMap[$_] })
-      $primary = @(@($conv.primaryMuscles) | Where-Object { $_ } | ForEach-Object { $muscleMap[$_] })
-      foreach ($m in $muscles) {
-        if ($allowed -notcontains $m.id) { Add-Error "muscle '$($m.id)' absent de la convention de $conventionId" }
-        if ($m.percent -eq 100 -and $primary -notcontains $m.id) { Add-Error "'$($m.id)' est à 100 mais n'est pas un muscle principal de $conventionId" }
-      }
-      foreach ($srcMuscle in @(@($conv.primaryMuscles) + @($conv.secondaryMuscles) | Where-Object { $_ })) {
-        $covered = @($muscleMap[$srcMuscle] | Where-Object { $seenMuscles.ContainsKey($_) }).Count -gt 0
-        if (-not $covered) { Add-Error "muscle '$srcMuscle' de $conventionId non repris" }
-      }
+  $conv = if ($conventionId) { $source[$conventionId] } else { $null }
+  if (-not $conv) { Add-Error 'convention de muscles introuvable : sourceId ou musclesFrom obligatoire' }
+  else {
+    $allowed = @(@($conv.primaryMuscles) + @($conv.secondaryMuscles) | Where-Object { $_ } | ForEach-Object { $muscleMap[$_] })
+    $primary = @(@($conv.primaryMuscles) | Where-Object { $_ } | ForEach-Object { $muscleMap[$_] })
+    foreach ($m in $muscles) {
+      $added = $allowed -notcontains $m.id
+      if ($added -and [string]::IsNullOrWhiteSpace($notes[$m.id])) { Add-Error "muscle '$($m.id)' ajouté sans justification dans muscleNotes" }
+      if ($m.percent -eq 100 -and $primary -notcontains $m.id) { Add-Error "'$($m.id)' est à 100 mais n'est pas un muscle principal de $conventionId" }
+    }
+    foreach ($srcMuscle in @(@($conv.primaryMuscles) + @($conv.secondaryMuscles) | Where-Object { $_ })) {
+      $covered = @($muscleMap[$srcMuscle] | Where-Object { $seenMuscles.ContainsKey($_) }).Count -gt 0
+      if (-not $covered) { Add-Error "muscle '$srcMuscle' de $conventionId non repris" }
+    }
+    # Une justification doit porter sur un muscle réellement ajouté
+    foreach ($noteId in $notes.Keys) {
+      if (-not $seenMuscles.ContainsKey($noteId)) { Add-Error "muscleNotes : '$noteId' n'est pas dans la liste des muscles" }
+      elseif ($allowed -contains $noteId) { Add-Error "muscleNotes : '$noteId' vient déjà de la base, pas besoin de justification" }
     }
   }
 
