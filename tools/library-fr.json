@@ -2609,6 +2609,717 @@
         "Les hanches restent face au sol, sans s'ouvrir sur le côté.",
         "Commence léger : l'équilibre compte autant que la force."
       ]
+    },
+    {
+      "id": "crunch",
+      "sourceId": "Crunches",
+      "nameFr": "Crunch",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 25 }
+      ],
+      "instructions": [
+        "Enroule le haut du dos pour décoller les épaules du sol, en soufflant.",
+        "Redescends lentement sans reposer complètement la tête."
+      ],
+      "setup": [
+        "Allongé sur le dos, genoux pliés, pieds à plat au sol.",
+        "Mains sur la poitrine ou près des tempes, sans tirer sur la nuque."
+      ],
+      "tips": [
+        "Ne tire pas sur la tête avec les mains.",
+        "Le bas du dos reste au sol : c'est un petit mouvement."
+      ]
+    },
+    {
+      "id": "cable-crunch",
+      "sourceId": "Cable_Crunch",
+      "nameFr": "Crunch à la poulie",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 30 }
+      ],
+      "instructions": [
+        "Enroule le buste vers le bas en rapprochant les coudes des cuisses.",
+        "Remonte lentement en gardant la tension dans les abdos."
+      ],
+      "setup": [
+        "Accroche la corde à la poulie haute.",
+        "À genoux face à la poulie, corde tenue de chaque côté de la tête."
+      ],
+      "tips": [
+        "Les hanches ne bougent pas : c'est le dos qui s'enroule.",
+        "Ne tire pas avec les bras."
+      ]
+    },
+    {
+      "id": "ab-crunch-machine",
+      "sourceId": "Ab_Crunch_Machine",
+      "nameFr": "Crunch à la machine",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 25 }
+      ],
+      "instructions": [
+        "Enroule le buste vers l'avant en contractant les abdos.",
+        "Reviens lentement à la position de départ."
+      ],
+      "setup": [
+        "Règle le siège pour que les poignées ou coussins soient à hauteur de poitrine.",
+        "Pieds calés sous les rouleaux s'il y en a."
+      ],
+      "tips": [
+        "Ne tire pas avec les bras : ils tiennent seulement les poignées.",
+        "Expire en descendant, inspire en revenant."
+      ]
+    },
+    {
+      "id": "decline-crunch",
+      "sourceId": "Decline_Crunch",
+      "nameFr": "Crunch sur banc décliné",
+      "equipment": "other",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 25 }
+      ],
+      "instructions": [
+        "Enroule le haut du dos pour monter le buste vers les genoux.",
+        "Redescends lentement sans reposer complètement le dos."
+      ],
+      "setup": [
+        "Banc décliné, jambes bloquées sous les rouleaux.",
+        "Mains sur la poitrine ; pour lester, tiens un disque contre toi."
+      ],
+      "tips": [
+        "Ne tire pas sur la nuque.",
+        "Commence avec une faible inclinaison, puis augmente."
+      ]
+    },
+    {
+      "id": "reverse-crunch",
+      "sourceId": "Reverse_Crunch",
+      "nameFr": "Crunch inversé",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 20 }
+      ],
+      "instructions": [
+        "Ramène les genoux vers la poitrine en décollant légèrement les fesses du sol.",
+        "Redescends lentement sans poser les pieds."
+      ],
+      "setup": [
+        "Allongé sur le dos, bras le long du corps, paumes au sol.",
+        "Jambes pliées à 90°, cuisses à la verticale."
+      ],
+      "tips": [
+        "Pas d'élan : ce sont les abdos qui enroulent le bassin.",
+        "Garde le haut du dos au sol."
+      ]
+    },
+    {
+      "id": "bicycle-crunch",
+      "sourceId": "Air_Bike",
+      "nameFr": "Crunch vélo",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "obliques", "percent": 100 },
+        { "id": "abs", "percent": 80 }
+      ],
+      "instructions": [
+        "Amène un coude vers le genou opposé en tendant l'autre jambe.",
+        "Alterne d'un côté à l'autre, comme un pédalage."
+      ],
+      "setup": [
+        "Allongé sur le dos, mains près des tempes.",
+        "Épaules et pieds décollés du sol."
+      ],
+      "tips": [
+        "Tourne le buste, pas seulement les coudes.",
+        "Va lentement : la vitesse fait perdre le travail des abdos."
+      ]
+    },
+    {
+      "id": "oblique-crunch",
+      "sourceId": "Oblique_Crunches",
+      "nameFr": "Crunch obliques",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "obliques", "percent": 100 },
+        { "id": "abs", "percent": 40 }
+      ],
+      "instructions": [
+        "Enroule le buste en tournant l'épaule vers le genou opposé.",
+        "Redescends lentement, puis change de côté après la série."
+      ],
+      "setup": [
+        "Allongé sur le dos, genoux pliés, une main derrière la tête.",
+        "Une cheville posée sur le genou opposé."
+      ],
+      "tips": [
+        "Ne tire pas sur la nuque.",
+        "Le bas du dos reste au sol."
+      ]
+    },
+    {
+      "id": "hanging-leg-raise",
+      "sourceId": "Hanging_Leg_Raise",
+      "nameFr": "Relevé de jambes suspendu",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 40 },
+        { "id": "forearms", "percent": 30 }
+      ],
+      "muscleNotes": {
+        "forearms": "fléchisseurs des doigts qui tiennent le corps suspendu à la barre"
+      },
+      "instructions": [
+        "Monte les jambes devant toi jusqu'à l'horizontale ou plus haut, en enroulant le bassin.",
+        "Redescends lentement sans te balancer."
+      ],
+      "setup": [
+        "Suspendu à une barre de traction, mains à largeur d'épaules.",
+        "Jambes tendues ou légèrement fléchies pour commencer."
+      ],
+      "tips": [
+        "Ne te balance pas : marque un temps d'arrêt en bas si besoin.",
+        "Trop dur ? Commence genoux pliés."
+      ]
+    },
+    {
+      "id": "captains-chair-knee-raise",
+      "sourceId": "Knee_Hip_Raise_On_Parallel_Bars",
+      "nameFr": "Relevé de genoux à la chaise romaine",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 30 }
+      ],
+      "instructions": [
+        "Monte les genoux vers la poitrine en enroulant le bassin.",
+        "Redescends lentement jusqu'à tendre les jambes."
+      ],
+      "setup": [
+        "Avant-bras sur les appuis de la chaise romaine, dos contre le dossier.",
+        "Jambes pendantes, tenues fermement par les poignées."
+      ],
+      "tips": [
+        "Le dos reste collé au dossier.",
+        "Ne te balance pas pour monter les jambes."
+      ]
+    },
+    {
+      "id": "plank",
+      "sourceId": "Plank",
+      "nameFr": "Gainage (planche)",
+      "measure": "duration",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 40 },
+        { "id": "front-delts", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "front-delts": "deltoïdes antérieurs qui tiennent le buste sur les avant-bras"
+      },
+      "instructions": [
+        "Tiens la position, corps aligné de la tête aux talons.",
+        "Respire normalement pendant tout le temps de la série."
+      ],
+      "setup": [
+        "Sur les avant-bras et la pointe des pieds, coudes sous les épaules.",
+        "Serre les fessiers et le ventre."
+      ],
+      "tips": [
+        "Ne laisse pas les hanches tomber ni monter trop haut.",
+        "Arrête la série quand la position se dégrade."
+      ]
+    },
+    {
+      "id": "side-plank",
+      "sourceId": "Side_Bridge",
+      "nameFr": "Gainage latéral",
+      "measure": "duration",
+      "met": 3.5,
+      "muscles": [
+        { "id": "obliques", "percent": 100 },
+        { "id": "abs", "percent": 40 },
+        { "id": "side-delts", "percent": 30 }
+      ],
+      "instructions": [
+        "Tiens la position, corps aligné de la tête aux pieds.",
+        "Change de côté après la série."
+      ],
+      "setup": [
+        "Allongé sur le côté, appuyé sur un avant-bras, coude sous l'épaule.",
+        "Pieds l'un sur l'autre, monte les hanches."
+      ],
+      "tips": [
+        "Ne laisse pas les hanches retomber vers le sol.",
+        "Trop dur ? Garde les genoux au sol."
+      ]
+    },
+    {
+      "id": "russian-twist",
+      "sourceId": "Russian_Twist",
+      "nameFr": "Russian twist",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "obliques", "percent": 100 },
+        { "id": "abs", "percent": 60 },
+        { "id": "lower-back", "percent": 20 }
+      ],
+      "instructions": [
+        "Tourne le buste d'un côté puis de l'autre, en amenant les mains près du sol.",
+        "Garde le même angle du buste pendant toute la série."
+      ],
+      "setup": [
+        "Assis au sol, genoux pliés, buste penché en arrière à environ 45°.",
+        "Mains jointes devant toi ; pour lester, tiens un disque ou un médecine-ball."
+      ],
+      "tips": [
+        "Tourne les épaules, pas seulement les bras.",
+        "Garde le dos droit, sans l'arrondir."
+      ]
+    },
+    {
+      "id": "ab-wheel",
+      "sourceId": "Ab_Roller",
+      "nameFr": "Roue abdominale",
+      "measure": "added_weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "abs", "percent": 100 },
+        { "id": "obliques", "percent": 40 },
+        { "id": "lats", "percent": 30 },
+        { "id": "front-delts", "percent": 20 }
+      ],
+      "muscleNotes": {
+        "lats": "grand dorsal qui retient puis ramène les bras sous le corps"
+      },
+      "instructions": [
+        "Fais rouler la roue devant toi en allongeant le corps, aussi loin que tu peux garder le dos droit.",
+        "Reviens en ramenant la roue vers les genoux, abdos serrés."
+      ],
+      "setup": [
+        "À genoux sur un tapis, la roue au sol devant les genoux.",
+        "Bras tendus, mains sur les poignées."
+      ],
+      "tips": [
+        "Ne creuse jamais le bas du dos : arrête-toi avant.",
+        "Commence par de petites amplitudes."
+      ]
+    },
+    {
+      "id": "pallof-press",
+      "sourceId": "Pallof_Press",
+      "nameFr": "Pallof press (poulie)",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "obliques", "percent": 100 },
+        { "id": "abs", "percent": 60 },
+        { "id": "chest", "percent": 15 },
+        { "id": "front-delts", "percent": 15 },
+        { "id": "triceps", "percent": 10 }
+      ],
+      "instructions": [
+        "Tends les bras devant toi sans laisser la poulie tourner ton buste.",
+        "Ramène lentement la poignée contre la poitrine, puis change de côté après la série."
+      ],
+      "setup": [
+        "Poulie à hauteur de poitrine, poignée simple.",
+        "De profil par rapport à la poulie, pieds à largeur d'épaules, poignée contre le sternum à deux mains."
+      ],
+      "tips": [
+        "Le buste reste face à l'avant : c'est l'exercice.",
+        "Écarte-toi davantage de la poulie pour augmenter la difficulté."
+      ]
+    },
+    {
+      "id": "cable-woodchop",
+      "sourceId": "Standing_Cable_Wood_Chop",
+      "nameFr": "Bûcheron à la poulie",
+      "measure": "weight_reps",
+      "met": 3.5,
+      "muscles": [
+        { "id": "obliques", "percent": 100 },
+        { "id": "abs", "percent": 50 },
+        { "id": "front-delts", "percent": 25 }
+      ],
+      "instructions": [
+        "Tire la poignée en diagonale, du haut d'un côté vers le bas de l'autre, en tournant le buste.",
+        "Reviens lentement, puis change de côté après la série."
+      ],
+      "setup": [
+        "Poulie haute, poignée simple tenue à deux mains.",
+        "De profil par rapport à la poulie, pieds écartés, bras presque tendus."
+      ],
+      "tips": [
+        "C'est le buste qui tourne, les bras suivent.",
+        "Pivote le pied arrière pour protéger les genoux."
+      ]
+    },
+    {
+      "id": "treadmill-run",
+      "sourceId": "Running_Treadmill",
+      "nameFr": "Course sur tapis",
+      "measure": "cardio",
+      "cardioUnit": "km",
+      "met": 8.0,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "calves", "percent": 60 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 50 }
+      ],
+      "instructions": [
+        "Cours à un rythme régulier, foulées courtes, buste droit.",
+        "Augmente la vitesse ou la pente petit à petit."
+      ],
+      "setup": [
+        "Monte sur les bords du tapis avant de le démarrer.",
+        "Accroche le cordon de sécurité à tes vêtements."
+      ],
+      "tips": [
+        "Ne t'agrippe pas aux poignées pendant la course.",
+        "Ralentis progressivement avant d'arrêter le tapis."
+      ]
+    },
+    {
+      "id": "stationary-bike",
+      "sourceId": "Bicycling_Stationary",
+      "nameFr": "Vélo d'appartement",
+      "measure": "cardio",
+      "cardioUnit": "km",
+      "met": 6.8,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 50 },
+        { "id": "hamstrings", "percent": 30 },
+        { "id": "calves", "percent": 30 }
+      ],
+      "instructions": [
+        "Pédale à un rythme régulier, buste stable.",
+        "Augmente la résistance petit à petit."
+      ],
+      "setup": [
+        "Règle la selle : jambe presque tendue quand la pédale est en bas.",
+        "Pieds bien calés dans les cale-pieds."
+      ],
+      "tips": [
+        "Ne balance pas les hanches sur la selle : si c'est le cas, elle est trop haute.",
+        "Garde les épaules relâchées."
+      ]
+    },
+    {
+      "id": "elliptical",
+      "sourceId": "Elliptical_Trainer",
+      "nameFr": "Vélo elliptique",
+      "measure": "cardio",
+      "cardioUnit": "km",
+      "met": 5.0,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 40 },
+        { "id": "calves", "percent": 30 }
+      ],
+      "instructions": [
+        "Avance à un rythme régulier en poussant et tirant les poignées.",
+        "Augmente la résistance ou la pente petit à petit."
+      ],
+      "setup": [
+        "Monte sur les pédales en tenant les poignées fixes.",
+        "Pieds à plat sur toute la longueur des pédales."
+      ],
+      "tips": [
+        "Garde le buste droit, sans t'appuyer sur la console.",
+        "Les talons restent posés sur les pédales."
+      ]
+    },
+    {
+      "id": "rowing-machine",
+      "sourceId": "Rowing_Stationary",
+      "nameFr": "Rameur",
+      "measure": "cardio",
+      "cardioUnit": "km",
+      "met": 5.0,
+      "muscles": [
+        { "id": "quads", "percent": 100 },
+        { "id": "lats", "percent": 70 },
+        { "id": "rhomboids", "percent": 60 },
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 50 },
+        { "id": "biceps", "percent": 35 },
+        { "id": "lower-back", "percent": 30 },
+        { "id": "calves", "percent": 15 }
+      ],
+      "muscleNotes": {
+        "lats": "grand dorsal qui tire la poignée vers le ventre en fin de coup"
+      },
+      "instructions": [
+        "Pousse d'abord avec les jambes, puis bascule légèrement le buste en arrière, puis tire la poignée vers le ventre.",
+        "Reviens dans l'ordre inverse : bras, buste, puis jambes."
+      ],
+      "setup": [
+        "Pieds sanglés sur les repose-pieds, sangle sur le haut du pied.",
+        "Assis, genoux pliés, poignée tenue bras tendus."
+      ],
+      "tips": [
+        "Garde le dos droit : il ne s'arrondit pas en fin de retour.",
+        "La force vient surtout des jambes, pas des bras."
+      ]
+    },
+    {
+      "id": "chest-shoulder-stretch",
+      "sourceId": "Chest_And_Front_Of_Shoulder_Stretch",
+      "nameFr": "Étirement pectoraux et avant des épaules",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "chest", "percent": 100 },
+        { "id": "front-delts", "percent": 60 }
+      ],
+      "instructions": [
+        "Bras tendus derrière toi, monte doucement les mains jusqu'à sentir l'étirement de la poitrine.",
+        "Tiens 20 à 30 secondes en respirant calmement."
+      ],
+      "setup": [
+        "Debout, pieds joints.",
+        "Tiens un bâton ou une serviette derrière le dos, mains écartées ; sans rien, croise les doigts."
+      ],
+      "tips": [
+        "L'étirement doit tirer, jamais faire mal.",
+        "Garde le buste droit, sans te pencher en avant."
+      ]
+    },
+    {
+      "id": "shoulder-stretch",
+      "sourceId": "Shoulder_Stretch",
+      "nameFr": "Étirement de l'épaule bras croisé",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "rear-delts", "percent": 100 },
+        { "id": "side-delts", "percent": 40 }
+      ],
+      "instructions": [
+        "Amène un bras tendu devant la poitrine et tire-le doucement avec l'autre main, au-dessus du coude.",
+        "Tiens 20 à 30 secondes, puis change de côté."
+      ],
+      "setup": [
+        "Debout ou assis, dos droit.",
+        "Épaules relâchées, loin des oreilles."
+      ],
+      "tips": [
+        "Tire au-dessus du coude, pas sur l'articulation.",
+        "L'étirement doit tirer, jamais faire mal."
+      ]
+    },
+    {
+      "id": "lat-wall-stretch",
+      "sourceId": "One_Arm_Against_Wall",
+      "nameFr": "Étirement grand dorsal contre un mur",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "lats", "percent": 100 }
+      ],
+      "instructions": [
+        "Penche-toi doucement vers le mur jusqu'à sentir l'étirement sous l'aisselle.",
+        "Tiens 20 à 30 secondes, puis change de côté."
+      ],
+      "setup": [
+        "Debout de profil, à un pas d'un mur ou d'un montant de porte.",
+        "Avant-bras posé contre le mur, coude plié, au-dessus de la tête."
+      ],
+      "tips": [
+        "Laisse le bassin partir légèrement à l'opposé pour accentuer l'étirement.",
+        "L'étirement doit tirer, jamais faire mal."
+      ]
+    },
+    {
+      "id": "triceps-stretch",
+      "sourceId": "Triceps_Stretch",
+      "nameFr": "Étirement des triceps",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "triceps", "percent": 100 },
+        { "id": "lats", "percent": 40 }
+      ],
+      "instructions": [
+        "Passe une main derrière la tête et tire doucement le coude avec l'autre main.",
+        "Tiens 20 à 30 secondes, puis change de côté."
+      ],
+      "setup": [
+        "Debout ou assis, dos droit.",
+        "Le coude plié pointe vers le plafond."
+      ],
+      "tips": [
+        "Garde la tête droite, sans la pousser vers l'avant.",
+        "L'étirement doit tirer, jamais faire mal."
+      ]
+    },
+    {
+      "id": "childs-pose",
+      "sourceId": "Childs_Pose",
+      "nameFr": "Posture de l'enfant",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "lower-back", "percent": 100 },
+        { "id": "rhomboids", "percent": 50 },
+        { "id": "glutes", "percent": 40 }
+      ],
+      "instructions": [
+        "Assieds-toi sur les talons en allongeant les bras devant toi, front vers le sol.",
+        "Tiens 30 secondes ou plus en respirant lentement."
+      ],
+      "setup": [
+        "À quatre pattes sur un tapis.",
+        "Genoux écartés à largeur de hanches, gros orteils qui se touchent."
+      ],
+      "tips": [
+        "Relâche les épaules et la nuque.",
+        "Si les genoux tirent, place un coussin entre les fesses et les talons."
+      ]
+    },
+    {
+      "id": "hamstring-stretch",
+      "sourceId": "Hamstring_Stretch",
+      "nameFr": "Étirement des ischio-jambiers allongé",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "hamstrings", "percent": 100 }
+      ],
+      "instructions": [
+        "Monte une jambe tendue vers le plafond et tire-la doucement vers toi.",
+        "Tiens 20 à 30 secondes, puis change de jambe."
+      ],
+      "setup": [
+        "Allongé sur le dos, l'autre jambe tendue au sol.",
+        "Tiens l'arrière de la cuisse ou le mollet, ou passe une serviette sous le pied."
+      ],
+      "tips": [
+        "Garde le bas du dos au sol.",
+        "Le genou peut rester légèrement fléchi."
+      ]
+    },
+    {
+      "id": "quad-stretch",
+      "sourceId": "On_Your_Side_Quad_Stretch",
+      "nameFr": "Étirement des quadriceps sur le côté",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "quads", "percent": 100 }
+      ],
+      "instructions": [
+        "Ramène le talon du dessus vers les fesses en tenant le pied, et pousse la hanche vers l'avant.",
+        "Tiens 20 à 30 secondes, puis change de côté."
+      ],
+      "setup": [
+        "Allongé sur le côté, genou du dessous plié devant toi pour te stabiliser.",
+        "Tiens la cheville du dessus avec la main du même côté."
+      ],
+      "tips": [
+        "Les genoux restent l'un au-dessus de l'autre.",
+        "Ne cambre pas le dos : pousse la hanche, pas le ventre."
+      ]
+    },
+    {
+      "id": "kneeling-hip-flexor-stretch",
+      "sourceId": "Kneeling_Hip_Flexor",
+      "nameFr": "Étirement des fléchisseurs de hanche à genou",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "quads", "percent": 100 }
+      ],
+      "instructions": [
+        "Avance doucement le bassin jusqu'à sentir l'étirement à l'avant de la hanche arrière.",
+        "Tiens 20 à 30 secondes, puis change de côté."
+      ],
+      "setup": [
+        "Un genou au sol sur un tapis, l'autre pied à plat devant toi.",
+        "Buste droit, mains sur la cuisse avant."
+      ],
+      "tips": [
+        "Serre le fessier de la jambe arrière pour mieux sentir l'étirement.",
+        "Le genou avant ne dépasse pas trop la pointe du pied."
+      ]
+    },
+    {
+      "id": "glute-stretch",
+      "sourceId": "Ankle_On_The_Knee",
+      "nameFr": "Étirement des fessiers (cheville sur genou)",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "glutes", "percent": 100 }
+      ],
+      "instructions": [
+        "Tire doucement les deux jambes vers la poitrine jusqu'à sentir l'étirement dans la fesse.",
+        "Tiens 20 à 30 secondes, puis change de côté."
+      ],
+      "setup": [
+        "Allongé sur le dos, genoux pliés, pieds au sol.",
+        "Pose une cheville sur le genou opposé et attrape l'arrière de la cuisse du dessous."
+      ],
+      "tips": [
+        "Relâche la nuque et les épaules.",
+        "Ne force pas sur le genou croisé."
+      ]
+    },
+    {
+      "id": "calf-stretch",
+      "sourceId": "Calf_Stretch_Hands_Against_Wall",
+      "nameFr": "Étirement des mollets contre un mur",
+      "equipment": "bodyweight",
+      "measure": "duration",
+      "met": 2.3,
+      "muscles": [
+        { "id": "calves", "percent": 100 }
+      ],
+      "instructions": [
+        "Penche-toi vers le mur en gardant le talon arrière au sol, jambe arrière tendue.",
+        "Tiens 20 à 30 secondes, puis change de jambe."
+      ],
+      "setup": [
+        "Debout face à un mur, mains posées dessus à hauteur d'épaules.",
+        "Un pied devant, un pied derrière, pointes vers le mur."
+      ],
+      "tips": [
+        "Le talon arrière reste collé au sol.",
+        "Plie un peu le genou arrière pour étirer le bas du mollet."
+      ]
     }
   ]
 }
