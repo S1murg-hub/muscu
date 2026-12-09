@@ -28,7 +28,7 @@ Je débute en code. Explique ce que tu fais en phrases simples, en français, et
 
 ## Images des exercices
 - Les images de départ sont provisoires (celles de Free Exercise DB). Elles seront remplacées plus tard par des images d'un style unique.
-- Chaque image est un fichier rangé dans `images/exercises/`, nommé d'après l'identifiant de l'exercice (ex. `lat-pulldown.webp`). Remplacer une image = déposer un fichier du même nom, sans toucher au code.
+- Chaque image est un fichier rangé dans `images/exercises/`, nommé d'après l'identifiant de l'exercice (ex. `lat-pulldown.jpg`, JPEG, 600 px au plus grand côté). Remplacer une image = déposer un fichier du même nom, sans toucher au code.
 - Un fichier `CREDITS.md` liste la source et la licence de chaque lot d'images.
 
 ## Fonctions de la V1

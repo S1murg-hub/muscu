@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "groups": [
+    { "id": "chest", "nameFr": "Pectoraux" },
+    { "id": "back", "nameFr": "Dos" },
+    { "id": "shoulders", "nameFr": "Épaules" },
+    { "id": "arms", "nameFr": "Bras" },
+    { "id": "abs", "nameFr": "Abdos" },
+    { "id": "legs", "nameFr": "Jambes" },
+    { "id": "neck", "nameFr": "Cou" }
+  ],
+  "muscles": [
+    { "id": "chest", "nameFr": "Pectoraux", "group": "chest", "view": "front" },
+    { "id": "lats", "nameFr": "Grand dorsal", "group": "back", "view": "back" },
+    { "id": "rhomboids", "nameFr": "Milieu du dos", "group": "back", "view": "back" },
+    { "id": "traps", "nameFr": "Trapèzes", "group": "back", "view": "both" },
+    { "id": "lower-back", "nameFr": "Lombaires", "group": "back", "view": "back" },
+    { "id": "front-delts", "nameFr": "Deltoïdes antérieurs", "group": "shoulders", "view": "front" },
+    { "id": "side-delts", "nameFr": "Deltoïdes latéraux", "group": "shoulders", "view": "both" },
+    { "id": "rear-delts", "nameFr": "Deltoïdes postérieurs", "group": "shoulders", "view": "back" },
+    { "id": "biceps", "nameFr": "Biceps", "group": "arms", "view": "front" },
+    { "id": "triceps", "nameFr": "Triceps", "group": "arms", "view": "back" },
+    { "id": "forearms", "nameFr": "Avant-bras", "group": "arms", "view": "both" },
+    { "id": "abs", "nameFr": "Abdominaux", "group": "abs", "view": "front" },
+    { "id": "obliques", "nameFr": "Obliques", "group": "abs", "view": "front" },
+    { "id": "glutes", "nameFr": "Fessiers", "group": "legs", "view": "back" },
+    { "id": "quads", "nameFr": "Quadriceps", "group": "legs", "view": "front" },
+    { "id": "hamstrings", "nameFr": "Ischio-jambiers", "group": "legs", "view": "back" },
+    { "id": "adductors", "nameFr": "Adducteurs", "group": "legs", "view": "front" },
+    { "id": "abductors", "nameFr": "Abducteurs", "group": "legs", "view": "both" },
+    { "id": "calves", "nameFr": "Mollets", "group": "legs", "view": "back" },
+    { "id": "neck", "nameFr": "Cou", "group": "neck", "view": "both" }
+  ]
+}
