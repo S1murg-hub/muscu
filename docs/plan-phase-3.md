@@ -6,7 +6,7 @@ Une nouvelle session reprend à la première case vide.
 ## Avancement
 - [x] 1. Plan, muscles, script et 10 exercices pilotes
 - [x] 2. Les 150 exercices (les 11 autres de la liste perso en premier)
-- [ ] 2 bis. Muscles des 150 exercices revus (classification façon ExRx, voir « Règle des muscles »)
+- [x] 2 bis. Muscles des 150 exercices revus (classification façon ExRx, voir « Règle des muscles »)
 - [ ] 3. Liste affichée dans l'onglet Exercices
 - [ ] 4. Recherche
 - [ ] 5. Filtres muscle et matériel
@@ -18,6 +18,29 @@ Une nouvelle session reprend à la première case vide.
 Étape 2 faite le 9 décembre 2026, en 6 lots commités (150 exercices, 4,8 Mo d'images), en attente de relecture.
 - Burpees et jumping jacks n'ont pas d'image dans Free Exercise DB : images empruntées à `Pushups` et `Star_Jump`.
 - Trois étirements prévus demandaient un partenaire ou une sangle (`Overhead_Lat`, `Lying_Glute`, `Quad_Stretch`) : remplacés par `One_Arm_Against_Wall`, `Ankle_On_The_Knee`, `On_Your_Side_Quad_Stretch`.
+
+Étape 2 bis faite le 12 décembre 2026, en 6 lots commités. ExRx refusant la lecture automatique, la classification vient des connaissances anatomiques courantes (voir « Règle des muscles »).
+- Muscle cible changé pour 16 exercices : curl marteau, curl marteau à la corde et curl inversé (biceps → avant-bras) ; tirage haut à la machine (milieu du dos → grand dorsal) ; rowing à la machine (grand dorsal → milieu du dos) ; soulevé de terre et rack pull (lombaires → fessiers) ; soulevé de terre sumo et swing kettlebell (ischio-jambiers → fessiers) ; relevé de jambes suspendu et relevé de genoux (abdos → fléchisseurs de hanche) ; étirement des fléchisseurs de hanche (quadriceps → fléchisseurs de hanche) ; montée sur marche avec genou levé (fessiers → quadriceps) ; mountain climbers (quadriceps → fléchisseurs de hanche) ; jumping jacks et corde à sauter (quadriceps → mollets).
+- À vérifier sur exrx.net :
+  - lateral-raise : trapèzes moyen et inférieur comptés en synergistes à 40 ; vérifier si ExRx les classe synergistes ou stabilisateurs.
+  - hip-abduction-machine : part du grand fessier (40) en position assise, à confirmer.
+  - cable-crossover : grand dorsal synergiste (40) pour la poulie haute, à confirmer.
+  - chest-dip : grand dorsal et rhomboïdes en synergistes (40), à confirmer.
+  - dumbbell-pullover : cible grand pectoral ou grand dorsal ? Ici grand pectoral, grand dorsal à 70.
+  - face-pull : absent des pages classiques d'ExRx ; classification déduite du mouvement (deltoïde postérieur cible, bras qui plient en synergistes).
+  - overhead-press, machine-shoulder-press, smith-shoulder-press, arnold-press : faisceau claviculaire du pectoral compté en synergiste (40) ; pas compté pour le développé haltères assis (lot 1). Vérifier lequel suit ExRx.
+  - high-row-machine : cible grand dorsal (tirage vers le bas) ou milieu du dos ? Ici grand dorsal.
+  - deadlift, rack-pull : lombaires classées simples stabilisateurs, donc retirées (règle). Vérifier sur ExRx ; si on veut les garder pour les séances de substitution, il faudra une exception à la règle.
+  - straight-arm-pulldown, triceps-dip : rhomboïdes/trapèze inférieur et grand dorsal en synergistes (40), à confirmer.
+  - romanian-deadlift, dumbbell-stiff-leg-deadlift, good-morning : lombaires retirées (simples stabilisateurs), même question que le soulevé de terre.
+  - kettlebell-swing : cible grand fessier ou ischio-jambiers ? Ici grand fessier.
+  - hanging-leg-raise, captains-chair-knee-raise : cible fléchisseurs de hanche (et non abdominaux), conforme à la classification type ExRx mais à vérifier ; abdos à 30.
+  - side-plank : carré des lombes (lombaires 40) et moyen fessier (abducteurs 25), à confirmer.
+  - ab-wheel : grand dorsal (30) et fléchisseurs de hanche (25) en stabilisateurs dynamiques, à confirmer.
+  - treadmill-run, stationary-bike, elliptical, rowing-machine : pas de page ExRx pour le cardio ; classification déduite du mouvement.
+  - mountain-climber : cible fléchisseurs de hanche (avant : quadriceps), déduite du mouvement.
+  - jumping-jack, jump-rope : cible mollets (avant : quadriceps), déduite du mouvement.
+  - burpee : pas de page ExRx ; classification déduite des trois mouvements enchaînés.
 
 ## Contexte
 La bibliothèque de départ est un fichier fixe de l'appli (`data/exercises.json`), pas une donnée personnelle : rien n'est stocké dans IndexedDB dans cette phase. Créer ou modifier un exercice avec une photo viendra dans une phase suivante, après la mise en place du format versionné des données personnelles.
