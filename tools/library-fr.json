@@ -2623,8 +2623,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "abs", "percent": 100 },
-        { "id": "obliques", "percent": 25 }
+        { "id": "obliques", "percent": 50 }
       ],
+      "muscleSource": "cible grand droit (abdominaux) ; synergistes obliques",
       "instructions": [
         "Enroule le haut du dos pour décoller les épaules du sol, en soufflant.",
         "Redescends lentement sans reposer complètement la tête."
@@ -2646,8 +2647,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "abs", "percent": 100 },
-        { "id": "obliques", "percent": 30 }
+        { "id": "obliques", "percent": 50 }
       ],
+      "muscleSource": "cible grand droit (abdominaux) ; synergistes obliques",
       "instructions": [
         "Enroule le buste vers le bas en rapprochant les coudes des cuisses.",
         "Remonte lentement en gardant la tension dans les abdos."
@@ -2669,8 +2671,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "abs", "percent": 100 },
-        { "id": "obliques", "percent": 25 }
+        { "id": "obliques", "percent": 50 }
       ],
+      "muscleSource": "cible grand droit (abdominaux) ; synergistes obliques",
       "instructions": [
         "Enroule le buste vers l'avant en contractant les abdos.",
         "Reviens lentement à la position de départ."
@@ -2693,8 +2696,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "abs", "percent": 100 },
-        { "id": "obliques", "percent": 25 }
+        { "id": "obliques", "percent": 50 }
       ],
+      "muscleSource": "cible grand droit (abdominaux) ; synergistes obliques ; fléchisseurs de hanche simples stabilisateurs (pieds calés)",
       "instructions": [
         "Enroule le haut du dos pour monter le buste vers les genoux.",
         "Redescends lentement sans reposer complètement le dos."
@@ -2716,8 +2720,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "abs", "percent": 100 },
-        { "id": "obliques", "percent": 20 }
+        { "id": "obliques", "percent": 50 }
       ],
+      "muscleSource": "cible grand droit (abdominaux) ; synergistes obliques ; le bassin s'enroule vers la poitrine",
       "instructions": [
         "Ramène les genoux vers la poitrine en décollant légèrement les fesses du sol.",
         "Redescends lentement sans poser les pieds."
@@ -2739,8 +2744,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "obliques", "percent": 100 },
-        { "id": "abs", "percent": 80 }
+        { "id": "abs", "percent": 80 },
+        { "id": "hip-flexors", "percent": 40 }
       ],
+      "muscleSource": "cible obliques (rotation du buste) ; synergistes grand droit, fléchisseurs de hanche (pédalage des jambes)",
       "instructions": [
         "Amène un coude vers le genou opposé en tendant l'autre jambe.",
         "Alterne d'un côté à l'autre, comme un pédalage."
@@ -2762,8 +2769,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "obliques", "percent": 100 },
-        { "id": "abs", "percent": 40 }
+        { "id": "abs", "percent": 50 }
       ],
+      "muscleSource": "cible obliques ; synergiste grand droit",
       "instructions": [
         "Enroule le buste en tournant l'épaule vers le genou opposé.",
         "Redescends lentement, puis change de côté après la série."
@@ -2784,13 +2792,13 @@
       "measure": "added_weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "abs", "percent": 100 },
-        { "id": "obliques", "percent": 40 },
-        { "id": "forearms", "percent": 30 }
+        { "id": "hip-flexors", "percent": 100 },
+        { "id": "adductors", "percent": 40 },
+        { "id": "abs", "percent": 30 },
+        { "id": "obliques", "percent": 30 },
+        { "id": "forearms", "percent": 15 }
       ],
-      "muscleNotes": {
-        "forearms": "fléchisseurs des doigts qui tiennent le corps suspendu à la barre"
-      },
+      "muscleSource": "cible psoas-iliaque (fléchisseurs de hanche) ; synergistes droit fémoral, adducteurs ; stabilisateurs dynamiques grand droit et obliques (bassin qui s'enroule) ; avant-bras pour la suspension ; tenseur du fascia lata (petit rôle) ignoré",
       "instructions": [
         "Monte les jambes devant toi jusqu'à l'horizontale ou plus haut, en enroulant le bassin.",
         "Redescends lentement sans te balancer."
@@ -2811,9 +2819,12 @@
       "measure": "added_weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "abs", "percent": 100 },
+        { "id": "hip-flexors", "percent": 100 },
+        { "id": "adductors", "percent": 40 },
+        { "id": "abs", "percent": 30 },
         { "id": "obliques", "percent": 30 }
       ],
+      "muscleSource": "cible psoas-iliaque (fléchisseurs de hanche) ; synergistes droit fémoral, adducteurs ; stabilisateurs dynamiques grand droit et obliques (bassin qui s'enroule) ; avant-bras posés, sans prise",
       "instructions": [
         "Monte les genoux vers la poitrine en enroulant le bassin.",
         "Redescends lentement jusqu'à tendre les jambes."
@@ -2835,12 +2846,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "abs", "percent": 100 },
-        { "id": "obliques", "percent": 40 },
-        { "id": "front-delts", "percent": 20 }
+        { "id": "obliques", "percent": 50 }
       ],
-      "muscleNotes": {
-        "front-delts": "deltoïdes antérieurs qui tiennent le buste sur les avant-bras"
-      },
+      "muscleSource": "exercice statique : cible grand droit ; synergistes obliques ; épaules et fléchisseurs de hanche simples stabilisateurs, ignorés",
       "instructions": [
         "Tiens la position, corps aligné de la tête aux talons.",
         "Respire normalement pendant tout le temps de la série."
@@ -2863,8 +2871,10 @@
       "muscles": [
         { "id": "obliques", "percent": 100 },
         { "id": "abs", "percent": 40 },
-        { "id": "side-delts", "percent": 30 }
+        { "id": "lower-back", "percent": 40 },
+        { "id": "abductors", "percent": 25 }
       ],
+      "muscleSource": "exercice statique : cible obliques ; synergistes grand droit, carré des lombes ; stabilisateur dynamique moyen fessier ; épaule simple stabilisatrice",
       "instructions": [
         "Tiens la position, corps aligné de la tête aux pieds.",
         "Change de côté après la série."
@@ -2886,9 +2896,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "obliques", "percent": 100 },
-        { "id": "abs", "percent": 60 },
-        { "id": "lower-back", "percent": 20 }
+        { "id": "abs", "percent": 50 }
       ],
+      "muscleSource": "cible obliques ; synergiste grand droit ; fléchisseurs de hanche simples stabilisateurs (jambes tenues)",
       "instructions": [
         "Tourne le buste d'un côté puis de l'autre, en amenant les mains près du sol.",
         "Garde le même angle du buste pendant toute la série."
@@ -2910,13 +2920,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "abs", "percent": 100 },
-        { "id": "obliques", "percent": 40 },
+        { "id": "obliques", "percent": 50 },
         { "id": "lats", "percent": 30 },
-        { "id": "front-delts", "percent": 20 }
+        { "id": "hip-flexors", "percent": 25 }
       ],
-      "muscleNotes": {
-        "lats": "grand dorsal qui retient puis ramène les bras sous le corps"
-      },
+      "muscleSource": "cible grand droit ; synergistes obliques ; stabilisateurs dynamiques grand dorsal (bras qui reviennent), fléchisseurs de hanche",
       "instructions": [
         "Fais rouler la roue devant toi en allongeant le corps, aussi loin que tu peux garder le dos droit.",
         "Reviens en ramenant la roue vers les genoux, abdos serrés."
@@ -2938,11 +2946,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "obliques", "percent": 100 },
-        { "id": "abs", "percent": 60 },
+        { "id": "abs", "percent": 50 },
         { "id": "chest", "percent": 15 },
         { "id": "front-delts", "percent": 15 },
-        { "id": "triceps", "percent": 10 }
+        { "id": "triceps", "percent": 15 }
       ],
+      "muscleSource": "cible obliques (résister à la rotation) ; synergiste grand droit ; stabilisateurs dynamiques pectoraux, deltoïde antérieur, triceps (les bras poussent)",
       "instructions": [
         "Tends les bras devant toi sans laisser la poulie tourner ton buste.",
         "Ramène lentement la poignée contre la poitrine, puis change de côté après la série."
@@ -2967,6 +2976,7 @@
         { "id": "abs", "percent": 50 },
         { "id": "front-delts", "percent": 25 }
       ],
+      "muscleSource": "cible obliques (rotation du buste) ; synergiste grand droit ; stabilisateur dynamique deltoïde antérieur",
       "instructions": [
         "Tire la poignée en diagonale, du haut d'un côté vers le bas de l'autre, en tournant le buste.",
         "Reviens lentement, puis change de côté après la série."
@@ -2989,10 +2999,12 @@
       "met": 8.0,
       "muscles": [
         { "id": "quads", "percent": 100 },
-        { "id": "calves", "percent": 60 },
-        { "id": "glutes", "percent": 60 },
-        { "id": "hamstrings", "percent": 50 }
+        { "id": "calves", "percent": 80 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "hamstrings", "percent": 60 },
+        { "id": "hip-flexors", "percent": 50 }
       ],
+      "muscleSource": "course : cible quadriceps ; synergistes mollets (poussée), grand fessier, ischio-jambiers, fléchisseurs de hanche (jambe ramenée)",
       "instructions": [
         "Cours à un rythme régulier, foulées courtes, buste droit.",
         "Augmente la vitesse ou la pente petit à petit."
@@ -3015,10 +3027,12 @@
       "met": 6.8,
       "muscles": [
         { "id": "quads", "percent": 100 },
-        { "id": "glutes", "percent": 50 },
-        { "id": "hamstrings", "percent": 30 },
-        { "id": "calves", "percent": 30 }
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 40 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hip-flexors", "percent": 30 }
       ],
+      "muscleSource": "pédalage : cible quadriceps ; synergistes grand fessier, ischio-jambiers, mollets ; stabilisateurs dynamiques fléchisseurs de hanche (jambe qui remonte)",
       "instructions": [
         "Pédale à un rythme régulier, buste stable.",
         "Augmente la résistance petit à petit."
@@ -3043,8 +3057,10 @@
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 60 },
         { "id": "hamstrings", "percent": 40 },
-        { "id": "calves", "percent": 30 }
+        { "id": "calves", "percent": 30 },
+        { "id": "hip-flexors", "percent": 30 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, ischio-jambiers ; stabilisateurs dynamiques mollets, fléchisseurs de hanche ; bras peu sollicités, ignorés",
       "instructions": [
         "Avance à un rythme régulier en poussant et tirant les poignées.",
         "Augmente la résistance ou la pente petit à petit."
@@ -3067,17 +3083,15 @@
       "met": 5.0,
       "muscles": [
         { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
         { "id": "lats", "percent": 70 },
-        { "id": "rhomboids", "percent": 60 },
-        { "id": "glutes", "percent": 60 },
+        { "id": "rhomboids", "percent": 70 },
         { "id": "hamstrings", "percent": 50 },
-        { "id": "biceps", "percent": 35 },
-        { "id": "lower-back", "percent": 30 },
-        { "id": "calves", "percent": 15 }
+        { "id": "rear-delts", "percent": 50 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "forearms", "percent": 40 }
       ],
-      "muscleNotes": {
-        "lats": "grand dorsal qui tire la poignée vers le ventre en fin de coup"
-      },
+      "muscleSource": "poussée des jambes puis tirage : cible quadriceps ; synergistes grand fessier, grand dorsal, rhomboïdes et trapèzes moyen et inférieur, ischio-jambiers, deltoïde postérieur, brachial, brachio-radial ; lombaires simples stabilisatrices",
       "instructions": [
         "Pousse d'abord avec les jambes, puis bascule légèrement le buste en arrière, puis tire la poignée vers le ventre.",
         "Reviens dans l'ordre inverse : bras, buste, puis jambes."
@@ -3100,8 +3114,10 @@
       "met": 2.3,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 60 }
+        { "id": "front-delts", "percent": 70 },
+        { "id": "biceps", "percent": 40 }
       ],
+      "muscleSource": "étirement : cible grand pectoral ; aussi étirés deltoïde antérieur, biceps (bras tendu en arrière)",
       "instructions": [
         "Bras tendus derrière toi, monte doucement les mains jusqu'à sentir l'étirement de la poitrine.",
         "Tiens 20 à 30 secondes en respirant calmement."
@@ -3124,8 +3140,9 @@
       "met": 2.3,
       "muscles": [
         { "id": "rear-delts", "percent": 100 },
-        { "id": "side-delts", "percent": 40 }
+        { "id": "rhomboids", "percent": 50 }
       ],
+      "muscleSource": "étirement : cible deltoïde postérieur ; aussi étirés sous-épineux et petit rond, rhomboïdes et trapèze moyen",
       "instructions": [
         "Amène un bras tendu devant la poitrine et tire-le doucement avec l'autre main, au-dessus du coude.",
         "Tiens 20 à 30 secondes, puis change de côté."
@@ -3149,6 +3166,7 @@
       "muscles": [
         { "id": "lats", "percent": 100 }
       ],
+      "muscleSource": "étirement : cible grand dorsal et grand rond",
       "instructions": [
         "Penche-toi doucement vers le mur jusqu'à sentir l'étirement sous l'aisselle.",
         "Tiens 20 à 30 secondes, puis change de côté."
@@ -3171,8 +3189,9 @@
       "met": 2.3,
       "muscles": [
         { "id": "triceps", "percent": 100 },
-        { "id": "lats", "percent": 40 }
+        { "id": "lats", "percent": 50 }
       ],
+      "muscleSource": "étirement : cible triceps (chef long) ; aussi étiré grand dorsal (bras au-dessus de la tête)",
       "instructions": [
         "Passe une main derrière la tête et tire doucement le coude avec l'autre main.",
         "Tiens 20 à 30 secondes, puis change de côté."
@@ -3195,9 +3214,10 @@
       "met": 2.3,
       "muscles": [
         { "id": "lower-back", "percent": 100 },
-        { "id": "rhomboids", "percent": 50 },
+        { "id": "lats", "percent": 60 },
         { "id": "glutes", "percent": 40 }
       ],
+      "muscleSource": "étirement : cible érecteurs du rachis (lombaires) ; aussi étirés grand dorsal (bras devant), grand fessier",
       "instructions": [
         "Assieds-toi sur les talons en allongeant les bras devant toi, front vers le sol.",
         "Tiens 30 secondes ou plus en respirant lentement."
@@ -3221,6 +3241,7 @@
       "muscles": [
         { "id": "hamstrings", "percent": 100 }
       ],
+      "muscleSource": "étirement : cible ischio-jambiers",
       "instructions": [
         "Monte une jambe tendue vers le plafond et tire-la doucement vers toi.",
         "Tiens 20 à 30 secondes, puis change de jambe."
@@ -3242,8 +3263,10 @@
       "measure": "duration",
       "met": 2.3,
       "muscles": [
-        { "id": "quads", "percent": 100 }
+        { "id": "quads", "percent": 100 },
+        { "id": "hip-flexors", "percent": 50 }
       ],
+      "muscleSource": "étirement : cible quadriceps ; aussi étiré droit fémoral comme fléchisseur de hanche",
       "instructions": [
         "Ramène le talon du dessus vers les fesses en tenant le pied, et pousse la hanche vers l'avant.",
         "Tiens 20 à 30 secondes, puis change de côté."
@@ -3265,8 +3288,10 @@
       "measure": "duration",
       "met": 2.3,
       "muscles": [
-        { "id": "quads", "percent": 100 }
+        { "id": "hip-flexors", "percent": 100 },
+        { "id": "quads", "percent": 50 }
       ],
+      "muscleSource": "étirement : cible psoas-iliaque (fléchisseurs de hanche) ; aussi étiré droit fémoral (quadriceps)",
       "instructions": [
         "Avance doucement le bassin jusqu'à sentir l'étirement à l'avant de la hanche arrière.",
         "Tiens 20 à 30 secondes, puis change de côté."
@@ -3288,8 +3313,10 @@
       "measure": "duration",
       "met": 2.3,
       "muscles": [
-        { "id": "glutes", "percent": 100 }
+        { "id": "glutes", "percent": 100 },
+        { "id": "abductors", "percent": 40 }
       ],
+      "muscleSource": "étirement : cible grand fessier ; aussi étirés moyen fessier et piriforme",
       "instructions": [
         "Tire doucement les deux jambes vers la poitrine jusqu'à sentir l'étirement dans la fesse.",
         "Tiens 20 à 30 secondes, puis change de côté."
@@ -3313,6 +3340,7 @@
       "muscles": [
         { "id": "calves", "percent": 100 }
       ],
+      "muscleSource": "étirement : cible gastrocnémien et soléaire",
       "instructions": [
         "Penche-toi vers le mur en gardant le talon arrière au sol, jambe arrière tendue.",
         "Tiens 20 à 30 secondes, puis change de jambe."
