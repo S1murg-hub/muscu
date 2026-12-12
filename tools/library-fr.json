@@ -2028,14 +2028,11 @@
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 70 },
-        { "id": "adductors", "percent": 35 },
-        { "id": "hamstrings", "percent": 25 },
-        { "id": "lower-back", "percent": 25 },
-        { "id": "calves", "percent": 10 }
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 }
       ],
-      "muscleNotes": {
-        "adductors": "grand adducteur qui aide à l'extension de la hanche en bas du squat"
-      },
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; lombaires et abdos simples stabilisateurs, ignorés",
       "instructions": [
         "Descends en reculant les hanches et en pliant les genoux, jusqu'à ce que les cuisses soient au moins parallèles au sol.",
         "Remonte en poussant avec tout le pied, buste droit."
@@ -2058,14 +2055,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "quads", "percent": 100 },
-        { "id": "glutes", "percent": 50 },
-        { "id": "abs", "percent": 25 },
-        { "id": "hamstrings", "percent": 20 },
-        { "id": "calves", "percent": 10 }
+        { "id": "glutes", "percent": 60 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 20 }
       ],
-      "muscleNotes": {
-        "abs": "abdominaux en gainage pour garder le buste droit sous la barre"
-      },
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; buste plus droit, fessiers un peu moins ; abdos et lombaires simples stabilisateurs, ignorés",
       "instructions": [
         "Descends en pliant les genoux, buste bien droit, jusqu'à ce que les cuisses soient parallèles au sol.",
         "Remonte en poussant avec tout le pied, coudes hauts."
@@ -2087,11 +2082,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "quads", "percent": 100 },
-        { "id": "glutes", "percent": 60 },
-        { "id": "hamstrings", "percent": 25 },
-        { "id": "lower-back", "percent": 15 },
-        { "id": "calves", "percent": 10 }
+        { "id": "glutes", "percent": 70 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien",
       "instructions": [
         "Descends en pliant les genoux jusqu'à ce que les cuisses soient parallèles au sol.",
         "Remonte en poussant avec tout le pied."
@@ -2113,11 +2109,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "quads", "percent": 100 },
-        { "id": "glutes", "percent": 60 },
-        { "id": "hamstrings", "percent": 20 },
-        { "id": "front-delts", "percent": 15 },
-        { "id": "calves", "percent": 10 }
+        { "id": "glutes", "percent": 70 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; bras et abdos simples stabilisateurs, ignorés",
       "instructions": [
         "Descends entre tes jambes, buste droit, jusqu'à ce que les coudes frôlent les genoux.",
         "Remonte en poussant avec tout le pied."
@@ -2140,13 +2137,10 @@
       "muscles": [
         { "id": "hamstrings", "percent": 100 },
         { "id": "glutes", "percent": 70 },
-        { "id": "lower-back", "percent": 40 },
-        { "id": "forearms", "percent": 25 },
-        { "id": "calves", "percent": 10 }
+        { "id": "adductors", "percent": 50 },
+        { "id": "forearms", "percent": 15 }
       ],
-      "muscleNotes": {
-        "forearms": "fléchisseurs des doigts qui tiennent la barre"
-      },
+      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; avant-bras pour la prise ; lombaires simples stabilisateurs, ignorées",
       "instructions": [
         "Recule les hanches et descends la barre le long des cuisses, dos droit, genoux à peine fléchis.",
         "Remonte en poussant les hanches vers l'avant dès que tu sens l'étirement derrière les cuisses."
@@ -2168,9 +2162,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "hamstrings", "percent": 100 },
-        { "id": "glutes", "percent": 65 },
-        { "id": "lower-back", "percent": 40 }
+        { "id": "glutes", "percent": 70 },
+        { "id": "adductors", "percent": 50 },
+        { "id": "forearms", "percent": 15 }
       ],
+      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; avant-bras pour la prise ; lombaires simples stabilisateurs, ignorées",
       "instructions": [
         "Recule les hanches et descends les haltères le long des jambes, dos droit.",
         "Remonte en poussant les hanches vers l'avant."
@@ -2191,15 +2187,14 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "hamstrings", "percent": 100 },
-        { "id": "glutes", "percent": 90 },
+        { "id": "glutes", "percent": 100 },
+        { "id": "adductors", "percent": 80 },
         { "id": "quads", "percent": 70 },
-        { "id": "adductors", "percent": 70 },
-        { "id": "lower-back", "percent": 60 },
-        { "id": "traps", "percent": 40 },
-        { "id": "forearms", "percent": 40 },
-        { "id": "rhomboids", "percent": 25 }
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 30 },
+        { "id": "forearms", "percent": 15 }
       ],
+      "muscleSource": "cible grand fessier ; synergistes adducteurs (pieds écartés), quadriceps, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; avant-bras pour la prise ; lombaires et trapèzes simples stabilisateurs, ignorés",
       "instructions": [
         "Pousse dans le sol avec les jambes en écartant les genoux, et redresse-toi barre collée aux jambes.",
         "Redescends en contrôlant, dos droit."
@@ -2222,10 +2217,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "hamstrings", "percent": 100 },
-        { "id": "lower-back", "percent": 60 },
-        { "id": "glutes", "percent": 60 },
-        { "id": "abs", "percent": 15 }
+        { "id": "glutes", "percent": 70 },
+        { "id": "adductors", "percent": 50 }
       ],
+      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; lombaires simples stabilisateurs, ignorées",
       "instructions": [
         "Penche le buste vers l'avant en reculant les hanches, dos droit, jusqu'à presque l'horizontale.",
         "Redresse-toi en poussant les hanches vers l'avant."
@@ -2247,13 +2242,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "glutes", "percent": 100 },
-        { "id": "hamstrings", "percent": 35 },
-        { "id": "quads", "percent": 30 },
-        { "id": "calves", "percent": 10 }
+        { "id": "hamstrings", "percent": 50 },
+        { "id": "adductors", "percent": 50 },
+        { "id": "quads", "percent": 25 }
       ],
-      "muscleNotes": {
-        "quads": "quadriceps qui maintiennent l'angle des genoux pendant la poussée"
-      },
+      "muscleSource": "cible grand fessier ; synergistes ischio-jambiers, grand adducteur ; stabilisateur dynamique quadriceps",
       "instructions": [
         "Pousse les hanches vers le haut jusqu'à aligner genoux, hanches et épaules, et serre les fessiers.",
         "Redescends lentement sans poser les fesses au sol."
@@ -2275,9 +2268,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "glutes", "percent": 100 },
-        { "id": "hamstrings", "percent": 35 },
-        { "id": "calves", "percent": 10 }
+        { "id": "hamstrings", "percent": 50 },
+        { "id": "adductors", "percent": 50 }
       ],
+      "muscleSource": "cible grand fessier ; synergistes ischio-jambiers, grand adducteur",
       "instructions": [
         "Pousse les hanches vers le haut et serre les fessiers en haut.",
         "Redescends lentement jusqu'à frôler le sol."
@@ -2300,13 +2294,11 @@
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 70 },
-        { "id": "hamstrings", "percent": 25 },
-        { "id": "adductors", "percent": 20 },
-        { "id": "calves", "percent": 10 }
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 }
       ],
-      "muscleNotes": {
-        "adductors": "adducteurs qui stabilisent la hanche sur une jambe"
-      },
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; moyen fessier simple stabilisateur (équilibre)",
       "instructions": [
         "Fais un grand pas en avant et descends jusqu'à ce que le genou arrière frôle le sol.",
         "Pousse sur la jambe avant pour revenir, puis alterne."
@@ -2329,9 +2321,11 @@
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 70 },
-        { "id": "hamstrings", "percent": 25 },
-        { "id": "calves", "percent": 10 }
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; moyen fessier simple stabilisateur (équilibre)",
       "instructions": [
         "Avance d'un grand pas et descends jusqu'à ce que le genou arrière frôle le sol.",
         "Pousse sur la jambe avant et enchaîne avec l'autre jambe en avançant."
@@ -2355,9 +2349,11 @@
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 75 },
-        { "id": "hamstrings", "percent": 30 },
-        { "id": "calves", "percent": 10 }
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; pas en arrière, fessiers un peu plus ; moyen fessier simple stabilisateur",
       "instructions": [
         "Fais un grand pas en arrière et descends jusqu'à ce que le genou arrière frôle le sol.",
         "Pousse sur la jambe avant pour revenir, puis alterne."
@@ -2380,8 +2376,11 @@
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 70 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
         { "id": "hamstrings", "percent": 25 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; moyen fessier simple stabilisateur",
       "instructions": [
         "Descends à la verticale jusqu'à ce que le genou arrière frôle le sol.",
         "Remonte en poussant sur la jambe avant, puis change de jambe après la série."
@@ -2404,9 +2403,11 @@
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 70 },
-        { "id": "hamstrings", "percent": 25 },
-        { "id": "calves", "percent": 15 }
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; même classification que la montée sur marche avec genou levé",
       "instructions": [
         "Monte sur le banc en poussant sur la jambe posée dessus, jusqu'à te tenir debout.",
         "Redescends lentement avec l'autre jambe, puis alterne."
@@ -2428,11 +2429,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "hamstrings", "percent": 100 },
-        { "id": "calves", "percent": 15 }
+        { "id": "calves", "percent": 50 }
       ],
-      "muscleNotes": {
-        "calves": "le gastrocnémien (mollet) aide à plier le genou"
-      },
+      "muscleSource": "cible ischio-jambiers ; synergiste gastrocnémien (mollet)",
       "instructions": [
         "Plie les genoux pour ramener le boudin sous le siège.",
         "Reviens lentement jusqu'à presque tendre les jambes."
@@ -2454,11 +2453,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "hamstrings", "percent": 100 },
-        { "id": "calves", "percent": 15 }
+        { "id": "calves", "percent": 50 }
       ],
-      "muscleNotes": {
-        "calves": "le gastrocnémien (mollet) aide à plier le genou"
-      },
+      "muscleSource": "cible ischio-jambiers ; synergiste gastrocnémien (mollet)",
       "instructions": [
         "Plie le genou pour ramener le talon vers les fesses.",
         "Redescends lentement, puis change de jambe après la série."
@@ -2480,8 +2477,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "glutes", "percent": 100 },
-        { "id": "hamstrings", "percent": 40 }
+        { "id": "hamstrings", "percent": 50 },
+        { "id": "adductors", "percent": 40 }
       ],
+      "muscleSource": "cible grand fessier ; synergistes ischio-jambiers, grand adducteur",
       "instructions": [
         "Pousse la jambe vers l'arrière et un peu vers le haut en serrant le fessier.",
         "Reviens lentement, puis change de jambe après la série."
@@ -2504,6 +2503,7 @@
       "muscles": [
         { "id": "calves", "percent": 100 }
       ],
+      "muscleSource": "cible gastrocnémien ; synergiste soléaire (tous deux mollets)",
       "instructions": [
         "Monte sur la pointe des pieds le plus haut possible et marque une pause.",
         "Redescends lentement, talons sous le niveau de la cale."
@@ -2526,6 +2526,7 @@
       "muscles": [
         { "id": "calves", "percent": 100 }
       ],
+      "muscleSource": "cible soléaire (genou plié, le gastrocnémien travaille peu)",
       "instructions": [
         "Monte sur la pointe des pieds le plus haut possible et marque une pause.",
         "Redescends lentement pour étirer les mollets."
@@ -2548,6 +2549,7 @@
       "muscles": [
         { "id": "calves", "percent": 100 }
       ],
+      "muscleSource": "cible gastrocnémien ; synergiste soléaire (tous deux mollets)",
       "instructions": [
         "Pousse la plateforme avec la pointe des pieds le plus loin possible.",
         "Reviens lentement en laissant les talons descendre."
@@ -2568,16 +2570,12 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "hamstrings", "percent": 100 },
-        { "id": "glutes", "percent": 90 },
-        { "id": "lower-back", "percent": 40 },
-        { "id": "forearms", "percent": 25 },
-        { "id": "front-delts", "percent": 20 },
-        { "id": "calves", "percent": 10 }
+        { "id": "glutes", "percent": 100 },
+        { "id": "hamstrings", "percent": 70 },
+        { "id": "adductors", "percent": 50 },
+        { "id": "forearms", "percent": 15 }
       ],
-      "muscleNotes": {
-        "forearms": "fléchisseurs des doigts qui tiennent le kettlebell"
-      },
+      "muscleSource": "cible grand fessier ; synergistes ischio-jambiers, grand adducteur ; avant-bras pour la prise à un bras ; lombaires, épaules et abdos simples stabilisateurs, ignorés",
       "instructions": [
         "Laisse le kettlebell passer entre les jambes en reculant les hanches.",
         "Pousse les hanches vers l'avant d'un coup sec pour le faire monter à hauteur de poitrine."
@@ -2600,9 +2598,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "hamstrings", "percent": 100 },
-        { "id": "glutes", "percent": 80 },
-        { "id": "lower-back", "percent": 30 }
+        { "id": "glutes", "percent": 70 },
+        { "id": "adductors", "percent": 50 }
       ],
+      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; moyen fessier et lombaires simples stabilisateurs, ignorés",
       "instructions": [
         "Penche le buste vers l'avant en levant la jambe libre derrière toi, dos droit.",
         "Redresse-toi en serrant le fessier de la jambe d'appui, puis change de côté après la série."
