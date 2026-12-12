@@ -57,7 +57,6 @@ $muscleIds = @($musclesData.muscles | ForEach-Object { $_.id })
 $errors = New-Object System.Collections.Generic.List[string]
 $seenIds = @{}
 $output = New-Object System.Collections.Generic.List[object]
-$pendingSource = New-Object System.Collections.Generic.List[string]
 
 foreach ($item in $library.exercises) {
   $label = if ($item.id) { $item.id } else { '(sans id)' }
@@ -106,8 +105,7 @@ foreach ($item in $library.exercises) {
   #   - au moins un muscle cible à 100 (vérifié juste au-dessus) ;
   #   - muscleSource, la justification courte de la classification, est rempli.
   # Free Exercise DB ne sert plus de référence pour les muscles.
-  # TEMPORAIRE (étape 2 bis, revue lot par lot) : un muscleSource manquant est signalé sans bloquer.
-  if ([string]::IsNullOrWhiteSpace($item.muscleSource)) { $pendingSource.Add($label) }
+  if ([string]::IsNullOrWhiteSpace($item.muscleSource)) { Add-Error 'muscleSource manquant (justification courte de la classification des muscles)' }
   elseif ($item.muscleNotes -or $item.musclesFrom) { Add-Error 'muscleNotes et musclesFrom ne servent plus : à supprimer' }
 
   if (@($item.instructions).Count -eq 0) { Add-Error 'consignes manquantes' }
@@ -207,6 +205,3 @@ Write-Host 'Bibliothèque prête, aucune erreur.' -ForegroundColor Green
 Write-Host "  Exercices          : $($ids.Count)"
 Write-Host "  data/exercises.json : $jsonKb Ko"
 Write-Host "  Images             : $($imageFiles.Count) ($created nouvelles), $totalKb Ko au total, $avgKb Ko en moyenne"
-if ($pendingSource.Count -gt 0) {
-  Write-Host "  Muscles à revoir   : $($pendingSource.Count) exercice(s) sans muscleSource" -ForegroundColor Yellow
-}

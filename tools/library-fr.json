@@ -3362,13 +3362,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "triceps", "percent": 50 },
-        { "id": "front-delts", "percent": 45 },
-        { "id": "abs", "percent": 20 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "triceps", "percent": 60 }
       ],
-      "muscleNotes": {
-        "abs": "abdominaux en gainage pour garder le corps aligné"
-      },
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes faisceau claviculaire, deltoïde antérieur, triceps ; abdos et lombaires simples stabilisateurs (gainage), ignorés",
       "instructions": [
         "Descends la poitrine vers le sol en pliant les coudes.",
         "Pousse pour remonter jusqu'à tendre les bras."
@@ -3391,9 +3388,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "triceps", "percent": 45 },
-        { "id": "front-delts", "percent": 40 }
+        { "id": "triceps", "percent": 60 },
+        { "id": "front-delts", "percent": 50 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes triceps, deltoïde antérieur (moins sollicité, mains en hauteur)",
       "instructions": [
         "Descends la poitrine vers le support en pliant les coudes.",
         "Pousse pour remonter jusqu'à tendre les bras."
@@ -3416,9 +3414,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 60 },
-        { "id": "triceps", "percent": 50 }
+        { "id": "front-delts", "percent": 70 },
+        { "id": "triceps", "percent": 60 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau claviculaire, pieds en hauteur) ; synergistes deltoïde antérieur, triceps",
       "instructions": [
         "Descends la poitrine vers le sol en pliant les coudes.",
         "Pousse pour remonter jusqu'à tendre les bras."
@@ -3440,9 +3439,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "triceps", "percent": 100 },
-        { "id": "chest", "percent": 60 },
-        { "id": "front-delts", "percent": 40 }
+        { "id": "chest", "percent": 70 },
+        { "id": "front-delts", "percent": 60 }
       ],
+      "muscleSource": "cible triceps ; synergistes grand pectoral, deltoïde antérieur",
       "instructions": [
         "Descends en gardant les coudes collés au corps.",
         "Pousse pour remonter jusqu'à tendre les bras."
@@ -3464,13 +3464,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "front-delts", "percent": 100 },
-        { "id": "triceps", "percent": 60 },
-        { "id": "side-delts", "percent": 40 },
-        { "id": "traps", "percent": 30 }
+        { "id": "triceps", "percent": 70 },
+        { "id": "side-delts", "percent": 60 },
+        { "id": "chest", "percent": 40 },
+        { "id": "traps", "percent": 40 }
       ],
-      "muscleNotes": {
-        "traps": "trapèzes supérieurs qui tournent l'omoplate quand les bras poussent au-dessus de la tête"
-      },
+      "muscleSource": "cible deltoïde antérieur ; synergistes triceps, deltoïde latéral, grand pectoral (faisceau claviculaire), trapèzes moyen et inférieur",
       "instructions": [
         "Descends lentement la tête vers le sol en pliant les coudes.",
         "Pousse pour remonter jusqu'à tendre les bras."
@@ -3492,9 +3491,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "triceps", "percent": 100 },
-        { "id": "front-delts", "percent": 40 },
-        { "id": "chest", "percent": 30 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "chest", "percent": 50 },
+        { "id": "lats", "percent": 40 },
+        { "id": "rhomboids", "percent": 40 }
       ],
+      "muscleSource": "cible triceps ; synergistes deltoïde antérieur, grand pectoral, grand dorsal, rhomboïdes (abaissement des omoplates)",
       "instructions": [
         "Descends les fesses vers le sol en pliant les coudes jusqu'à environ 90°.",
         "Pousse pour remonter jusqu'à tendre les bras."
@@ -3517,14 +3519,13 @@
       "met": 3.5,
       "muscles": [
         { "id": "rhomboids", "percent": 100 },
-        { "id": "lats", "percent": 70 },
-        { "id": "biceps", "percent": 40 },
-        { "id": "rear-delts", "percent": 35 }
+        { "id": "lats", "percent": 80 },
+        { "id": "rear-delts", "percent": 60 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
-      "muscleNotes": {
-        "biceps": "biceps qui plient les coudes pendant le tirage",
-        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière"
-      },
+      "muscleSource": "cible milieu du dos (rhomboïdes, trapèzes moyen et inférieur) ; synergistes grand dorsal, deltoïde postérieur, brachial, brachio-radial ; stabilisateur dynamique triceps (chef long) ; abdos et fessiers simples stabilisateurs (gainage)",
       "instructions": [
         "Tire la poitrine vers la barre en serrant les omoplates, corps gainé.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -3546,9 +3547,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "quads", "percent": 100 },
-        { "id": "glutes", "percent": 60 },
-        { "id": "hamstrings", "percent": 20 }
+        { "id": "glutes", "percent": 70 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien",
       "instructions": [
         "Descends en reculant les hanches et en pliant les genoux, bras tendus devant toi.",
         "Remonte en poussant avec tout le pied."
@@ -3570,10 +3574,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "quads", "percent": 100 },
-        { "id": "glutes", "percent": 70 },
-        { "id": "calves", "percent": 40 },
-        { "id": "hamstrings", "percent": 30 }
+        { "id": "glutes", "percent": 80 },
+        { "id": "calves", "percent": 70 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "hamstrings", "percent": 25 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; mollets plus sollicités par l'impulsion du saut",
       "instructions": [
         "Descends en squat, puis saute le plus haut possible en tendant les jambes.",
         "Réceptionne-toi en souplesse, genoux fléchis, et enchaîne."
@@ -3597,9 +3603,11 @@
       "muscles": [
         { "id": "quads", "percent": 100 },
         { "id": "glutes", "percent": 70 },
-        { "id": "hamstrings", "percent": 25 },
-        { "id": "calves", "percent": 10 }
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; moyen fessier simple stabilisateur (équilibre)",
       "instructions": [
         "Avance d'un grand pas et descends jusqu'à ce que le genou arrière frôle le sol.",
         "Pousse sur la jambe avant et enchaîne avec l'autre jambe en avançant."
@@ -3620,10 +3628,14 @@
       "measure": "added_weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "glutes", "percent": 100 },
-        { "id": "quads", "percent": 80 },
-        { "id": "hamstrings", "percent": 30 }
+        { "id": "quads", "percent": 100 },
+        { "id": "glutes", "percent": 70 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 },
+        { "id": "hip-flexors", "percent": 30 }
       ],
+      "muscleSource": "cible quadriceps ; synergistes grand fessier, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; stabilisateurs dynamiques fléchisseurs de hanche pour lever le genou ; même classification que les montées sur banc haltères",
       "instructions": [
         "Monte sur la marche en poussant sur la jambe posée dessus, et lève l'autre genou devant toi.",
         "Redescends en contrôlant, puis alterne."
@@ -3645,8 +3657,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "glutes", "percent": 100 },
-        { "id": "hamstrings", "percent": 40 }
+        { "id": "hamstrings", "percent": 50 },
+        { "id": "adductors", "percent": 50 }
       ],
+      "muscleSource": "cible grand fessier ; synergistes ischio-jambiers, grand adducteur",
       "instructions": [
         "Monte les hanches jusqu'à aligner genoux, hanches et épaules, et serre les fessiers.",
         "Redescends lentement."
@@ -3668,8 +3682,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "glutes", "percent": 100 },
-        { "id": "hamstrings", "percent": 45 }
+        { "id": "hamstrings", "percent": 50 },
+        { "id": "adductors", "percent": 50 }
       ],
+      "muscleSource": "cible grand fessier ; synergistes ischio-jambiers, grand adducteur ; moyen fessier simple stabilisateur (bassin)",
       "instructions": [
         "Monte les hanches en poussant sur le pied au sol, l'autre jambe tendue en l'air.",
         "Redescends lentement, puis change de jambe après la série."
@@ -3691,8 +3707,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "glutes", "percent": 100 },
-        { "id": "hamstrings", "percent": 35 }
+        { "id": "hamstrings", "percent": 50 },
+        { "id": "adductors", "percent": 40 }
       ],
+      "muscleSource": "cible grand fessier ; synergistes ischio-jambiers, grand adducteur",
       "instructions": [
         "Pousse un pied vers le plafond, genou plié, en serrant le fessier.",
         "Redescends lentement, puis change de jambe après la série."
@@ -3715,9 +3733,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "lower-back", "percent": 100 },
-        { "id": "glutes", "percent": 50 },
-        { "id": "hamstrings", "percent": 30 }
+        { "id": "glutes", "percent": 60 },
+        { "id": "hamstrings", "percent": 40 }
       ],
+      "muscleSource": "cible érecteurs du rachis (lombaires) ; synergistes grand fessier, ischio-jambiers (jambes levées)",
       "instructions": [
         "Décolle en même temps les bras, la poitrine et les jambes du sol, et tiens 2 secondes.",
         "Redescends lentement."
@@ -3739,8 +3758,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "abs", "percent": 100 },
-        { "id": "obliques", "percent": 30 }
+        { "id": "obliques", "percent": 50 },
+        { "id": "hip-flexors", "percent": 40 }
       ],
+      "muscleSource": "cible grand droit (dos plaqué au sol) ; synergistes obliques, fléchisseurs de hanche (jambes qui bougent)",
       "instructions": [
         "Tends un bras derrière la tête et la jambe opposée vers le sol, sans les poser.",
         "Reviens au centre et alterne."
@@ -3762,15 +3783,15 @@
       "measure": "duration",
       "met": 7.5,
       "muscles": [
-        { "id": "quads", "percent": 100 },
-        { "id": "abs", "percent": 60 },
-        { "id": "front-delts", "percent": 40 },
+        { "id": "hip-flexors", "percent": 100 },
+        { "id": "quads", "percent": 60 },
+        { "id": "abs", "percent": 50 },
+        { "id": "obliques", "percent": 30 },
+        { "id": "front-delts", "percent": 30 },
         { "id": "chest", "percent": 25 },
-        { "id": "hamstrings", "percent": 25 }
+        { "id": "triceps", "percent": 25 }
       ],
-      "muscleNotes": {
-        "abs": "abdominaux en gainage et pour ramener les genoux vers la poitrine"
-      },
+      "muscleSource": "cible fléchisseurs de hanche (genoux ramenés) ; synergistes quadriceps (jambe qui repart), grand droit ; stabilisateurs dynamiques obliques, deltoïde antérieur, pectoraux, triceps (appui sur les mains)",
       "instructions": [
         "Ramène un genou vers la poitrine, puis change de jambe rapidement, comme si tu courais.",
         "Garde un rythme régulier pendant toute la durée."
@@ -3793,18 +3814,16 @@
       "met": 7.5,
       "muscles": [
         { "id": "quads", "percent": 100 },
-        { "id": "glutes", "percent": 60 },
-        { "id": "chest", "percent": 50 },
-        { "id": "front-delts", "percent": 40 },
-        { "id": "abs", "percent": 40 },
-        { "id": "hamstrings", "percent": 30 },
-        { "id": "calves", "percent": 30 },
-        { "id": "triceps", "percent": 30 }
+        { "id": "glutes", "percent": 70 },
+        { "id": "chest", "percent": 60 },
+        { "id": "triceps", "percent": 50 },
+        { "id": "front-delts", "percent": 50 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 },
+        { "id": "abs", "percent": 25 },
+        { "id": "hip-flexors", "percent": 25 }
       ],
-      "muscleNotes": {
-        "glutes": "fessiers qui redressent les hanches pour se relever et sauter",
-        "triceps": "triceps qui tendent les bras pendant la pompe"
-      },
+      "muscleSource": "squat, saut et pompe enchaînés : cible quadriceps ; synergistes grand fessier, pectoraux, triceps, deltoïde antérieur, mollets ; stabilisateurs dynamiques ischio-jambiers, abdominaux, fléchisseurs de hanche (pieds ramenés)",
       "instructions": [
         "Accroupis-toi, pose les mains, saute les pieds en arrière et fais une pompe.",
         "Ramène les pieds vers les mains et saute bras en l'air."
@@ -3827,16 +3846,13 @@
       "measure": "duration",
       "met": 7.5,
       "muscles": [
-        { "id": "quads", "percent": 100 },
-        { "id": "calves", "percent": 70 },
-        { "id": "side-delts", "percent": 40 },
-        { "id": "abductors", "percent": 40 },
-        { "id": "adductors", "percent": 30 }
+        { "id": "calves", "percent": 100 },
+        { "id": "abductors", "percent": 60 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "side-delts", "percent": 50 },
+        { "id": "quads", "percent": 40 }
       ],
-      "muscleNotes": {
-        "abductors": "abducteurs qui écartent les jambes à chaque saut",
-        "adductors": "adducteurs qui ramènent les jambes l'une contre l'autre"
-      },
+      "muscleSource": "sauts sur la pointe des pieds : cible mollets ; synergistes abducteurs et adducteurs (jambes qui s'ouvrent et se ferment), deltoïde latéral (bras levés), quadriceps",
       "instructions": [
         "Saute en écartant les jambes et en montant les bras au-dessus de la tête.",
         "Saute à nouveau pour revenir jambes serrées, bras le long du corps."
@@ -3857,14 +3873,12 @@
       "measure": "duration",
       "met": 11.8,
       "muscles": [
-        { "id": "quads", "percent": 100 },
-        { "id": "calves", "percent": 90 },
-        { "id": "hamstrings", "percent": 30 },
-        { "id": "forearms", "percent": 20 }
+        { "id": "calves", "percent": 100 },
+        { "id": "quads", "percent": 40 },
+        { "id": "hamstrings", "percent": 25 },
+        { "id": "forearms", "percent": 25 }
       ],
-      "muscleNotes": {
-        "forearms": "avant-bras qui font tourner la corde avec les poignets"
-      },
+      "muscleSource": "petits sauts sur la pointe des pieds : cible mollets ; synergiste quadriceps ; stabilisateurs dynamiques ischio-jambiers, avant-bras (rotation de la corde)",
       "instructions": [
         "Saute juste assez pour laisser passer la corde, sur l'avant des pieds.",
         "Fais tourner la corde avec les poignets, coudes près du corps."
