@@ -547,9 +547,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 50 },
-        { "id": "triceps", "percent": 50 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "triceps", "percent": 60 },
+        { "id": "biceps", "percent": 15 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes faisceau claviculaire, deltoïde antérieur, triceps ; stabilisateur dynamique biceps (chef court)",
       "instructions": [
         "Descends la barre lentement jusqu'au bas des pectoraux.",
         "Pousse la barre vers le haut jusqu'à tendre les bras, sans les verrouiller brutalement."
@@ -572,9 +574,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 50 },
-        { "id": "triceps", "percent": 40 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "triceps", "percent": 50 },
+        { "id": "biceps", "percent": 15 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes faisceau claviculaire, deltoïde antérieur, triceps ; stabilisateur dynamique biceps (chef court)",
       "instructions": [
         "Pousse les haltères vers le haut jusqu'à tendre les bras, sans les cogner.",
         "Redescends lentement jusqu'à sentir l'étirement des pectoraux."
@@ -596,9 +600,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 65 },
-        { "id": "triceps", "percent": 45 }
+        { "id": "front-delts", "percent": 70 },
+        { "id": "triceps", "percent": 55 },
+        { "id": "biceps", "percent": 15 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau claviculaire) ; synergistes deltoïde antérieur, triceps ; stabilisateur dynamique biceps (chef court)",
       "instructions": [
         "Descends la barre lentement jusqu'au haut de la poitrine.",
         "Pousse vers le haut jusqu'à tendre les bras."
@@ -621,9 +627,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "triceps", "percent": 50 },
-        { "id": "front-delts", "percent": 30 }
+        { "id": "triceps", "percent": 60 },
+        { "id": "front-delts", "percent": 40 },
+        { "id": "biceps", "percent": 15 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes triceps, deltoïde antérieur (moins sollicité qu'à plat) ; stabilisateur dynamique biceps (chef court)",
       "instructions": [
         "Descends la barre lentement jusqu'au bas des pectoraux.",
         "Pousse vers le haut jusqu'à tendre les bras."
@@ -645,11 +653,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 30 }
+        { "id": "front-delts", "percent": 50 },
+        { "id": "biceps", "percent": 15 }
       ],
-      "muscleNotes": {
-        "front-delts": "deltoïdes antérieurs qui aident à ramener les bras devant la poitrine"
-      },
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes faisceau claviculaire, deltoïde antérieur ; stabilisateur dynamique biceps (chef court)",
       "instructions": [
         "Ouvre les bras sur les côtés en arc de cercle, coudes légèrement fléchis, jusqu'à sentir l'étirement.",
         "Referme en suivant le même arc jusqu'au-dessus de la poitrine."
@@ -672,8 +679,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 45 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "biceps", "percent": 15 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau claviculaire) ; synergiste deltoïde antérieur ; stabilisateur dynamique biceps (chef court)",
       "instructions": [
         "Ouvre les bras sur les côtés en arc de cercle, coudes légèrement fléchis.",
         "Referme en suivant le même arc jusqu'au-dessus de la poitrine."
@@ -695,11 +704,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 25 }
+        { "id": "front-delts", "percent": 50 }
       ],
-      "muscleNotes": {
-        "front-delts": "deltoïdes antérieurs qui aident à ramener les bras devant la poitrine"
-      },
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes faisceau claviculaire, deltoïde antérieur",
       "instructions": [
         "Ramène les poignées l'une vers l'autre devant la poitrine et serre une seconde.",
         "Rouvre lentement jusqu'à sentir l'étirement des pectoraux."
@@ -721,9 +728,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 45 },
-        { "id": "triceps", "percent": 45 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "triceps", "percent": 60 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes faisceau claviculaire, deltoïde antérieur, triceps",
       "instructions": [
         "Pousse les poignées vers l'avant jusqu'à presque tendre les bras.",
         "Reviens lentement jusqu'à sentir l'étirement des pectoraux."
@@ -745,9 +753,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 60 },
-        { "id": "triceps", "percent": 45 }
+        { "id": "front-delts", "percent": 70 },
+        { "id": "triceps", "percent": 55 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau claviculaire) ; synergistes deltoïde antérieur, triceps",
       "instructions": [
         "Pousse les poignées vers le haut et l'avant jusqu'à presque tendre les bras.",
         "Reviens lentement jusqu'à sentir l'étirement du haut des pectoraux."
@@ -769,9 +778,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 50 },
-        { "id": "triceps", "percent": 50 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "triceps", "percent": 60 },
+        { "id": "biceps", "percent": 15 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes faisceau claviculaire, deltoïde antérieur, triceps ; stabilisateur dynamique biceps (chef court)",
       "instructions": [
         "Descends la barre lentement jusqu'au bas des pectoraux.",
         "Pousse vers le haut jusqu'à tendre les bras."
@@ -793,8 +804,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "front-delts", "percent": 50 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "biceps", "percent": 15 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau claviculaire, bras qui montent) ; synergiste deltoïde antérieur ; stabilisateur dynamique biceps (chef court)",
       "instructions": [
         "Ramène les poignées vers le haut et l'une vers l'autre, devant le haut de la poitrine.",
         "Redescends lentement en suivant le même arc."
@@ -817,9 +830,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "triceps", "percent": 60 },
-        { "id": "front-delts", "percent": 50 }
+        { "id": "triceps", "percent": 70 },
+        { "id": "front-delts", "percent": 60 },
+        { "id": "lats", "percent": 40 },
+        { "id": "rhomboids", "percent": 40 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes triceps, deltoïde antérieur, grand dorsal, rhomboïdes (abaissement des omoplates)",
       "instructions": [
         "Descends en pliant les coudes, buste penché vers l'avant, jusqu'à sentir l'étirement des pectoraux.",
         "Pousse pour remonter jusqu'à tendre les bras."
@@ -842,10 +858,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "chest", "percent": 100 },
-        { "id": "lats", "percent": 60 },
-        { "id": "triceps", "percent": 30 },
-        { "id": "front-delts", "percent": 25 }
+        { "id": "lats", "percent": 70 },
+        { "id": "triceps", "percent": 40 },
+        { "id": "rear-delts", "percent": 40 },
+        { "id": "rhomboids", "percent": 40 }
       ],
+      "muscleSource": "cible grand pectoral (faisceau sternal) ; synergistes grand dorsal et grand rond, triceps (chef long), deltoïde postérieur, rhomboïdes",
       "instructions": [
         "Descends l'haltère derrière la tête en arc de cercle, coudes fléchis, jusqu'à sentir l'étirement.",
         "Ramène-le au-dessus de la poitrine en suivant le même arc."
@@ -868,13 +886,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "front-delts", "percent": 100 },
-        { "id": "triceps", "percent": 50 },
-        { "id": "side-delts", "percent": 45 },
-        { "id": "traps", "percent": 25 }
+        { "id": "side-delts", "percent": 60 },
+        { "id": "triceps", "percent": 60 },
+        { "id": "chest", "percent": 40 },
+        { "id": "traps", "percent": 40 }
       ],
-      "muscleNotes": {
-        "traps": "trapèzes supérieurs qui tournent l'omoplate quand les bras montent au-dessus de la tête"
-      },
+      "muscleSource": "cible deltoïde antérieur ; synergistes deltoïde latéral, triceps, grand pectoral (faisceau claviculaire), trapèzes moyen et inférieur ; abdos et lombaires simples stabilisateurs",
       "instructions": [
         "Pousse la barre au-dessus de la tête jusqu'à tendre les bras, en passant la tête légèrement en avant.",
         "Redescends lentement jusqu'au haut de la poitrine."
@@ -896,9 +913,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "front-delts", "percent": 100 },
-        { "id": "triceps", "percent": 50 },
-        { "id": "side-delts", "percent": 45 }
+        { "id": "side-delts", "percent": 60 },
+        { "id": "triceps", "percent": 60 },
+        { "id": "chest", "percent": 40 },
+        { "id": "traps", "percent": 40 }
       ],
+      "muscleSource": "cible deltoïde antérieur ; synergistes deltoïde latéral, triceps, grand pectoral (faisceau claviculaire), trapèzes moyen et inférieur",
       "instructions": [
         "Pousse les poignées au-dessus de la tête jusqu'à presque tendre les bras.",
         "Redescends lentement jusqu'à hauteur des oreilles."
@@ -920,9 +940,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "front-delts", "percent": 100 },
-        { "id": "triceps", "percent": 50 },
-        { "id": "side-delts", "percent": 45 }
+        { "id": "side-delts", "percent": 60 },
+        { "id": "triceps", "percent": 60 },
+        { "id": "chest", "percent": 40 },
+        { "id": "traps", "percent": 40 }
       ],
+      "muscleSource": "cible deltoïde antérieur ; synergistes deltoïde latéral, triceps, grand pectoral (faisceau claviculaire), trapèzes moyen et inférieur",
       "instructions": [
         "Pousse la barre au-dessus de la tête jusqu'à presque tendre les bras.",
         "Redescends lentement jusqu'au niveau du menton."
@@ -944,9 +967,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "front-delts", "percent": 100 },
-        { "id": "side-delts", "percent": 60 },
-        { "id": "triceps", "percent": 40 }
+        { "id": "side-delts", "percent": 70 },
+        { "id": "triceps", "percent": 60 },
+        { "id": "chest", "percent": 40 },
+        { "id": "traps", "percent": 40 }
       ],
+      "muscleSource": "cible deltoïde antérieur ; synergistes deltoïde latéral (rotation des mains), triceps, grand pectoral (faisceau claviculaire, début du mouvement), trapèzes moyen et inférieur",
       "instructions": [
         "Pousse les haltères vers le haut en tournant les poignets pour finir paumes vers l'avant.",
         "Redescends en faisant la rotation inverse, paumes vers toi en bas."
@@ -968,8 +994,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "front-delts", "percent": 100 },
-        { "id": "side-delts", "percent": 25 }
+        { "id": "chest", "percent": 50 },
+        { "id": "side-delts", "percent": 40 },
+        { "id": "traps", "percent": 40 }
       ],
+      "muscleSource": "cible deltoïde antérieur ; synergistes grand pectoral (faisceau claviculaire), deltoïde latéral, trapèzes moyen et inférieur (rotation de l'omoplate)",
       "instructions": [
         "Monte un bras devant toi jusqu'à hauteur d'épaules, coude légèrement fléchi.",
         "Redescends lentement, puis fais de même avec l'autre bras."
@@ -991,8 +1020,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "front-delts", "percent": 100 },
-        { "id": "side-delts", "percent": 25 }
+        { "id": "chest", "percent": 50 },
+        { "id": "side-delts", "percent": 40 },
+        { "id": "traps", "percent": 40 }
       ],
+      "muscleSource": "cible deltoïde antérieur ; synergistes grand pectoral (faisceau claviculaire), deltoïde latéral, trapèzes moyen et inférieur (rotation de l'omoplate)",
       "instructions": [
         "Monte le disque devant toi jusqu'à hauteur des yeux, bras presque tendus.",
         "Redescends lentement jusqu'aux cuisses."
@@ -1014,10 +1046,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "side-delts", "percent": 100 },
-        { "id": "traps", "percent": 30 },
-        { "id": "front-delts", "percent": 20 },
-        { "id": "rhomboids", "percent": 15 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "traps", "percent": 40 }
       ],
+      "muscleSource": "cible deltoïde latéral ; synergistes deltoïde antérieur, trapèzes moyen et inférieur (rotation de l'omoplate)",
       "instructions": [
         "Monte les bras sur les côtés jusqu'à hauteur d'épaules.",
         "Redescends lentement en gardant la tension du câble."
@@ -1039,12 +1071,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "side-delts", "percent": 100 },
-        { "id": "traps", "percent": 25 },
-        { "id": "front-delts", "percent": 20 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "traps", "percent": 40 }
       ],
-      "muscleNotes": {
-        "traps": "trapèzes supérieurs qui stabilisent et tournent l'omoplate quand le bras monte"
-      },
+      "muscleSource": "cible deltoïde latéral ; synergistes deltoïde antérieur, trapèzes moyen et inférieur (rotation de l'omoplate)",
       "instructions": [
         "Monte le bras sur le côté jusqu'à hauteur d'épaule.",
         "Redescends lentement, puis change de côté après la série."
@@ -1067,12 +1097,12 @@
       "muscles": [
         { "id": "side-delts", "percent": 100 },
         { "id": "traps", "percent": 70 },
-        { "id": "front-delts", "percent": 40 },
-        { "id": "biceps", "percent": 20 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "biceps", "percent": 40 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "rear-delts", "percent": 40 }
       ],
-      "muscleNotes": {
-        "biceps": "biceps qui plient les coudes pendant le tirage"
-      },
+      "muscleSource": "cible deltoïde latéral ; synergistes trapèzes, deltoïde antérieur, brachial et biceps, brachio-radial, sous-épineux et petit rond",
       "instructions": [
         "Tire la barre le long du corps jusqu'au bas de la poitrine, coudes vers le haut et l'extérieur.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1094,13 +1124,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "rear-delts", "percent": 100 },
-        { "id": "rhomboids", "percent": 40 },
-        { "id": "traps", "percent": 30 }
+        { "id": "rhomboids", "percent": 60 },
+        { "id": "side-delts", "percent": 40 }
       ],
-      "muscleNotes": {
-        "rhomboids": "rhomboïdes qui rapprochent les omoplates en fin de mouvement",
-        "traps": "trapèzes moyens qui aident à serrer les omoplates"
-      },
+      "muscleSource": "cible deltoïde postérieur ; synergistes rhomboïdes et trapèzes moyen et inférieur, sous-épineux et petit rond, deltoïde latéral ; lombaires simples stabilisateurs",
       "instructions": [
         "Ouvre les bras sur les côtés jusqu'à l'horizontale, coudes légèrement fléchis.",
         "Redescends lentement."
@@ -1122,13 +1149,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "rear-delts", "percent": 100 },
-        { "id": "rhomboids", "percent": 40 },
-        { "id": "traps", "percent": 30 }
+        { "id": "rhomboids", "percent": 60 },
+        { "id": "side-delts", "percent": 40 }
       ],
-      "muscleNotes": {
-        "rhomboids": "rhomboïdes qui rapprochent les omoplates en fin de mouvement",
-        "traps": "trapèzes moyens qui aident à serrer les omoplates"
-      },
+      "muscleSource": "cible deltoïde postérieur ; synergistes rhomboïdes et trapèzes moyen et inférieur, sous-épineux et petit rond, deltoïde latéral",
       "instructions": [
         "Ouvre les bras vers l'arrière jusqu'à les aligner avec le corps.",
         "Reviens lentement vers l'avant."
@@ -1150,13 +1174,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "rear-delts", "percent": 100 },
-        { "id": "rhomboids", "percent": 50 },
-        { "id": "traps", "percent": 40 },
-        { "id": "side-delts", "percent": 20 }
+        { "id": "rhomboids", "percent": 60 },
+        { "id": "side-delts", "percent": 40 },
+        { "id": "biceps", "percent": 40 },
+        { "id": "forearms", "percent": 40 }
       ],
-      "muscleNotes": {
-        "traps": "trapèzes moyens et inférieurs qui serrent et abaissent les omoplates"
-      },
+      "muscleSource": "cible deltoïde postérieur et rotateurs externes (sous-épineux, petit rond) ; synergistes rhomboïdes et trapèzes moyen et inférieur, deltoïde latéral, brachial, brachio-radial",
       "instructions": [
         "Tire la corde vers le visage en écartant les mains, coudes hauts.",
         "Reviens lentement jusqu'à tendre les bras."
@@ -1178,13 +1201,10 @@
       "met": 3.5,
       "muscles": [
         { "id": "rear-delts", "percent": 100 },
-        { "id": "rhomboids", "percent": 35 },
-        { "id": "traps", "percent": 25 }
+        { "id": "rhomboids", "percent": 60 },
+        { "id": "side-delts", "percent": 40 }
       ],
-      "muscleNotes": {
-        "rhomboids": "rhomboïdes qui rapprochent les omoplates en fin de mouvement",
-        "traps": "trapèzes moyens qui aident à serrer les omoplates"
-      },
+      "muscleSource": "cible deltoïde postérieur ; synergistes rhomboïdes et trapèzes moyen et inférieur, sous-épineux et petit rond, deltoïde latéral",
       "instructions": [
         "Ouvre les bras sur les côtés et vers l'arrière, coudes légèrement fléchis.",
         "Reviens lentement en croisant légèrement les câbles devant toi."
