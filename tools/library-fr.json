@@ -450,9 +450,10 @@
         { "id": "front-delts", "percent": 100 },
         { "id": "side-delts", "percent": 70 },
         { "id": "triceps", "percent": 60 },
+        { "id": "chest", "percent": 40 },
         { "id": "traps", "percent": 40 }
       ],
-      "muscleSource": "cible deltoïde antérieur ; synergistes deltoïde latéral, triceps, trapèzes moyen et inférieur (rotation de l'omoplate)",
+      "muscleSource": "cible deltoïde antérieur ; synergistes deltoïde latéral, triceps, grand pectoral (faisceau claviculaire), trapèzes moyen et inférieur (rotation de l'omoplate)",
       "instructions": [
         "Pousse les haltères au-dessus de la tête jusqu'à presque tendre les bras.",
         "Redescends lentement jusqu'à hauteur des oreilles."
@@ -1564,10 +1565,11 @@
         { "id": "quads", "percent": 70 },
         { "id": "adductors", "percent": 60 },
         { "id": "calves", "percent": 40 },
+        { "id": "lower-back", "percent": 40 },
         { "id": "hamstrings", "percent": 30 },
         { "id": "forearms", "percent": 15 }
       ],
-      "muscleSource": "cible grand fessier ; synergistes quadriceps, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; avant-bras pour la prise ; lombaires, trapèzes et abdos simples stabilisateurs, ignorés",
+      "muscleSource": "cible grand fessier ; synergistes quadriceps, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; lombaires (stabilisateur très chargé, exception de la règle) ; avant-bras pour la prise ; trapèzes et abdos simples stabilisateurs, ignorés",
       "instructions": [
         "Pousse dans le sol avec les jambes et redresse-toi en gardant la barre collée aux jambes.",
         "Redescends en reculant d'abord les hanches, puis en pliant les genoux, dos droit."
@@ -1592,9 +1594,10 @@
         { "id": "glutes", "percent": 100 },
         { "id": "hamstrings", "percent": 60 },
         { "id": "adductors", "percent": 60 },
+        { "id": "lower-back", "percent": 40 },
         { "id": "forearms", "percent": 15 }
       ],
-      "muscleSource": "départ au-dessus des genoux, presque sans extension du genou : cible grand fessier ; synergistes ischio-jambiers, grand adducteur ; avant-bras pour la prise ; lombaires et trapèzes simples stabilisateurs, ignorés",
+      "muscleSource": "départ au-dessus des genoux, presque sans extension du genou : cible grand fessier ; synergistes ischio-jambiers, grand adducteur ; lombaires (stabilisateur très chargé, exception de la règle) ; avant-bras pour la prise ; trapèzes simples stabilisateurs, ignorés",
       "instructions": [
         "Redresse-toi en poussant les hanches vers l'avant, barre collée aux cuisses.",
         "Redescends la barre en contrôlant jusqu'aux supports."
@@ -2138,9 +2141,10 @@
         { "id": "hamstrings", "percent": 100 },
         { "id": "glutes", "percent": 70 },
         { "id": "adductors", "percent": 50 },
+        { "id": "lower-back", "percent": 35 },
         { "id": "forearms", "percent": 15 }
       ],
-      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; avant-bras pour la prise ; lombaires simples stabilisateurs, ignorées",
+      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; lombaires (stabilisateur très chargé, exception de la règle) ; avant-bras pour la prise",
       "instructions": [
         "Recule les hanches et descends la barre le long des cuisses, dos droit, genoux à peine fléchis.",
         "Remonte en poussant les hanches vers l'avant dès que tu sens l'étirement derrière les cuisses."
@@ -2164,9 +2168,10 @@
         { "id": "hamstrings", "percent": 100 },
         { "id": "glutes", "percent": 70 },
         { "id": "adductors", "percent": 50 },
+        { "id": "lower-back", "percent": 30 },
         { "id": "forearms", "percent": 15 }
       ],
-      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; avant-bras pour la prise ; lombaires simples stabilisateurs, ignorées",
+      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; lombaires (stabilisateur très chargé, exception de la règle, charge plus légère qu'à la barre) ; avant-bras pour la prise",
       "instructions": [
         "Recule les hanches et descends les haltères le long des jambes, dos droit.",
         "Remonte en poussant les hanches vers l'avant."
@@ -2218,9 +2223,10 @@
       "muscles": [
         { "id": "hamstrings", "percent": 100 },
         { "id": "glutes", "percent": 70 },
-        { "id": "adductors", "percent": 50 }
+        { "id": "adductors", "percent": 50 },
+        { "id": "lower-back", "percent": 40 }
       ],
-      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; lombaires simples stabilisateurs, ignorées",
+      "muscleSource": "cible ischio-jambiers ; synergistes grand fessier, grand adducteur ; lombaires (stabilisateur très chargé, barre sur le haut du dos, exception de la règle)",
       "instructions": [
         "Penche le buste vers l'avant en reculant les hanches, dos droit, jusqu'à presque l'horizontale.",
         "Redresse-toi en poussant les hanches vers l'avant."

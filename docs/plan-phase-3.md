@@ -21,6 +21,7 @@ Une nouvelle session reprend à la première case vide.
 
 Étape 2 bis faite le 12 décembre 2026, en 6 lots commités. ExRx refusant la lecture automatique, la classification vient des connaissances anatomiques courantes (voir « Règle des muscles »).
 - Muscle cible changé pour 16 exercices : curl marteau, curl marteau à la corde et curl inversé (biceps → avant-bras) ; tirage haut à la machine (milieu du dos → grand dorsal) ; rowing à la machine (grand dorsal → milieu du dos) ; soulevé de terre et rack pull (lombaires → fessiers) ; soulevé de terre sumo et swing kettlebell (ischio-jambiers → fessiers) ; relevé de jambes suspendu et relevé de genoux (abdos → fléchisseurs de hanche) ; étirement des fléchisseurs de hanche (quadriceps → fléchisseurs de hanche) ; montée sur marche avec genou levé (fessiers → quadriceps) ; mountain climbers (quadriceps → fléchisseurs de hanche) ; jumping jacks et corde à sauter (quadriceps → mollets).
+- Décidé après relecture : lombaires gardées sur les charnières de hanche (exception de la règle) ; haut des pectoraux (40) compté pour tous les développés épaules.
 - À vérifier sur exrx.net :
   - lateral-raise : trapèzes moyen et inférieur comptés en synergistes à 40 ; vérifier si ExRx les classe synergistes ou stabilisateurs.
   - hip-abduction-machine : part du grand fessier (40) en position assise, à confirmer.
@@ -28,11 +29,8 @@ Une nouvelle session reprend à la première case vide.
   - chest-dip : grand dorsal et rhomboïdes en synergistes (40), à confirmer.
   - dumbbell-pullover : cible grand pectoral ou grand dorsal ? Ici grand pectoral, grand dorsal à 70.
   - face-pull : absent des pages classiques d'ExRx ; classification déduite du mouvement (deltoïde postérieur cible, bras qui plient en synergistes).
-  - overhead-press, machine-shoulder-press, smith-shoulder-press, arnold-press : faisceau claviculaire du pectoral compté en synergiste (40) ; pas compté pour le développé haltères assis (lot 1). Vérifier lequel suit ExRx.
   - high-row-machine : cible grand dorsal (tirage vers le bas) ou milieu du dos ? Ici grand dorsal.
-  - deadlift, rack-pull : lombaires classées simples stabilisateurs, donc retirées (règle). Vérifier sur ExRx ; si on veut les garder pour les séances de substitution, il faudra une exception à la règle.
   - straight-arm-pulldown, triceps-dip : rhomboïdes/trapèze inférieur et grand dorsal en synergistes (40), à confirmer.
-  - romanian-deadlift, dumbbell-stiff-leg-deadlift, good-morning : lombaires retirées (simples stabilisateurs), même question que le soulevé de terre.
   - kettlebell-swing : cible grand fessier ou ischio-jambiers ? Ici grand fessier.
   - hanging-leg-raise, captains-chair-knee-raise : cible fléchisseurs de hanche (et non abdominaux), conforme à la classification type ExRx mais à vérifier ; abdos à 30.
   - side-plank : carré des lombes (lombaires 40) et moyen fessier (abducteurs 25), à confirmer.
@@ -107,6 +105,7 @@ Classification à la manière d'ExRx (exrx.net) : cible, synergistes, stabilisat
 - Synergistes = 40 à 80 selon leur importance.
 - Stabilisateurs dynamiques = 15 à 30.
 - Stabilisateurs simples : ignorés, sauf les avant-bras quand la prise travaille vraiment (10 à 15).
+- Exception : les lombaires sur les mouvements de charnière de hanche (soulevé de terre classique, roumain, jambes tendues, rack pull, good morning) comptent de 25 à 40 selon l'exercice. Comme les avant-bras, ce sont des stabilisateurs très chargés.
 - Plusieurs muscles anatomiques rangés sous un même muscle de l'appli : on garde le rôle le plus fort.
 - Étirements : la cible est le muscle étiré, les synergistes les muscles étirés en même temps.
 - Cardio et exercices complets : la cible est le muscle qui fournit le plus de travail.
