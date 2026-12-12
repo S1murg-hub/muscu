@@ -6,6 +6,7 @@ Une nouvelle session reprend à la première case vide.
 ## Avancement
 - [x] 1. Plan, muscles, script et 10 exercices pilotes
 - [x] 2. Les 150 exercices (les 11 autres de la liste perso en premier)
+- [ ] 2 bis. Muscles des 150 exercices revus (classification façon ExRx, voir « Règle des muscles »)
 - [ ] 3. Liste affichée dans l'onglet Exercices
 - [ ] 4. Recherche
 - [ ] 5. Filtres muscle et matériel
@@ -58,7 +59,7 @@ Identifiants vérifiés sur le fichier source complet (880 exercices).
 - `tools/library-fr.json` : la liste choisie, écrite à la main. C'est **le fichier à relire et à modifier**.
 - `tools/build-library.ps1` : fabrique `data/exercises.json` et les images à partir de la liste et de Free Exercise DB. Lancement :
   `powershell -ExecutionPolicy Bypass -File tools/build-library.ps1`
-- `data/muscles.json` : les 20 muscles, leur groupe (pour les filtres) et leur face sur la silhouette.
+- `data/muscles.json` : les 21 muscles, leur groupe (pour les filtres) et leur face sur la silhouette.
 - `data/exercises.json` : produit par le script, ne pas modifier à la main.
 
 ### Champs d'un exercice (`data/exercises.json`, `formatVersion: 1`)
@@ -68,7 +69,7 @@ Identifiants vérifiés sur le fichier source complet (880 exercices).
 | `sourceId` | identifiant dans Free Exercise DB, ou `null` |
 | `nameFr`, `nameEn` | nom français, nom anglais d'origine |
 | `equipment`, `category`, `level` | matériel, catégorie, niveau |
-| `muscles` | liste de `id` + `percent` (1 à 100, le muscle principal à 100) |
+| `muscles` | liste de `id` + `percent` (1 à 100, le muscle cible à 100) |
 | `measure`, `cardioUnit` | type de mesure ; `cardioUnit` seulement pour `cardio` |
 | `met` | valeur MET (voir la règle des kcal) |
 | `instructions` | le mouvement, 2 ou 3 phrases |
@@ -77,17 +78,33 @@ Identifiants vérifiés sur le fichier source complet (880 exercices).
 
 Sur la fiche (étape 6), `setup` et `tips` forment une section « Conseils », discrète mais visible.
 
-### Règle des muscles
-Pour chaque exercice, on part des muscles principaux et secondaires de Free Exercise DB (la convention), puis on attribue les pourcentages. Free Exercise DB oublie parfois des muscles secondaires couramment reconnus : on peut alors les ajouter, avec une justification courte.
-Le script vérifie :
-- tous les muscles de la base sont repris ;
-- le muscle à 100 est un muscle principal de la base ;
-- chaque muscle ajouté (absent de la base) a sa justification dans `muscleNotes` (ex. `"forearms": "brachio-radial très sollicité en prise neutre"`) ; sans justification, il refuse ;
-- une justification ne porte que sur un muscle réellement ajouté.
+### Règle des muscles (depuis l'étape 2 bis)
+Classification à la manière d'ExRx (exrx.net) : cible, synergistes, stabilisateurs dynamiques, stabilisateurs. ExRx refusant la lecture automatique, la classification est faite à partir des connaissances anatomiques courantes, sans recopier ExRx. Free Exercise DB reste la source des identifiants, des images et du matériel.
+- Cible = 100.
+- Synergistes = 40 à 80 selon leur importance.
+- Stabilisateurs dynamiques = 15 à 30.
+- Stabilisateurs simples : ignorés, sauf les avant-bras quand la prise travaille vraiment (10 à 15).
+- Plusieurs muscles anatomiques rangés sous un même muscle de l'appli : on garde le rôle le plus fort.
+- Étirements : la cible est le muscle étiré, les synergistes les muscles étirés en même temps.
+- Cardio et exercices complets : la cible est le muscle qui fournit le plus de travail.
 
-`muscleNotes` reste dans `tools/library-fr.json` : il n'est pas recopié dans `data/exercises.json`.
-- Correspondance : `abdominals` → abdominaux et/ou obliques ; `shoulders` → un ou plusieurs deltoïdes (antérieurs, latéraux, postérieurs) ; `middle back` → milieu du dos ; `lower back` → lombaires ; `quadriceps` → quadriceps ; les autres gardent leur nom.
-- Exercice absent de la base : `musclesFrom` indique l'exercice dont on suit la convention (traction assistée → `Pullups`).
+Correspondance avec les muscles de l'appli :
+- grand pectoral (faisceaux claviculaire et sternal) → `chest` ;
+- grand dorsal et grand rond → `lats` ;
+- trapèze (toutes portions) → `traps` ; rhomboïdes → `rhomboids` (milieu du dos) ; dans les tirages et l'oiseau, les trapèzes moyen et inférieur rapprochent les omoplates avec les rhomboïdes → `rhomboids` ;
+- érecteurs du rachis, carré des lombes → `lower-back` ;
+- deltoïdes → `front-delts`, `side-delts`, `rear-delts` ; sous-épineux et petit rond → `rear-delts` ;
+- biceps et brachial → `biceps` ; brachio-radial et fléchisseurs du poignet et des doigts → `forearms` ;
+- grand droit → `abs` ; obliques → `obliques` ;
+- grand fessier → `glutes` ; moyen et petit fessiers, tenseur du fascia lata → `abductors` ;
+- psoas-iliaque, droit fémoral quand il fléchit la hanche → `hip-flexors` ;
+- gastrocnémien et soléaire → `calves`.
+- Petits muscles sans équivalent dans l'appli (petit pectoral, dentelé antérieur, élévateur de la scapula, coraco-brachial, sus-épineux, pectiné, sartorius, gracile, poplité…) : ignorés.
+- Grand pectoral (faisceau sternal) des tractions et tirages verticaux : ignoré, rôle mineur que la convention courante ne compte pas.
+
+Dans `tools/library-fr.json`, chaque exercice a un champ `muscleSource` : la justification courte de la classification (ex. `"cible grand dorsal ; synergistes biceps, rhomboïdes ; stabilisateur dynamique triceps"`). Il n'est pas recopié dans `data/exercises.json`. Les anciens champs `muscleNotes` et `musclesFrom` (comparaison avec Free Exercise DB) sont supprimés.
+
+Le script vérifie qu'il y a un muscle à 100 et que `muscleSource` est rempli. Il ne compare plus avec Free Exercise DB.
 
 ### Règle des kcal (pour les phases Séance et Profil)
 Toujours présentées comme des estimations. kcal = MET × poids (kg) × durée (h).

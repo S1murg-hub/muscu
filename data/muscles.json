@@ -26,6 +26,7 @@
     { "id": "glutes", "nameFr": "Fessiers", "group": "legs", "view": "back" },
     { "id": "quads", "nameFr": "Quadriceps", "group": "legs", "view": "front" },
     { "id": "hamstrings", "nameFr": "Ischio-jambiers", "group": "legs", "view": "back" },
+    { "id": "hip-flexors", "nameFr": "Fléchisseurs de hanche", "group": "legs", "view": "front" },
     { "id": "adductors", "nameFr": "Adducteurs", "group": "legs", "view": "front" },
     { "id": "abductors", "nameFr": "Abducteurs", "group": "legs", "view": "both" },
     { "id": "calves", "nameFr": "Mollets", "group": "legs", "view": "back" },

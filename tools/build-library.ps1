@@ -34,14 +34,6 @@ $equipmentMap = @{
   'e-z curl bar' = 'ez-bar'; 'exercise ball' = 'swiss-ball'; 'medicine ball' = 'medicine-ball'
   'foam roll' = 'other'; 'other' = 'other'
 }
-# Muscles de Free Exercise DB -> muscles de l'appli (certains sont découpés plus finement)
-$muscleMap = @{
-  'abdominals' = @('abs', 'obliques'); 'abductors' = @('abductors'); 'adductors' = @('adductors')
-  'biceps' = @('biceps'); 'calves' = @('calves'); 'chest' = @('chest'); 'forearms' = @('forearms')
-  'glutes' = @('glutes'); 'hamstrings' = @('hamstrings'); 'lats' = @('lats'); 'lower back' = @('lower-back')
-  'middle back' = @('rhomboids'); 'neck' = @('neck'); 'quadriceps' = @('quads')
-  'shoulders' = @('front-delts', 'side-delts', 'rear-delts'); 'traps' = @('traps'); 'triceps' = @('triceps')
-}
 $validEquipment = @('barbell', 'dumbbell', 'cable', 'machine', 'bodyweight', 'kettlebell', 'band', 'ez-bar', 'swiss-ball', 'medicine-ball', 'other')
 $validMeasures = @('weight_reps', 'added_weight_reps', 'assisted_reps', 'cardio', 'duration')
 $validCardioUnits = @('km', 'steps')
@@ -65,6 +57,7 @@ $muscleIds = @($musclesData.muscles | ForEach-Object { $_.id })
 $errors = New-Object System.Collections.Generic.List[string]
 $seenIds = @{}
 $output = New-Object System.Collections.Generic.List[object]
+$pendingSource = New-Object System.Collections.Generic.List[string]
 
 foreach ($item in $library.exercises) {
   $label = if ($item.id) { $item.id } else { '(sans id)' }
@@ -107,37 +100,15 @@ foreach ($item in $library.exercises) {
     $seenMuscles[$m.id] = $true
     if (-not ($m.percent -is [int]) -or $m.percent -lt 1 -or $m.percent -gt 100) { Add-Error "pourcentage invalide pour '$($m.id)' (entier de 1 à 100)" }
   }
-  if ($muscles.Count -gt 0 -and ($muscles | Where-Object { $_.percent -eq 100 }).Count -eq 0) { Add-Error 'le muscle principal doit être à 100' }
+  if ($muscles.Count -gt 0 -and ($muscles | Where-Object { $_.percent -eq 100 }).Count -eq 0) { Add-Error 'le muscle cible doit être à 100' }
 
-  # Règle des muscles :
-  #   - tous les muscles de Free Exercise DB (principaux et secondaires) sont repris ;
-  #   - le muscle à 100 est un muscle principal de la base ;
-  #   - un muscle ajouté (absent de la base) a une justification dans muscleNotes.
-  $notes = @{}
-  if ($item.muscleNotes) {
-    foreach ($p in $item.muscleNotes.PSObject.Properties) { $notes[$p.Name] = [string]$p.Value }
-  }
-  $conventionId = if ($item.musclesFrom) { $item.musclesFrom } else { $item.sourceId }
-  $conv = if ($conventionId) { $source[$conventionId] } else { $null }
-  if (-not $conv) { Add-Error 'convention de muscles introuvable : sourceId ou musclesFrom obligatoire' }
-  else {
-    $allowed = @(@($conv.primaryMuscles) + @($conv.secondaryMuscles) | Where-Object { $_ } | ForEach-Object { $muscleMap[$_] })
-    $primary = @(@($conv.primaryMuscles) | Where-Object { $_ } | ForEach-Object { $muscleMap[$_] })
-    foreach ($m in $muscles) {
-      $added = $allowed -notcontains $m.id
-      if ($added -and [string]::IsNullOrWhiteSpace($notes[$m.id])) { Add-Error "muscle '$($m.id)' ajouté sans justification dans muscleNotes" }
-      if ($m.percent -eq 100 -and $primary -notcontains $m.id) { Add-Error "'$($m.id)' est à 100 mais n'est pas un muscle principal de $conventionId" }
-    }
-    foreach ($srcMuscle in @(@($conv.primaryMuscles) + @($conv.secondaryMuscles) | Where-Object { $_ })) {
-      $covered = @($muscleMap[$srcMuscle] | Where-Object { $seenMuscles.ContainsKey($_) }).Count -gt 0
-      if (-not $covered) { Add-Error "muscle '$srcMuscle' de $conventionId non repris" }
-    }
-    # Une justification doit porter sur un muscle réellement ajouté
-    foreach ($noteId in $notes.Keys) {
-      if (-not $seenMuscles.ContainsKey($noteId)) { Add-Error "muscleNotes : '$noteId' n'est pas dans la liste des muscles" }
-      elseif ($allowed -contains $noteId) { Add-Error "muscleNotes : '$noteId' vient déjà de la base, pas besoin de justification" }
-    }
-  }
+  # Règle des muscles (classification façon ExRx, voir docs/plan-phase-3.md) :
+  #   - au moins un muscle cible à 100 (vérifié juste au-dessus) ;
+  #   - muscleSource, la justification courte de la classification, est rempli.
+  # Free Exercise DB ne sert plus de référence pour les muscles.
+  # TEMPORAIRE (étape 2 bis, revue lot par lot) : un muscleSource manquant est signalé sans bloquer.
+  if ([string]::IsNullOrWhiteSpace($item.muscleSource)) { $pendingSource.Add($label) }
+  elseif ($item.muscleNotes -or $item.musclesFrom) { Add-Error 'muscleNotes et musclesFrom ne servent plus : à supprimer' }
 
   if (@($item.instructions).Count -eq 0) { Add-Error 'consignes manquantes' }
   foreach ($field in 'setup', 'tips') {
@@ -236,3 +207,6 @@ Write-Host 'Bibliothèque prête, aucune erreur.' -ForegroundColor Green
 Write-Host "  Exercices          : $($ids.Count)"
 Write-Host "  data/exercises.json : $jsonKb Ko"
 Write-Host "  Images             : $($imageFiles.Count) ($created nouvelles), $totalKb Ko au total, $avgKb Ko en moyenne"
+if ($pendingSource.Count -gt 0) {
+  Write-Host "  Muscles à revoir   : $($pendingSource.Count) exercice(s) sans muscleSource" -ForegroundColor Yellow
+}
