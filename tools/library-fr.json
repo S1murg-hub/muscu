@@ -1226,17 +1226,13 @@
       "met": 3.5,
       "muscles": [
         { "id": "lats", "percent": 100 },
-        { "id": "biceps", "percent": 50 },
-        { "id": "rhomboids", "percent": 50 },
-        { "id": "rear-delts", "percent": 25 },
-        { "id": "traps", "percent": 25 },
-        { "id": "forearms", "percent": 25 }
+        { "id": "biceps", "percent": 60 },
+        { "id": "rhomboids", "percent": 60 },
+        { "id": "rear-delts", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
-      "muscleNotes": {
-        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière pendant la traction",
-        "traps": "trapèzes inférieurs qui abaissent les omoplates",
-        "forearms": "fléchisseurs des doigts sollicités par la prise sur la barre"
-      },
+      "muscleSource": "cible grand dorsal ; synergistes biceps et brachial, rhomboïdes et trapèzes moyen et inférieur, deltoïde postérieur, brachio-radial ; stabilisateur dynamique triceps (chef long)",
       "instructions": [
         "Tire-toi vers le haut jusqu'à passer le menton au-dessus de la barre.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1260,13 +1256,12 @@
       "muscles": [
         { "id": "lats", "percent": 100 },
         { "id": "biceps", "percent": 70 },
-        { "id": "rhomboids", "percent": 45 },
-        { "id": "forearms", "percent": 30 },
-        { "id": "traps", "percent": 20 }
+        { "id": "rhomboids", "percent": 50 },
+        { "id": "rear-delts", "percent": 40 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
-      "muscleNotes": {
-        "traps": "trapèzes inférieurs qui abaissent les omoplates"
-      },
+      "muscleSource": "cible grand dorsal ; synergistes biceps et brachial, rhomboïdes et trapèzes moyen et inférieur, deltoïde postérieur, brachio-radial ; stabilisateur dynamique triceps (chef long) ; prise supination, biceps plus sollicité",
       "instructions": [
         "Tire-toi vers le haut jusqu'à passer le menton au-dessus de la barre.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1289,15 +1284,12 @@
       "muscles": [
         { "id": "rhomboids", "percent": 100 },
         { "id": "lats", "percent": 80 },
-        { "id": "rear-delts", "percent": 50 },
-        { "id": "biceps", "percent": 40 },
-        { "id": "traps", "percent": 40 },
-        { "id": "lower-back", "percent": 30 }
+        { "id": "rear-delts", "percent": 60 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
-      "muscleNotes": {
-        "traps": "trapèzes moyens qui rapprochent les omoplates en fin de tirage",
-        "lower-back": "lombaires en gainage pour tenir le buste penché"
-      },
+      "muscleSource": "cible milieu du dos (rhomboïdes, trapèzes moyen et inférieur) ; synergistes grand dorsal, deltoïde postérieur, brachial, brachio-radial ; stabilisateur dynamique triceps (chef long) ; lombaires et ischio-jambiers simples stabilisateurs, ignorés",
       "instructions": [
         "Tire la barre vers le bas du ventre en serrant les omoplates, coudes près du corps.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1319,10 +1311,13 @@
       "met": 3.5,
       "muscles": [
         { "id": "rhomboids", "percent": 100 },
-        { "id": "lats", "percent": 85 },
-        { "id": "rear-delts", "percent": 40 },
-        { "id": "biceps", "percent": 40 }
+        { "id": "lats", "percent": 80 },
+        { "id": "rear-delts", "percent": 60 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
+      "muscleSource": "cible milieu du dos (rhomboïdes, trapèzes moyen et inférieur) ; synergistes grand dorsal, deltoïde postérieur, brachial, brachio-radial ; stabilisateur dynamique triceps (chef long)",
       "instructions": [
         "Tire l'haltère vers la hanche, coude le long du corps.",
         "Redescends lentement jusqu'à tendre le bras, puis change de côté après la série."
@@ -1344,17 +1339,13 @@
       "met": 3.5,
       "muscles": [
         { "id": "rhomboids", "percent": 100 },
-        { "id": "lats", "percent": 75 },
-        { "id": "biceps", "percent": 40 },
-        { "id": "traps", "percent": 40 },
-        { "id": "rear-delts", "percent": 35 },
-        { "id": "lower-back", "percent": 30 }
+        { "id": "lats", "percent": 80 },
+        { "id": "rear-delts", "percent": 60 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
-      "muscleNotes": {
-        "traps": "trapèzes moyens qui rapprochent les omoplates en fin de tirage",
-        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière",
-        "lower-back": "lombaires en gainage pour tenir le buste penché"
-      },
+      "muscleSource": "cible milieu du dos (rhomboïdes, trapèzes moyen et inférieur) ; synergistes grand dorsal, deltoïde postérieur, brachial, brachio-radial ; stabilisateur dynamique triceps (chef long) ; lombaires et ischio-jambiers simples stabilisateurs, ignorés",
       "instructions": [
         "Tire la poignée vers la poitrine en serrant les omoplates.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1376,15 +1367,13 @@
       "met": 3.5,
       "muscles": [
         { "id": "rhomboids", "percent": 100 },
-        { "id": "lats", "percent": 70 },
-        { "id": "biceps", "percent": 40 },
-        { "id": "rear-delts", "percent": 35 },
-        { "id": "traps", "percent": 35 }
+        { "id": "lats", "percent": 80 },
+        { "id": "rear-delts", "percent": 60 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
-      "muscleNotes": {
-        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière",
-        "traps": "trapèzes moyens qui rapprochent les omoplates en fin de tirage"
-      },
+      "muscleSource": "cible milieu du dos (rhomboïdes, trapèzes moyen et inférieur) ; synergistes grand dorsal, deltoïde postérieur, brachial, brachio-radial ; stabilisateur dynamique triceps (chef long)",
       "instructions": [
         "Tire les poignées vers la poitrine en serrant les omoplates.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1406,10 +1395,13 @@
       "met": 3.5,
       "muscles": [
         { "id": "lats", "percent": 100 },
-        { "id": "biceps", "percent": 50 },
-        { "id": "rhomboids", "percent": 45 },
-        { "id": "rear-delts", "percent": 25 }
+        { "id": "biceps", "percent": 60 },
+        { "id": "rhomboids", "percent": 50 },
+        { "id": "rear-delts", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
+      "muscleSource": "cible grand dorsal ; synergistes biceps et brachial, rhomboïdes et trapèzes moyen et inférieur, deltoïde postérieur, brachio-radial ; stabilisateur dynamique triceps (chef long)",
       "instructions": [
         "Tire la barre jusqu'au haut de la poitrine en sortant légèrement le torse.",
         "Remonte lentement jusqu'à tendre les bras."
@@ -1431,10 +1423,13 @@
       "met": 3.5,
       "muscles": [
         { "id": "lats", "percent": 100 },
-        { "id": "biceps", "percent": 60 },
-        { "id": "rhomboids", "percent": 40 },
-        { "id": "rear-delts", "percent": 20 }
+        { "id": "biceps", "percent": 70 },
+        { "id": "rhomboids", "percent": 50 },
+        { "id": "rear-delts", "percent": 40 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
+      "muscleSource": "cible grand dorsal ; synergistes biceps et brachial, rhomboïdes et trapèzes moyen et inférieur, deltoïde postérieur, brachio-radial ; stabilisateur dynamique triceps (chef long) ; prise supination, biceps plus sollicité",
       "instructions": [
         "Tire la barre jusqu'au haut de la poitrine, coudes vers le bas et le long du corps.",
         "Remonte lentement jusqu'à tendre les bras."
@@ -1456,11 +1451,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "lats", "percent": 100 },
-        { "id": "triceps", "percent": 20 }
+        { "id": "rear-delts", "percent": 50 },
+        { "id": "triceps", "percent": 40 },
+        { "id": "rhomboids", "percent": 40 }
       ],
-      "muscleNotes": {
-        "triceps": "la longue portion du triceps aide à ramener le bras vers le bas"
-      },
+      "muscleSource": "cible grand dorsal ; synergistes grand rond, deltoïde postérieur, triceps (chef long), trapèze inférieur et rhomboïdes (abaissement des omoplates)",
       "instructions": [
         "Bras presque tendus, descends la barre en arc de cercle jusqu'aux cuisses.",
         "Remonte lentement jusqu'à hauteur des yeux."
@@ -1481,15 +1476,14 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "rhomboids", "percent": 100 },
-        { "id": "lats", "percent": 80 },
-        { "id": "biceps", "percent": 35 },
-        { "id": "rear-delts", "percent": 30 }
+        { "id": "lats", "percent": 100 },
+        { "id": "rhomboids", "percent": 80 },
+        { "id": "rear-delts", "percent": 50 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
-      "muscleNotes": {
-        "biceps": "biceps qui plient les coudes pendant le tirage",
-        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière"
-      },
+      "muscleSource": "tirage en diagonale vers le bas : cible grand dorsal ; synergistes rhomboïdes et trapèzes moyen et inférieur, deltoïde postérieur, brachial, brachio-radial ; stabilisateur dynamique triceps (chef long)",
       "instructions": [
         "Tire les poignées vers le bas et l'arrière en serrant les omoplates.",
         "Reviens lentement jusqu'à tendre les bras."
@@ -1510,14 +1504,14 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "lats", "percent": 100 },
-        { "id": "rhomboids", "percent": 70 },
-        { "id": "biceps", "percent": 40 },
-        { "id": "rear-delts", "percent": 30 }
+        { "id": "rhomboids", "percent": 100 },
+        { "id": "lats", "percent": 80 },
+        { "id": "rear-delts", "percent": 60 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
-      "muscleNotes": {
-        "rear-delts": "deltoïdes postérieurs qui ramènent les bras vers l'arrière"
-      },
+      "muscleSource": "cible milieu du dos (rhomboïdes, trapèzes moyen et inférieur) ; synergistes grand dorsal, deltoïde postérieur, brachial, brachio-radial ; stabilisateur dynamique triceps (chef long)",
       "instructions": [
         "Tire les poignées vers toi en serrant les omoplates, coudes près du corps.",
         "Reviens lentement jusqu'à tendre les bras."
@@ -1540,9 +1534,12 @@
       "muscles": [
         { "id": "rhomboids", "percent": 100 },
         { "id": "lats", "percent": 80 },
-        { "id": "traps", "percent": 40 },
-        { "id": "biceps", "percent": 40 }
+        { "id": "rear-delts", "percent": 60 },
+        { "id": "biceps", "percent": 50 },
+        { "id": "forearms", "percent": 40 },
+        { "id": "triceps", "percent": 15 }
       ],
+      "muscleSource": "cible milieu du dos (rhomboïdes, trapèzes moyen et inférieur) ; synergistes grand dorsal, deltoïde postérieur, brachial, brachio-radial ; stabilisateur dynamique triceps (chef long)",
       "instructions": [
         "Tire la poignée vers la hanche, coude le long du corps.",
         "Reviens lentement bras tendu, puis change de côté après la série."
@@ -1563,16 +1560,14 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "lower-back", "percent": 100 },
-        { "id": "glutes", "percent": 80 },
-        { "id": "hamstrings", "percent": 70 },
-        { "id": "quads", "percent": 60 },
-        { "id": "traps", "percent": 50 },
-        { "id": "forearms", "percent": 40 },
-        { "id": "lats", "percent": 30 },
-        { "id": "rhomboids", "percent": 30 },
-        { "id": "calves", "percent": 10 }
+        { "id": "glutes", "percent": 100 },
+        { "id": "quads", "percent": 70 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "calves", "percent": 40 },
+        { "id": "hamstrings", "percent": 30 },
+        { "id": "forearms", "percent": 15 }
       ],
+      "muscleSource": "cible grand fessier ; synergistes quadriceps, grand adducteur, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; avant-bras pour la prise ; lombaires, trapèzes et abdos simples stabilisateurs, ignorés",
       "instructions": [
         "Pousse dans le sol avec les jambes et redresse-toi en gardant la barre collée aux jambes.",
         "Redescends en reculant d'abord les hanches, puis en pliant les genoux, dos droit."
@@ -1594,12 +1589,12 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "lower-back", "percent": 100 },
-        { "id": "traps", "percent": 60 },
-        { "id": "glutes", "percent": 60 },
-        { "id": "hamstrings", "percent": 40 },
-        { "id": "forearms", "percent": 40 }
+        { "id": "glutes", "percent": 100 },
+        { "id": "hamstrings", "percent": 60 },
+        { "id": "adductors", "percent": 60 },
+        { "id": "forearms", "percent": 15 }
       ],
+      "muscleSource": "départ au-dessus des genoux, presque sans extension du genou : cible grand fessier ; synergistes ischio-jambiers, grand adducteur ; avant-bras pour la prise ; lombaires et trapèzes simples stabilisateurs, ignorés",
       "instructions": [
         "Redresse-toi en poussant les hanches vers l'avant, barre collée aux cuisses.",
         "Redescends la barre en contrôlant jusqu'aux supports."
@@ -1621,11 +1616,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "traps", "percent": 100 },
-        { "id": "forearms", "percent": 30 }
+        { "id": "forearms", "percent": 15 }
       ],
-      "muscleNotes": {
-        "forearms": "fléchisseurs des doigts qui tiennent une charge lourde"
-      },
+      "muscleSource": "cible trapèze supérieur ; synergiste élévateur de la scapula (sans équivalent) ; avant-bras pour la prise",
       "instructions": [
         "Monte les épaules vers les oreilles le plus haut possible et marque une pause.",
         "Redescends lentement."
@@ -1647,11 +1640,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "traps", "percent": 100 },
-        { "id": "forearms", "percent": 30 }
+        { "id": "forearms", "percent": 15 }
       ],
-      "muscleNotes": {
-        "forearms": "fléchisseurs des doigts qui tiennent une charge lourde"
-      },
+      "muscleSource": "cible trapèze supérieur ; synergiste élévateur de la scapula (sans équivalent) ; avant-bras pour la prise",
       "instructions": [
         "Monte les épaules vers les oreilles le plus haut possible et marque une pause.",
         "Redescends lentement."
@@ -1673,8 +1664,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "biceps", "percent": 100 },
-        { "id": "forearms", "percent": 30 }
+        { "id": "forearms", "percent": 50 }
       ],
+      "muscleSource": "cible biceps ; synergistes brachial, brachio-radial",
       "instructions": [
         "Plie les coudes pour monter la barre vers les épaules.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1696,8 +1688,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "biceps", "percent": 100 },
-        { "id": "forearms", "percent": 30 }
+        { "id": "forearms", "percent": 50 }
       ],
+      "muscleSource": "cible biceps ; synergistes brachial, brachio-radial",
       "instructions": [
         "Plie les coudes pour monter les haltères en tournant les paumes vers le haut.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1719,11 +1712,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "biceps", "percent": 100 },
-        { "id": "forearms", "percent": 25 }
+        { "id": "forearms", "percent": 60 }
       ],
-      "muscleNotes": {
-        "forearms": "brachio-radial et fléchisseurs du poignet qui aident à plier le coude"
-      },
+      "muscleSource": "cible biceps ; synergistes brachial, brachio-radial (plus sollicité en prise semi-pronation)",
       "instructions": [
         "Plie les coudes pour monter la barre vers les épaules.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1745,11 +1736,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "biceps", "percent": 100 },
-        { "id": "forearms", "percent": 20 }
+        { "id": "forearms", "percent": 50 }
       ],
-      "muscleNotes": {
-        "forearms": "brachio-radial et fléchisseurs du poignet qui aident à plier le coude"
-      },
+      "muscleSource": "cible brachial (compté avec le biceps) ; synergistes biceps, brachio-radial",
       "instructions": [
         "Plie les coudes pour monter la barre vers les épaules.",
         "Redescends lentement jusqu'à presque tendre les bras."
@@ -1770,8 +1759,10 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "biceps", "percent": 100 }
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 50 }
       ],
+      "muscleSource": "cible brachial (compté avec le biceps) ; synergistes biceps, brachio-radial",
       "instructions": [
         "Plie les coudes pour monter les poignées vers les épaules.",
         "Redescends lentement jusqu'à presque tendre les bras."
@@ -1793,8 +1784,9 @@
       "met": 3.5,
       "muscles": [
         { "id": "biceps", "percent": 100 },
-        { "id": "forearms", "percent": 20 }
+        { "id": "forearms", "percent": 50 }
       ],
+      "muscleSource": "cible brachial (compté avec le biceps) ; synergistes biceps, brachio-radial",
       "instructions": [
         "Plie le coude pour monter l'haltère vers l'épaule et serre le biceps.",
         "Redescends lentement, puis change de bras après la série."
@@ -1815,8 +1807,10 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "biceps", "percent": 100 }
+        { "id": "biceps", "percent": 100 },
+        { "id": "forearms", "percent": 50 }
       ],
+      "muscleSource": "cible biceps ; synergistes brachial, brachio-radial",
       "instructions": [
         "Plie les coudes pour monter les haltères, paumes vers le haut.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1837,12 +1831,10 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "biceps", "percent": 100 },
-        { "id": "forearms", "percent": 70 }
+        { "id": "forearms", "percent": 100 },
+        { "id": "biceps", "percent": 80 }
       ],
-      "muscleNotes": {
-        "forearms": "brachio-radial très sollicité en prise neutre"
-      },
+      "muscleSource": "cible brachio-radial (avant-bras) ; synergistes brachial et biceps",
       "instructions": [
         "Plie les coudes pour monter la corde vers les épaules.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1863,9 +1855,10 @@
       "measure": "weight_reps",
       "met": 3.5,
       "muscles": [
-        { "id": "biceps", "percent": 100 },
-        { "id": "forearms", "percent": 80 }
+        { "id": "forearms", "percent": 100 },
+        { "id": "biceps", "percent": 70 }
       ],
+      "muscleSource": "cible brachio-radial (avant-bras) ; synergistes brachial, biceps (moins efficace en pronation)",
       "instructions": [
         "Plie les coudes pour monter la barre vers les épaules, paumes vers le bas.",
         "Redescends lentement jusqu'à tendre les bras."
@@ -1888,6 +1881,7 @@
       "muscles": [
         { "id": "forearms", "percent": 100 }
       ],
+      "muscleSource": "cible fléchisseurs du poignet (avant-bras)",
       "instructions": [
         "Monte la barre en pliant seulement les poignets.",
         "Redescends lentement, en laissant la barre rouler un peu vers les doigts."
@@ -1910,6 +1904,7 @@
       "muscles": [
         { "id": "triceps", "percent": 100 }
       ],
+      "muscleSource": "cible triceps ; aucun synergiste",
       "instructions": [
         "Pousse la corde vers le bas en écartant les mains en fin de mouvement.",
         "Remonte lentement jusqu'à ce que les avant-bras soient à l'horizontale."
@@ -1931,9 +1926,11 @@
       "met": 3.5,
       "muscles": [
         { "id": "triceps", "percent": 100 },
-        { "id": "chest", "percent": 60 },
-        { "id": "front-delts", "percent": 40 }
+        { "id": "chest", "percent": 70 },
+        { "id": "front-delts", "percent": 60 },
+        { "id": "biceps", "percent": 15 }
       ],
+      "muscleSource": "cible triceps ; synergistes grand pectoral, deltoïde antérieur ; stabilisateur dynamique biceps (chef court)",
       "instructions": [
         "Descends la barre lentement vers le bas des pectoraux, coudes près du corps.",
         "Pousse vers le haut jusqu'à tendre les bras."
@@ -1957,9 +1954,12 @@
       "met": 3.5,
       "muscles": [
         { "id": "triceps", "percent": 100 },
-        { "id": "chest", "percent": 40 },
-        { "id": "front-delts", "percent": 40 }
+        { "id": "front-delts", "percent": 60 },
+        { "id": "chest", "percent": 60 },
+        { "id": "lats", "percent": 40 },
+        { "id": "rhomboids", "percent": 40 }
       ],
+      "muscleSource": "cible triceps ; synergistes deltoïde antérieur, grand pectoral, grand dorsal, rhomboïdes (abaissement des omoplates)",
       "instructions": [
         "Descends en pliant les coudes, buste droit, jusqu'à ce que les bras soient à l'horizontale.",
         "Pousse pour remonter jusqu'à tendre les bras."
@@ -1982,6 +1982,7 @@
       "muscles": [
         { "id": "triceps", "percent": 100 }
       ],
+      "muscleSource": "cible triceps ; deltoïde postérieur simple stabilisateur",
       "instructions": [
         "Tends le bras vers l'arrière jusqu'à l'aligner avec le buste.",
         "Reviens lentement jusqu'à ce que l'avant-bras soit vertical."
@@ -2004,6 +2005,7 @@
       "muscles": [
         { "id": "triceps", "percent": 100 }
       ],
+      "muscleSource": "cible triceps ; aucun synergiste",
       "instructions": [
         "Descends l'haltère derrière la tête en pliant les coudes.",
         "Tends les bras pour remonter l'haltère au-dessus de la tête."
