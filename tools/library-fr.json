@@ -2196,10 +2196,11 @@
         { "id": "adductors", "percent": 80 },
         { "id": "quads", "percent": 70 },
         { "id": "calves", "percent": 40 },
+        { "id": "lower-back", "percent": 30 },
         { "id": "hamstrings", "percent": 30 },
         { "id": "forearms", "percent": 15 }
       ],
-      "muscleSource": "cible grand fessier ; synergistes adducteurs (pieds écartés), quadriceps, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; avant-bras pour la prise ; lombaires et trapèzes simples stabilisateurs, ignorés",
+      "muscleSource": "cible grand fessier ; synergistes adducteurs (pieds écartés), quadriceps, soléaire ; stabilisateurs dynamiques ischio-jambiers, gastrocnémien ; lombaires (stabilisateur très chargé, exception de la règle, buste plus droit qu'au classique) ; avant-bras pour la prise ; trapèzes simples stabilisateurs, ignorés",
       "instructions": [
         "Pousse dans le sol avec les jambes en écartant les genoux, et redresse-toi barre collée aux jambes.",
         "Redescends en contrôlant, dos droit."

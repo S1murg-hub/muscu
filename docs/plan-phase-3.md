@@ -105,7 +105,7 @@ Classification à la manière d'ExRx (exrx.net) : cible, synergistes, stabilisat
 - Synergistes = 40 à 80 selon leur importance.
 - Stabilisateurs dynamiques = 15 à 30.
 - Stabilisateurs simples : ignorés, sauf les avant-bras quand la prise travaille vraiment (10 à 15).
-- Exception : les lombaires sur les mouvements de charnière de hanche (soulevé de terre classique, roumain, jambes tendues, rack pull, good morning) comptent de 25 à 40 selon l'exercice. Comme les avant-bras, ce sont des stabilisateurs très chargés.
+- Exception : les lombaires sur les mouvements de charnière de hanche (soulevé de terre classique, sumo, roumain, jambes tendues, rack pull, good morning) comptent de 25 à 40 selon l'exercice. Comme les avant-bras, ce sont des stabilisateurs très chargés.
 - Plusieurs muscles anatomiques rangés sous un même muscle de l'appli : on garde le rôle le plus fort.
 - Étirements : la cible est le muscle étiré, les synergistes les muscles étirés en même temps.
 - Cardio et exercices complets : la cible est le muscle qui fournit le plus de travail.
