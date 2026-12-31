@@ -5,7 +5,7 @@
 // Le téléphone voit alors que le fichier a changé et télécharge la nouvelle version.
 // Ce fichier ne touche jamais aux données (IndexedDB) : seulement aux fichiers de l'appli.
 
-const VERSION = '0.1.0';
+const VERSION = '0.2.0';
 const CACHE = `muscu-${VERSION}`;
 
 // Tous les fichiers nécessaires hors ligne. Un fichier ajouté au projet doit être ajouté ici.
@@ -18,6 +18,7 @@ const FILES = [
   './js/app.js',
   './js/router.js',
   './js/version.js',
+  './js/data/library.js',
   './js/ui/icons.js',
   './js/ui/tabbar.js',
   './js/ui/placeholder.js',
@@ -27,6 +28,8 @@ const FILES = [
   './js/screens/history.js',
   './js/screens/profile.js',
   './js/screens/settings.js',
+  './data/exercises.json',
+  './data/muscles.json',
   './images/icons/apple-touch-icon.png',
   './images/icons/icon-192.png',
   './images/icons/icon-512.png',

@@ -170,3 +170,52 @@
 
 /* Points des icônes en grand (écrans vides) */
 .placeholder .dot { fill: currentColor; stroke: none; }
+
+/* ---------- Bibliothèque d'exercices ---------- */
+
+.exercises-body { display: flex; flex-direction: column; gap: 0.5rem; }
+.list-count { padding-inline: 0.25rem; }
+
+/* Liste groupée façon iOS : une seule carte, séparateurs décalés après la vignette */
+.exercise-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.exercise-row {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-height: 5rem;
+  padding: 0.625rem 1rem 0.625rem 0.75rem;
+  position: relative;
+  /* Le navigateur ne dessine pas les lignes hors de l'écran : défilement fluide */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 5rem;
+}
+.exercise-row + .exercise-row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: calc(0.75rem + 4rem + 0.875rem); /* aligné sur le texte, pas sur la vignette */
+  right: 0;
+  border-top: 0.5px solid var(--separator);
+}
+
+/* Vignette : carré arrondi, bien visible ; gris clair tant que l'image n'est pas là */
+.exercise-thumb {
+  flex: none;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.625rem;
+  object-fit: cover;
+  background: var(--surface-2);
+}
+
+.exercise-text { min-width: 0; display: flex; flex-direction: column; gap: 0.0625rem; }
+.exercise-name { overflow-wrap: anywhere; }
+.exercise-meta { color: var(--text-secondary); margin-top: 0.125rem; }

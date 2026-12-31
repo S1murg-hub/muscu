@@ -7,7 +7,7 @@ Une nouvelle session reprend à la première case vide.
 - [x] 1. Plan, muscles, script et 10 exercices pilotes
 - [x] 2. Les 150 exercices (les 11 autres de la liste perso en premier)
 - [x] 2 bis. Muscles des 150 exercices revus (classification façon ExRx, voir « Règle des muscles »)
-- [ ] 3. Liste affichée dans l'onglet Exercices
+- [x] 3. Liste affichée dans l'onglet Exercices
 - [ ] 4. Recherche
 - [ ] 5. Filtres muscle et matériel
 - [ ] 6. Fiche d'un exercice, paramètre dans le routeur, bouton ⓘ
@@ -18,6 +18,8 @@ Une nouvelle session reprend à la première case vide.
 Étape 2 faite le 9 décembre 2026, en 6 lots commités (150 exercices, 4,8 Mo d'images), en attente de relecture.
 - Burpees et jumping jacks n'ont pas d'image dans Free Exercise DB : images empruntées à `Pushups` et `Star_Jump`.
 - Trois étirements prévus demandaient un partenaire ou une sangle (`Overhead_Lat`, `Lying_Glute`, `Quad_Stretch`) : remplacés par `One_Arm_Against_Wall`, `Ankle_On_The_Knee`, `On_Your_Side_Quad_Stretch`.
+
+Étape 3 faite le 31 décembre 2026 (version 0.2.0) : liste alphabétique avec vignette, nom français, nom anglais (masqué quand il est identique, ex. Burpees), muscle principal · matériel. Bibliothèque chargée au démarrage (`js/data/library.js`) et gardée hors ligne avec l'appli ; les images, elles, le seront à l'étape 7.
 
 Étape 2 bis faite le 12 décembre 2026, en 6 lots commités. ExRx refusant la lecture automatique, la classification vient des connaissances anatomiques courantes (voir « Règle des muscles »).
 - Muscle cible changé pour 16 exercices : curl marteau, curl marteau à la corde et curl inversé (biceps → avant-bras) ; tirage haut à la machine (milieu du dos → grand dorsal) ; rowing à la machine (grand dorsal → milieu du dos) ; soulevé de terre et rack pull (lombaires → fessiers) ; soulevé de terre sumo et swing kettlebell (ischio-jambiers → fessiers) ; relevé de jambes suspendu et relevé de genoux (abdos → fléchisseurs de hanche) ; étirement des fléchisseurs de hanche (quadriceps → fléchisseurs de hanche) ; montée sur marche avec genou levé (fessiers → quadriceps) ; mountain climbers (quadriceps → fléchisseurs de hanche) ; jumping jacks et corde à sauter (quadriceps → mollets).
